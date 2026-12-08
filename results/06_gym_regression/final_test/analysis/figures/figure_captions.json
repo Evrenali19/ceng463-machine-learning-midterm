@@ -1,0 +1,58 @@
+[
+  {
+    "figure": "fig_8_cv_val_test_comparison",
+    "files": [
+      "fig_8_cv_val_test_comparison.png",
+      "fig_8_cv_val_test_comparison.pdf"
+    ],
+    "caption": "MAE, RMSE and R\u00b2 of the six frozen Phase 6 models: Train expanding-window CV (mean \u00b1 SD), Validation and the one-time Test evaluation. All models fitted on Train only. Dotted line: R\u00b2 = 0. Values: analysis/unified_cv_val_test_comparison.csv."
+  },
+  {
+    "figure": "fig_8_all_models_actual_vs_predicted",
+    "files": [
+      "fig_8_all_models_actual_vs_predicted.png",
+      "fig_8_all_models_actual_vs_predicted.pdf"
+    ],
+    "caption": "Predicted vs actual number of people on the test partition for all six frozen models (hexagonal bins, log count; red line = perfect prediction; dotted line = 0, predictions below it are negative and unclipped). Values: evaluation/test_predictions.csv."
+  },
+  {
+    "figure": "fig_8_rf_actual_vs_predicted_residuals",
+    "files": [
+      "fig_8_rf_actual_vs_predicted_residuals.png",
+      "fig_8_rf_actual_vs_predicted_residuals.pdf"
+    ],
+    "caption": "Random Forest (official pre-test selection) on the test partition (9,304 rows). Left: predicted vs actual number of people (hexagonal bins, log count; red line = perfect prediction). Right: residual (actual \u2212 predicted) vs prediction; negative residual = overprediction. Values: evaluation/test_predictions.csv."
+  },
+  {
+    "figure": "fig_8_rf_residual_distributions",
+    "files": [
+      "fig_8_rf_residual_distributions.png",
+      "fig_8_rf_residual_distributions.pdf"
+    ],
+    "caption": "Random Forest: distribution of residuals (left; dashed = mean, dotted = 0) and of absolute errors (right) on Validation and Test, normalized to density because the partitions differ slightly in size. Values: analysis/rf_residual_summary.csv."
+  },
+  {
+    "figure": "fig_8_rf_temporal_residuals",
+    "files": [
+      "fig_8_rf_temporal_residuals.png",
+      "fig_8_rf_temporal_residuals.pdf"
+    ],
+    "caption": "Random Forest: daily mean of actual and predicted number of people (top) and daily mean residual (bottom) over Validation and Test dates (local calendar dates; breaks in the lines and missing bars = dates without observations, e.g. most of late January to late February 2017). Values: analysis/rf_daily_residual_trend.csv."
+  },
+  {
+    "figure": "fig_8_rf_error_subgroups",
+    "files": [
+      "fig_8_rf_error_subgroups.png",
+      "fig_8_rf_error_subgroups.pdf"
+    ],
+    "caption": "Random Forest: test MAE (bars) and mean residual (line; negative = overprediction) by hour, day of week, calendar month and observed-occupancy bin. Group sizes (n) are in the CSV tables; the bins 51-75 (35 rows) and >75 (2 rows) are small. Values: analysis/rf_errors_by_*.csv."
+  },
+  {
+    "figure": "fig_8_target_distribution_shift",
+    "files": [
+      "fig_8_target_distribution_shift.png",
+      "fig_8_target_distribution_shift.pdf"
+    ],
+    "caption": "Observed number of people in the three chronological partitions: distribution (top left), mean by local hour (top right), monthly mean over the whole period (bottom left) and mean by day of week (bottom right). Descriptive; differences are measured, not explained. Values: analysis/target_distribution_comparison.csv, target_by_hour.csv, target_by_month.csv, target_by_day_of_week.csv."
+  }
+]

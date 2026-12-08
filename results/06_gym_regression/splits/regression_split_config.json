@@ -1,0 +1,33 @@
+{
+  "dataset": "data/raw/gym_crowdedness/data.csv",
+  "dataset_sha256": "490412204d0d90c58036788adaaba1a16968dfab525fad3fefe78a18bc998ff4",
+  "target": "number_people",
+  "predictors": [
+    "timestamp",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "is_holiday",
+    "temperature",
+    "is_start_of_semester",
+    "is_during_semester",
+    "month"
+  ],
+  "ordering": "local calendar date of `date` (wall clock), then UTC instant, then row_id",
+  "split": {
+    "method": "chronological, whole local dates",
+    "train_fraction_rule": 0.7,
+    "validation_fraction_rule": 0.15,
+    "rule": "date -> train if rows before it < 70% of all rows; validation if < 85%; else test",
+    "embargo_days": 0
+  },
+  "cv": {
+    "method": "expanding window, day-aligned",
+    "n_blocks": 6,
+    "n_folds": 5,
+    "fold_k": "fit = Train blocks 0..k, held-out = block k+1",
+    "embargo_days": 0
+  },
+  "randomness": "none (deterministic rules)",
+  "decisions": "D-030"
+}

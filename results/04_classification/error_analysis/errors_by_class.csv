@@ -1,0 +1,3 @@
+true_name,n_rows,n_errors,error_rate
+Legitimate (1),924,60,0.06493506493506493
+Phishing (-1),736,71,0.09646739130434782

@@ -1,0 +1,26 @@
+design,column,coefficient_people_per_sd
+all 9,timestamp,-9.779830206124945
+all 9,hour,21.508127143663568
+all 9,day_of_week,-1.8955362575133448
+all 9,is_weekend,-2.8367581684564644
+all 9,is_holiday,-2.1316282072803006e-14
+all 9,temperature,5.019667760253736
+all 9,is_start_of_semester,0.627344538982748
+all 9,is_during_semester,8.97540106253537
+all 9,month,-0.3825233635828401
+without hour,timestamp,11.704250811511496
+without hour,day_of_week,-1.899728747645059
+without hour,is_weekend,-2.829170591357491
+without hour,is_holiday,-7.993605777301127e-15
+without hour,temperature,5.022183752267563
+without hour,is_start_of_semester,0.6273484139377087
+without hour,is_during_semester,9.012875628990605
+without hour,month,-0.3831712475960731
+without timestamp,hour,11.73659414066174
+without timestamp,day_of_week,-1.8974985567765812
+without timestamp,is_weekend,-2.8332316467014715
+without timestamp,is_holiday,-7.993605777301127e-15
+without timestamp,temperature,5.0174371396852235
+without timestamp,is_start_of_semester,0.6281633569303098
+without timestamp,is_during_semester,8.990916295978687
+without timestamp,month,-0.38228543850902724

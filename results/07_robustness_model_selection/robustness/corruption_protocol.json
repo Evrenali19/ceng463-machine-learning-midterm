@@ -1,0 +1,36 @@
+{
+  "scenario": "feature-extraction failure: predictor values replaced by NaN (missing completely at random over cells)",
+  "partition": "validation (1,660 rows, frozen Phase 2 assignment, original row order)",
+  "columns_corrupted": "the 30 original predictors only; target, row_id, group_id and split metadata are never in X",
+  "severities_fraction_of_predictor_cells": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "repetitions_per_nonzero_severity": 10,
+  "cells_per_mask": "exactly round(severity * n_rows * 30), chosen uniformly without replacement",
+  "seed_rule": "numpy.random.default_rng(7000 + 100 * severity_percent + repetition); repetition = 0..9",
+  "same_masks_for_all_models": true,
+  "category_0": "valid code; never treated as missing (imputer missing_values = NaN only)",
+  "missing_value_handling": "saved pipelines unchanged: training-fitted SimpleImputer(strategy='most_frequent') replaces NaN with the Train mode of that feature, then the training-fitted one-hot encoder",
+  "refitting": "none (verified: joblib.hash of each pipeline identical before and after; imputer statistics unchanged)",
+  "metrics": [
+    "macro_f1",
+    "accuracy",
+    "phishing_precision",
+    "phishing_recall",
+    "phishing_f1",
+    "legitimate_f1",
+    "roc_auc",
+    "average_precision"
+  ],
+  "summary": "mean and sample SD (ddof=1) over repetitions; change relative to clean validation",
+  "robustness_summary_formula": "RS_macro_f1 = (1/3) * sum over s in {0.05, 0.10, 0.20} of [mean_r MacroF1(s, r) - MacroF1(clean)]",
+  "auxiliary_summaries": [
+    "RS_accuracy (same formula with accuracy)",
+    "mean Macro-F1 over the three nonzero severities",
+    "retention = mean corrupted Macro-F1 / clean Macro-F1"
+  ],
+  "formula_fixed_before_computation": "D-041 (docs/experimental_decisions.md)"
+}

@@ -1,0 +1,7 @@
+selection_rank,family,model,config_id,cv_mae_mean,cv_mae_sd,val_mae,family_order
+1,random_forest,Random Forest,"random_forest|tree_raw|n_estimators=50,max_depth=10,min_samples_leaf=20",10.97532296,2.937176554,16.91099356,5
+2,decision_tree,Decision Tree,"decision_tree|tree_raw|max_depth=8,min_samples_leaf=10,ccp_alpha=0.0",11.22516206,3.032923472,16.88197509,4
+3,lasso,Lasso,lasso|linear_onehot|alpha=0.1,11.28065087,2.58861582,19.7642001,3
+4,ridge,Ridge,ridge|linear_onehot|alpha=1000,11.60189205,2.685205741,19.9592288,2
+5,ols,OLS,ols|linear_onehot,12.0492467,2.956887745,20.05881488,1
+6,dummy,Dummy (mean),dummy|none|strategy=mean,20.09464279,2.422503553,14.91576293,0

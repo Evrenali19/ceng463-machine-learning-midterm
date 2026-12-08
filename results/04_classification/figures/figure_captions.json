@@ -1,0 +1,66 @@
+[
+  {
+    "figure": "fig_model_comparison",
+    "files": [
+      "fig_model_comparison.png",
+      "fig_model_comparison.pdf"
+    ],
+    "caption": "Macro-F1 and accuracy of the selected configuration of each Q2 model family: mean \u00b1 SD over the 5 frozen training CV folds (circles) and on the validation partition after refitting on the full training partition (squares). Dummy = majority-class baseline."
+  },
+  {
+    "figure": "fig_confusion_matrices",
+    "files": [
+      "fig_confusion_matrices.png",
+      "fig_confusion_matrices.pdf"
+    ],
+    "caption": "Validation confusion matrices (1,660 rows) of the four finalized Q2 models. Rows = true class, columns = predicted class; percentage = share of the true-class (row) count."
+  },
+  {
+    "figure": "fig_roc_curves",
+    "files": [
+      "fig_roc_curves.png",
+      "fig_roc_curves.pdf"
+    ],
+    "caption": "Validation ROC curves with Phishing (-1) as the positive class, using P(Phishing) from the column of estimator.classes_ equal to -1. The Dummy baseline outputs a constant probability."
+  },
+  {
+    "figure": "fig_pr_curves",
+    "files": [
+      "fig_pr_curves.png",
+      "fig_pr_curves.pdf"
+    ],
+    "caption": "Validation precision-recall curves, Phishing (-1) positive. Legend: average precision (AP, step-wise). Grey line: Phishing prevalence in validation (0.4434); the Dummy's constant score yields a single operating point (diamond) on that line."
+  },
+  {
+    "figure": "fig_hyperparameter_tuning",
+    "files": [
+      "fig_hyperparameter_tuning.png",
+      "fig_hyperparameter_tuning.pdf"
+    ],
+    "caption": "Mean 5-fold training-CV Macro-F1 (error bars: SD over folds) for every tested configuration of the three tuned families; y-axis zoomed (Dummy baseline 0.3577 lies below the range). Series within a panel are offset horizontally for visibility only. MultinomialNB and CategoricalNB give identical values for alpha 0.01-1 (D-021)."
+  },
+  {
+    "figure": "fig_class_weighting",
+    "files": [
+      "fig_class_weighting.png",
+      "fig_class_weighting.pdf"
+    ],
+    "caption": "Q2(d) controlled class-weight intervention: LogisticRegression on one-hot inputs, C = 1.0, frozen 5-fold training CV; only class_weight differs. Points: per-fold values; markers: mean \u00b1 SD."
+  },
+  {
+    "figure": "fig_per_class_metrics",
+    "files": [
+      "fig_per_class_metrics.png",
+      "fig_per_class_metrics.pdf"
+    ],
+    "caption": "Per-class precision, recall and F1 on the validation partition for the four finalized Q2 models; each class is treated as the positive class in turn."
+  },
+  {
+    "figure": "fig_threshold_analysis",
+    "files": [
+      "fig_threshold_analysis.png",
+      "fig_threshold_analysis.pdf"
+    ],
+    "caption": "Threshold analysis for k-Nearest Neighbours: phishing precision, phishing recall and Macro-F1 of the training out-of-fold predictions (5 frozen folds) as a function of the decision threshold. t* was selected on these out-of-fold values only."
+  }
+]

@@ -1,0 +1,6 @@
+fold,n_heldout_rows,n_rows_different_prediction,max_abs_diff_p_phishing
+0,1544,0,0.0
+1,1548,0,0.0
+2,1546,0,0.0
+3,1550,0,0.0
+4,1543,0,0.0

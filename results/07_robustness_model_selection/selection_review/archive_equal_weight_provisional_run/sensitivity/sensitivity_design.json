@@ -1,0 +1,63 @@
+{
+  "configuration_status": "PROVISIONAL - NOT APPROVED (ranking is not a selection)",
+  "formulas": {
+    "score": "Score_m = sum over criteria c of w_c * n_{m,c}; w_c >= 0, sum_c w_c = 1",
+    "performance": "n_{m,performance} = sum_k v_k * n_{m,k} over k in performance sub-metrics; v_k >= 0, sum_k v_k = 1",
+    "minmax_benefit": "n = (x - min) / (max - min) over the candidates; if max == min: n = 1 for all",
+    "minmax_cost": "n = (max - x) / (max - min) over the candidates; if max == min: n = 1 for all",
+    "ratio_benefit": "n = x / max (all performance values are > 0)",
+    "ratio_robustness": "RS is a Macro-F1 change (usually <= 0), so ratio uses n = (1 + RS) / (1 + max RS)",
+    "ratio_cost": "n = min / x",
+    "time_transform": "log10 applied to times before minmax when transform = 'log10' (ratio uses raw times)",
+    "qualitative": "n = (score - 1) / 4 for rubric scores 1..5 (fixed scale, not data-dependent)",
+    "tie_break": "|score difference| < 1e-9 -> higher CV Macro-F1 -> lower median inference time -> candidate order"
+  },
+  "one_at_a_time_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6
+  ],
+  "rescaling": "other weights multiplied by (1 - w_varied) / (sum of other base weights)",
+  "dirichlet": {
+    "n": 20000,
+    "alpha": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "seed": 42,
+    "ranking_ties": "first place uses the tie-break rule; mean ranks ignore exact ties (probability ~0)"
+  },
+  "qualitative_pm1": {
+    "n_combinations": 59049,
+    "clip": [
+      1,
+      5
+    ]
+  },
+  "normalization_alternatives": [
+    "ratio",
+    "minmax without log10 time transform"
+  ],
+  "performance_definitions": [
+    "CV only",
+    "validation only",
+    "Macro-F1 only",
+    "incl. phishing recall"
+  ],
+  "influence_definition": "share of one-at-a-time grid points whose top model differs from the base configuration",
+  "base_top_model": "logistic_regression"
+}

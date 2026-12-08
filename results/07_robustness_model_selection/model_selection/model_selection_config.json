@@ -1,0 +1,158 @@
+{
+  "status": "APPROVED by the student (2026-12-05, D-048). The pre-test selection is frozen by `python -m src.run_phase7a --stage selection`.",
+  "how_to_approve": "Edit the weights / scores below, set the three approval flags to true, fill approved_by and approved_date, then run `python -m src.run_phase7a --stage selection` (re-scores from the saved evidence, re-runs the sensitivity analysis and rewrites the pre-test freeze manifest).",
+  "approval": {
+    "criteria_weights_approved": true,
+    "qualitative_scores_approved": true,
+    "normalization_and_rule_approved": true,
+    "approved_by": "student - explicit student confirmation in the Claude Code conversation (Phase 7B prompt, docs/prompts/phase7b_prompt.md); no personal identity or signature recorded",
+    "approved_date": "2026-12-05",
+    "notes": "All three flags set on 2026-12-05 after verifying that the configuration equals the approved decisions (D-048): weights 0.40/0.25/0.15/0.05/0.10/0.05; qualitative scores LR 4/5, k-NN 3/4, DT 4/5, RF 2/3, GB 2/3; min-max normalization; log10 times; four performance sub-weights 0.25 (phishing recall 0, supplementary); RS_macro_f1; tie-break unchanged. Rubric wording clarified without score changes (D-048)."
+  },
+  "criteria": {
+    "performance": {
+      "weight": 0.4,
+      "direction": "higher is better",
+      "sub_weights": {
+        "cv_macro_f1_mean": 0.25,
+        "cv_accuracy_mean": 0.25,
+        "val_macro_f1": 0.25,
+        "val_accuracy": 0.25,
+        "val_phishing_recall": 0.0
+      },
+      "note": "val_phishing_recall is supplementary (sub-weight 0 by default)"
+    },
+    "robustness": {
+      "weight": 0.25,
+      "direction": "higher is better",
+      "metric": "RS_macro_f1",
+      "note": "mean Macro-F1 change over 5/10/20 % missingness (D-041); closer to 0 = smaller drop"
+    },
+    "interpretability": {
+      "weight": 0.15,
+      "direction": "higher is better",
+      "type": "qualitative rubric 1-5"
+    },
+    "training_cost": {
+      "weight": 0.05,
+      "direction": "lower is better",
+      "metric": "fit_time_s_median",
+      "transform": "log10"
+    },
+    "inference_cost": {
+      "weight": 0.1,
+      "direction": "lower is better",
+      "metric": "predict_time_s_median",
+      "transform": "log10"
+    },
+    "implementation_complexity": {
+      "weight": 0.05,
+      "direction": "higher rubric score is better (5 = simplest)",
+      "type": "qualitative rubric 1-5"
+    }
+  },
+  "normalization": "minmax",
+  "qualitative_scores": {
+    "interpretability": {
+      "logistic_regression": {
+        "score": 4,
+        "status": "APPROVED by the student (2026-12-05, D-048)",
+        "facts_used": "68 one-hot coefficients + intercept (all non-zero); rubric level 4 descriptor"
+      },
+      "knn": {
+        "score": 3,
+        "status": "APPROVED by the student (2026-12-05, D-048)",
+        "facts_used": "stores the 7,731 x 68 training matrix; a prediction = distance-weighted vote of 21 neighbours; level 3"
+      },
+      "decision_tree": {
+        "score": 4,
+        "status": "APPROVED by the student (2026-12-05, D-048)",
+        "facts_used": "one tree, depth 9, 24 leaves; level 4 descriptor"
+      },
+      "random_forest": {
+        "score": 2,
+        "status": "APPROVED by the student (2026-12-05, D-048)",
+        "facts_used": "100 trees, 43,393 leaves in total; level 2 descriptor"
+      },
+      "gradient_boosting": {
+        "score": 2,
+        "status": "APPROVED by the student (2026-12-05, D-048)",
+        "facts_used": "400 trees of depth <= 3, 3,198 leaves in total; level 2 descriptor"
+      }
+    },
+    "implementation_complexity": {
+      "logistic_regression": {
+        "score": 5,
+        "status": "APPROVED by the student (2026-12-05, D-048)",
+        "facts_used": "7 kB artifact; dot product at inference; level 5 descriptor"
+      },
+      "knn": {
+        "score": 4,
+        "status": "APPROVED by the student (2026-12-05, D-048)",
+        "facts_used": "4.3 MB artifact containing the training matrix; brute-force distance search at inference; level 4"
+      },
+      "decision_tree": {
+        "score": 5,
+        "status": "APPROVED by the student (2026-12-05, D-048)",
+        "facts_used": "11 kB artifact; one tree traversal at inference; level 5 descriptor"
+      },
+      "random_forest": {
+        "score": 3,
+        "status": "APPROVED by the student (2026-12-05, D-048)",
+        "facts_used": "7.0 MB artifact, 100 trees; level 3 descriptor"
+      },
+      "gradient_boosting": {
+        "score": 3,
+        "status": "APPROVED by the student (2026-12-05, D-048)",
+        "facts_used": "0.5 MB artifact, 400 sequential trees; level 3 descriptor"
+      }
+    }
+  },
+  "tie_break": [
+    "|score difference| < 1e-9",
+    "higher CV Macro-F1",
+    "lower median inference time",
+    "candidate order (LR, k-NN, DT, RF, GB)"
+  ],
+  "criteria_weights_approval": {
+    "approved": true,
+    "approved_by": "student",
+    "approved_date": "2026-12-05",
+    "source": "docs/prompts/phase7a_pretest_selection_review_prompt.md",
+    "decision_record": "D-047",
+    "weights": {
+      "performance": 0.4,
+      "robustness": 0.25,
+      "interpretability": 0.15,
+      "training_cost": 0.05,
+      "inference_cost": 0.1,
+      "implementation_complexity": 0.05
+    },
+    "rule": "used exactly; not to be changed after seeing test results"
+  },
+  "final_approval": {
+    "date": "2026-12-05",
+    "source": "explicit student confirmation in the Claude Code conversation (Phase 7B prompt, docs/prompts/phase7b_prompt.md)",
+    "decision_record": "D-048",
+    "verified_equal_to_config": {
+      "weights": true,
+      "qualitative_scores": true,
+      "minmax": true,
+      "log10_times": true,
+      "four_equal_subweights_recall_0": true,
+      "RS_macro_f1": true,
+      "tie_break_unchanged": true
+    },
+    "approved_items": [
+      "criterion weights",
+      "qualitative scores",
+      "min-max normalization",
+      "log10 time transformation",
+      "four equally weighted performance sub-criteria",
+      "phishing recall supplementary (weight 0)",
+      "RS_macro_f1",
+      "deterministic tie-breaking rule",
+      "Random Forest selection under this framework"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "family": "random_forest",
+  "config": {
+    "family": "random_forest",
+    "config_id": "random_forest|RandomForestClassifier|onehot_dense|n_estimators=100,max_depth=15,max_features=log2",
+    "grid_order": 49,
+    "estimator": "RandomForestClassifier",
+    "representation": "onehot_dense",
+    "params": {
+      "max_depth": 15,
+      "max_features": "log2",
+      "n_estimators": 100
+    }
+  },
+  "fitted_on": "training partition (7,731 rows)",
+  "sklearn_version": "1.9.1",
+  "classes_": [
+    -1,
+    1
+  ],
+  "positive_label": -1,
+  "load": "joblib.load('random_forest.joblib')"
+}

@@ -1,0 +1,2086 @@
+{
+  "source": "phishing+websites/Phishing Websites Features.docx",
+  "package_parts": [
+    "[Content_Types].xml",
+    "_rels/.rels",
+    "customXml/_rels/item1.xml.rels",
+    "customXml/item1.xml",
+    "customXml/itemProps1.xml",
+    "docProps/app.xml",
+    "docProps/core.xml",
+    "word/_rels/document.xml.rels",
+    "word/document.xml",
+    "word/fontTable.xml",
+    "word/numbering.xml",
+    "word/settings.xml",
+    "word/styles.xml",
+    "word/stylesWithEffects.xml",
+    "word/theme/theme1.xml",
+    "word/webSettings.xml"
+  ],
+  "core_properties": {
+    "creator": "Rami",
+    "lastModifiedBy": "Rami",
+    "revision": "8",
+    "lastPrinted": "2015-05-31T20:19:00Z",
+    "created": "2015-04-29T21:09:00Z",
+    "modified": "2015-06-13T14:51:00Z"
+  },
+  "element_counts": {
+    "paragraphs": 115,
+    "tables": 2,
+    "omml_equations": 30,
+    "citation_controls": 10,
+    "images_or_drawings": 0,
+    "embedded_objects": 0,
+    "text_boxes": 0,
+    "text_nodes_total": 433,
+    "text_nodes_missed": 0
+  },
+  "missed_text_nodes": [],
+  "blocks": [
+    {
+      "index": 0,
+      "kind": "paragraph",
+      "style": "Normal",
+      "text": "",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 1,
+      "kind": "table",
+      "style": "",
+      "text": "",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": [
+        [
+          "Phishing Websites Features"
+        ],
+        [
+          "Rami M. Mohammad / School of Computing and Engineering / University of Huddersfield / Huddersfield, UK. / rami.mohammad@hud.ac.uk",
+          "Fadi Thabtah / E-Business Department / Canadian University of Dubai / Dubai, UAE. / fadi@cud.ac.ae",
+          "Lee McCluskey / School of Computing and Engineering / University of Huddersfield / Huddersfield, UK. / t.l.mccluskey@hud.ac.uk"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "kind": "paragraph",
+      "style": "Heading 3",
+      "text": "Phishing Websites Features",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 4,
+      "kind": "paragraph",
+      "style": "Normal",
+      "text": "One of the challenges faced by our research was the unavailability of reliable training datasets. In fact, this challenge faces any researcher in the field. However, although plenty of articles about predicting phishing websites using data mining techniques have been disseminated these days, no reliable training dataset has been published publically, maybe because there is no agreement in literature on the definitive features that characterize phishing websites, hence it is difficult to shape a dataset that covers all possible features. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 5,
+      "kind": "paragraph",
+      "style": "Normal",
+      "text": "In this article, we shed light on the important features that have proved to be sound and effective in predicting phishing websites. In addition, we proposed some new features, experimentally assign new rules to some well-known features and update some other features.",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 6,
+      "kind": "paragraph",
+      "style": "Heading 3",
+      "text": "Address Bar based Features",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 7,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Using the IP Address",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 8,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "If an IP address is used as an alternative of the domain name in the URL, such as “http://125.98.3.123/fake.html”, users can be sure that someone is trying to steal their personal information. Sometimes, the IP address is even transformed into hexadecimal code as shown in the following link “http://0x58.0xCC.0xCA.0x62/2/paypal.ca/index.html”. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 9,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: If The Domain Part has an IP Address → Phishing | Otherwise→ Legitimate]",
+      "equations": [
+        [
+          "If The Domain Part has an IP Address → Phishing",
+          "Otherwise→ Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 10,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Long URL to Hide the Suspicious Part",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 11,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Phishers can use long URL to hide the doubtful part in the address bar. For example: ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 12,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "http://federmacedoadv.com.br/3f/aze/ab51e2e319e51502f416dbe46b773a5e/?cmd=_home&amp;dispatch=11004d58f5b74f8dc1e7c2e8dd4105e811004d58f5b74f8dc1e7c2e8dd4105e8@phishing.website.html",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 13,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "To ensure accuracy of our study, we calculated the length of URLs in the dataset and produced an average URL length. The results showed that if the length of the URL is greater than or equal 54 characters then the URL classified as phishing. By reviewing our dataset we were able to find 1220 URLs lengths equals to 54 or more which constitute 48.8% of the total dataset size.",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 14,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 15,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: URL length<54 → feature=Legitimate | else if URL length≥54 and ≤75 → feature=Suspicious | otherwise→ feature=Phishing]",
+      "equations": [
+        [
+          "URL length<54 → feature=Legitimate",
+          "else if URL length≥54 and ≤75 → feature=Suspicious",
+          "otherwise→ feature=Phishing"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 16,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 17,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "We have been able to update this feature rule by using a method based on frequency and thus improving upon its accuracy.",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 18,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Using URL Shortening Services “TinyURL”",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 19,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "URL shortening is a method on the “World Wide Web” in which a URL may be made considerably smaller in length and still lead to the required webpage. This is accomplished by means of an “HTTP Redirect” on a domain name that is short, which links to the webpage that has a long URL. For example, the URL “http://portal.hud.ac.uk/” can be shortened to “bit.ly/19DXSk4”.",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 20,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: TinyURL → Phishing | Otherwise→ Legitimate]",
+      "equations": [
+        [
+          "TinyURL → Phishing",
+          "Otherwise→ Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 21,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "URL’s having “@” Symbol",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 22,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Using “@” symbol in the URL leads the browser to ignore everything preceding the “@” symbol and the real address often follows the “@” symbol. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 23,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF [EQ: Url Having @ Symbol→ Phishing | Otherwise→ Legitimate]",
+      "equations": [
+        [
+          "Url Having @ Symbol→ Phishing",
+          "Otherwise→ Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 24,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Redirecting using “//”",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 25,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "The existence of “//” within the URL path means that the user will be redirected to another website. An example of such URL’s is: “http://www.legitimate.com//http://www.phishing.com”. We examin the location where the “//” appears. We find that if the URL starts with “HTTP”, that means the “//” should appear in the sixth position. However, if the URL employs “HTTPS” then the “//” should appear in seventh position.",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 26,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF [EQ: ThePosition of the Last Occurrence of \"//\" in the URL > 7→ Phishing | Otherwise→ Legitimate]",
+      "equations": [
+        [
+          "ThePosition of the Last Occurrence of \"//\" in the URL > 7→ Phishing",
+          "Otherwise→ Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 27,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Adding Prefix or Suffix Separated by (-) to the Domain",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 28,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "The dash symbol is rarely used in legitimate URLs. Phishers tend to add prefixes or suffixes separated by (-) to the domain name so that users feel that they are dealing with a legitimate webpage. For example http://www.Confirme-paypal.com/.",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 29,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF [EQ: Domain Name Part Includes (-) Symbol → Phishing | Otherwise → Legitimate]",
+      "equations": [
+        [
+          "Domain Name Part Includes (-) Symbol → Phishing",
+          "Otherwise → Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 30,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Sub Domain and Multi Sub Domains",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 31,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Let us assume we have the following link: http://www.hud.ac.uk/students/. A domain name might include the country-code top-level domains (ccTLD), which in our example is “uk”. The “ac” part is shorthand for “academic”, the combined “ac.uk” is called a second-level domain (SLD) and “hud” is the actual name of the domain. To produce a rule for extracting this feature, we firstly have to omit the (www.) from the URL which is in fact a sub domain in itself. Then, we have to remove the (ccTLD) if it exists. Finally, we count the remaining dots. If the number of dots is greater than one, then the URL is classified as “Suspicious” since it has one sub domain. However, if the dots are greater than two, it is classified as “Phishing” since it will have multiple sub domains. Otherwise, if the URL has no sub domains, we will assign “Legitimate” to the feature. ",
+      "equations": [],
+      "field_codes": [
+        "XE \"ccTLD:Country Code Top Level Domains\""
+      ],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 32,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF [EQ: Dots In Domain Part=1 → Legitimate | Dots In Domain Part=2 → Suspicious | Otherwise→ Phishing]",
+      "equations": [
+        [
+          "Dots In Domain Part=1 → Legitimate",
+          "Dots In Domain Part=2 → Suspicious",
+          "Otherwise→ Phishing"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 33,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "HTTPS (Hyper Text Transfer Protocol with Secure Sockets Layer) ",
+      "equations": [],
+      "field_codes": [
+        "XE \"HTTPS:Hyper Text Transfer Protocol with Secure Sockets Layer\""
+      ],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 34,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "The existence of HTTPS is very important in giving the impression of website legitimacy, but this is clearly not enough. The authors in (Mohammad, Thabtah and McCluskey 2012) (Mohammad, Thabtah and McCluskey 2013) suggest checking the certificate assigned with HTTPS including the extent of the trust certificate issuer, and the certificate age. Certificate Authorities that are consistently listed among the top trustworthy names include: “GeoTrust, GoDaddy, Network Solutions, Thawte, Comodo, Doster and VeriSign”. Furthermore, by testing out our datasets, we find that the minimum age of a reputable certificate is two years.",
+      "equations": [],
+      "field_codes": [
+        "CITATION Ram12 \\l 1033",
+        "CITATION Moh \\l 1033"
+      ],
+      "citations": [
+        "(Mohammad, Thabtah and McCluskey 2012)",
+        "(Mohammad, Thabtah and McCluskey 2013)"
+      ],
+      "table_rows": []
+    },
+    {
+      "index": 35,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: Use https and Issuer Is Trusted &and Age of Certificate≥ 1 Years → Legitimate | Using https and Issuer Is Not Trusted  → Suspicious | Otherwise→ Phishing]",
+      "equations": [
+        [
+          "Use https and Issuer Is Trusted &and Age of Certificate≥ 1 Years → Legitimate",
+          "Using https and Issuer Is Not Trusted  → Suspicious",
+          "Otherwise→ Phishing"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 36,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Domain Registration Length",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 37,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Based on the fact that a phishing website lives for a short period of time, we believe that trustworthy domains are regularly paid for several years in advance. In our dataset, we find that the longest fraudulent domains have been used for one year only. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 38,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: Domains Expires on≤ 1 years → Phishing | Otherwise→ Legitimate]",
+      "equations": [
+        [
+          "Domains Expires on≤ 1 years → Phishing",
+          "Otherwise→ Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 39,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 40,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Favicon",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 41,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "A favicon is a graphic image (icon) associated with a specific webpage. Many existing user agents such as graphical browsers and newsreaders show favicon as a visual reminder of the website identity in the address bar. If the favicon is loaded from a domain other than that shown in the address bar, then the webpage is likely to be considered a Phishing attempt. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 42,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: Favicon Loaded From External Domain→ Phishing | Otherwise→ Legitimate]",
+      "equations": [
+        [
+          "Favicon Loaded From External Domain→ Phishing",
+          "Otherwise→ Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 43,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Using Non-Standard Port ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 44,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "This feature is useful in validating if a particular service (e.g. HTTP) is up or down on a specific server. In the aim of controlling intrusions, it is much better to merely open ports that you need. Several firewalls, Proxy and Network Address Translation (NAT) servers will, by default, block all or most of the ports and only open the ones selected. If all ports are open, phishers can run almost any service they want and as a result, user information is threatened. The most important ports and their preferred status are shown in Table 2. ",
+      "equations": [],
+      "field_codes": [
+        "XE \"NAT:Network Address Translation\""
+      ],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 45,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: Port # is of the Preffered Status→ Phishing | Otherwise→ Legitimate]",
+      "equations": [
+        [
+          "Port # is of the Preffered Status→ Phishing",
+          "Otherwise→ Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 46,
+      "kind": "paragraph",
+      "style": "Caption",
+      "text": "Table 1 Common ports to be checked",
+      "equations": [],
+      "field_codes": [
+        "SEQ Table \\* ARABIC"
+      ],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 47,
+      "kind": "table",
+      "style": "",
+      "text": "",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": [
+        [
+          "PORT",
+          "Service",
+          "Meaning",
+          "Preferred Status"
+        ],
+        [
+          "21",
+          "FTP",
+          "Transfer files from one host to another",
+          "Close"
+        ],
+        [
+          "22",
+          "SSH",
+          "Secure File Transfer Protocol",
+          "Close"
+        ],
+        [
+          "23",
+          "Telnet",
+          "provide a bidirectional interactive text-oriented communication",
+          "Close"
+        ],
+        [
+          "80",
+          "HTTP",
+          "Hyper test transfer protocol",
+          "Open"
+        ],
+        [
+          "443",
+          "HTTPS",
+          "Hypertext transfer protocol secured",
+          "Open"
+        ],
+        [
+          "445",
+          "SMB",
+          "Providing shared access to files, printers, serial ports",
+          "Close"
+        ],
+        [
+          "1433",
+          "MSSQL",
+          "Store and retrieve data as requested by other software applications",
+          "Close"
+        ],
+        [
+          "1521",
+          "ORACLE",
+          "Access oracle database from web.",
+          "Close"
+        ],
+        [
+          "3306",
+          "MySQL",
+          "Access MySQL database from web.",
+          "Close"
+        ],
+        [
+          "3389",
+          "Remote Desktop",
+          "allow remote access and remote collaboration",
+          "Close"
+        ]
+      ]
+    },
+    {
+      "index": 48,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 49,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "The Existence of “HTTPS” Token in the Domain Part of the URL",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 50,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "The phishers may add the “HTTPS” token to the domain part of a URL in order to trick users. For example,\nhttp://https-www-paypal-it-webapps-mpp-home.soft-hair.com/.",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 51,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: Using HTTP Token in Domain Part of The URL→ Phishing | Otherwise→ Legitimate]",
+      "equations": [
+        [
+          "Using HTTP Token in Domain Part of The URL→ Phishing",
+          "Otherwise→ Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 52,
+      "kind": "paragraph",
+      "style": "Heading 3",
+      "text": "Abnormal Based Features",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 53,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Request URL",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 54,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Request URL examines whether the external objects contained within a webpage such as images, videos and sounds are loaded from another domain. In legitimate webpages, the webpage address and most of objects embedded within the webpage are sharing the same domain. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 55,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF [EQ: % of Request URL <22% → Legitimate | %of Request URL≥22% and 61%→ Suspicious | Otherwise→ feature=Phishing]",
+      "equations": [
+        [
+          "% of Request URL <22% → Legitimate",
+          "%of Request URL≥22% and 61%→ Suspicious",
+          "Otherwise→ feature=Phishing"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 56,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 57,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "URL of Anchor",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 58,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "An anchor is an element defined by the <a> tag. This feature is treated exactly as “Request URL”. However, for this feature we examine:",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 59,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "If the <a> tags and the website have different domain names. This is similar to request URL feature. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 60,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "If the anchor does not link to any webpage, e.g.:",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 61,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "<a href=“#”>",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 62,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "<a href=“#content”>",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 63,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "<a href=“#skip”>",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 64,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "<a href=“JavaScript ::void(0)”>",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 65,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule:  IF[EQ: % of URL Of Anchor <31%  → Legitimate | % of URL Of Anchor ≥31% And≤67% → Suspicious | Otherwise→ Phishing]",
+      "equations": [
+        [
+          "% of URL Of Anchor <31%  → Legitimate",
+          "% of URL Of Anchor ≥31% And≤67% → Suspicious",
+          "Otherwise→ Phishing"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 66,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 67,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Links in <Meta>, <Script> and <Link> tags",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 68,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Given that our investigation covers all angles likely to be used in the webpage source code, we find that it is common for legitimate websites to use <Meta> tags to offer metadata about the HTML document; <Script> tags to create a client side script; and <Link> tags to retrieve other web resources. It is expected that these tags are linked to the same domain of the webpage. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 69,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: % of Links in \"<Meta>\", \"<Script>\" and \"<Link>\"<17%  → Legitimate | % of Links in <Meta>\", \"<Script>\" and \"<Link>\" ≥17% And≤81% → Suspicious | Otherwise→ Phishing]",
+      "equations": [
+        [
+          "% of Links in \"<Meta>\", \"<Script>\" and \"<Link>\"<17%  → Legitimate",
+          "% of Links in <Meta>\", \"<Script>\" and \"<Link>\" ≥17% And≤81% → Suspicious",
+          "Otherwise→ Phishing"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 70,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 71,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Server Form Handler (SFH)",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 72,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "SFHs that contain an empty string or “about:blank” are considered doubtful because an action should be taken upon the submitted information. In addition, if the domain name in SFHs is different from the domain name of the webpage, this reveals that the webpage is suspicious because the submitted information is rarely handled by external domains. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 73,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: SFH is \"about: blank\" Or Is Empty → Phishing | SFH Refers To A Different Domain→ Suspicious | Otherwise  → Legitimate]",
+      "equations": [
+        [
+          "SFH is \"about: blank\" Or Is Empty → Phishing",
+          "SFH Refers To A Different Domain→ Suspicious",
+          "Otherwise  → Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 74,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Submitting Information to Email",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 75,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Web form allows a user to submit his personal information that is directed to a server for processing. A phisher might redirect the user’s information to his personal email. To that end, a server-side script language might be used such as “mail()” function in PHP. One more client-side function that might be used for this purpose is the “mailto:” function. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 76,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: Using \"mail()\" or \"mailto:\" Function to Submit User Information→ Phishing | Otherwise  → Legitimate]",
+      "equations": [
+        [
+          "Using \"mail()\" or \"mailto:\" Function to Submit User Information→ Phishing",
+          "Otherwise  → Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 77,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Abnormal URL",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 78,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "This feature can be extracted from WHOIS database. For a legitimate website, identity is typically part of its URL. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 79,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF [EQ: The Host Name Is Not Included In URL → Phishing | Otherwise→ Legitimate]",
+      "equations": [
+        [
+          "The Host Name Is Not Included In URL → Phishing",
+          "Otherwise→ Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 80,
+      "kind": "paragraph",
+      "style": "Heading 3",
+      "text": "HTML and JavaScript based Features",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 81,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Website Forwarding",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 82,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "The fine line that distinguishes phishing websites from legitimate ones is how many times a website has been redirected. In our dataset, we find that legitimate websites have been redirected one time max. On the other hand, phishing websites containing this feature have been redirected at least 4 times. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 83,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF [EQ: #ofRedirect Page≤1 → Legitimate | #of Redirect Page≥2 &And<4→ Suspicious | Otherwise → Phishing]",
+      "equations": [
+        [
+          "#ofRedirect Page≤1 → Legitimate",
+          "#of Redirect Page≥2 &And<4→ Suspicious",
+          "Otherwise → Phishing"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 84,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Status Bar Customization",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 85,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Phishers may use JavaScript to show a fake URL in the status bar to users. To extract this feature, we must dig-out the webpage source code, particularly the “onMouseOver” event, and check if it makes any changes on the status bar. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 86,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: onMouseOver Changes Status Bar→ Phishing | It Does't Change Status Bar→Legitimate]",
+      "equations": [
+        [
+          "onMouseOver Changes Status Bar→ Phishing",
+          "It Does't Change Status Bar→Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 87,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Disabling Right Click ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 88,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Phishers use JavaScript to disable the right-click function, so that users cannot view and save the webpage source code. This feature is treated exactly as “Using onMouseOver to hide the Link”. Nonetheless, for this feature, we will search for event “event.button==2” in the webpage source code and check if the right click is disabled. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 89,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: Right Click Disabled → Phishing | Otherwise→Legitimate]",
+      "equations": [
+        [
+          "Right Click Disabled → Phishing",
+          "Otherwise→Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 90,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Using Pop-up Window",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 91,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "It is unusual to find a legitimate website asking users to submit their personal information through a pop-up window. On the other hand, this feature has been used in some legitimate websites and its main goal is to warn users about fraudulent activities or broadcast a welcome announcement, though no personal information was asked to be filled in through these pop-up windows.",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 92,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF [EQ: Popoup Window Contains Text Fields→ Phishing | Otherwise → Legitimate]",
+      "equations": [
+        [
+          "Popoup Window Contains Text Fields→ Phishing",
+          "Otherwise → Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 93,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "IFrame Redirection",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 94,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "IFrame is an HTML tag used to display an additional webpage into one that is currently shown. Phishers can make use of the “iframe” tag and make it invisible i.e. without frame borders. In this regard, phishers make use of the “frameBorder” attribute which causes the browser to render a visual delineation. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 95,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF [EQ: Using iframe→ Phishing | Otherwise → Legitimate]",
+      "equations": [
+        [
+          "Using iframe→ Phishing",
+          "Otherwise → Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 96,
+      "kind": "paragraph",
+      "style": "Heading 3",
+      "text": "Domain based Features",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 97,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Age of Domain",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 98,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "This feature can be extracted from WHOIS database (Whois 2005). Most phishing websites live for a short period of time. By reviewing our dataset, we find that the minimum age of the legitimate domain is 6 months. ",
+      "equations": [],
+      "field_codes": [
+        "CITATION Placeholder11 \\l 1033"
+      ],
+      "citations": [
+        "(Whois 2005)"
+      ],
+      "table_rows": []
+    },
+    {
+      "index": 99,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF [EQ: Age Of Domain≥6 months → Legitimate | Otherwise → Phishing]",
+      "equations": [
+        [
+          "Age Of Domain≥6 months → Legitimate",
+          "Otherwise → Phishing"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 100,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "DNS Record",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 101,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "For phishing websites, either the claimed identity is not recognized by the WHOIS database (Whois 2005) or no records founded for the hostname (Pan and Ding 2006). If the DNS record is empty or not found then the website is classified as “Phishing”, otherwise it is classified as “Legitimate”. ",
+      "equations": [],
+      "field_codes": [
+        "CITATION Placeholder11 \\l 1033",
+        "CITATION Placeholder10 \\t  \\l 1033"
+      ],
+      "citations": [
+        "(Whois 2005)",
+        "(Pan and Ding 2006)"
+      ],
+      "table_rows": []
+    },
+    {
+      "index": 102,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: no DNS Record For The Domain → Phishing | Otherwise→ Legitimate]",
+      "equations": [
+        [
+          "no DNS Record For The Domain → Phishing",
+          "Otherwise→ Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 103,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Website Traffic ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 104,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "This feature measures the popularity of the website by determining the number of visitors and the number of pages they visit. However, since phishing websites live for a short period of time, they may not be recognized by the Alexa database (Alexa the Web Information Company., 1996). By reviewing our dataset, we find that in worst scenarios, legitimate websites ranked among the top 100,000. Furthermore, if the domain has no traffic or is not recognized by the Alexa database, it is classified as “Phishing”. Otherwise, it is classified as “Suspicious”. ",
+      "equations": [],
+      "field_codes": [
+        "CITATION Ale \\l 1033"
+      ],
+      "citations": [
+        "(Alexa the Web Information Company., 1996)"
+      ],
+      "table_rows": []
+    },
+    {
+      "index": 105,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: Website Rank<100,000 → Legitimate | Website Rank>100,000 →Suspicious | Otherwise → Phish]",
+      "equations": [
+        [
+          "Website Rank<100,000 → Legitimate",
+          "Website Rank>100,000 →Suspicious",
+          "Otherwise → Phish"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 106,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "PageRank",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 107,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "PageRank is a value ranging from “0” to “1”. PageRank aims to measure how important a webpage is on the Internet. The greater the PageRank value the more important the webpage. In our datasets, we find that about 95% of phishing webpages have no PageRank. Moreover, we find that the remaining 5% of phishing webpages may reach a PageRank value up to “0.2”. ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 108,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: PageRank<0.2 → Phishing | Otherwise → Legitimate]",
+      "equations": [
+        [
+          "PageRank<0.2 → Phishing",
+          "Otherwise → Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 109,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Google Index",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 110,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "This feature examines whether a website is in Google’s index or not. When a site is indexed by Google, it is displayed on search results (Webmaster resources, 2014). Usually, phishing webpages are merely accessible for a short period and as a result, many phishing webpages may not be found on the Google index. ",
+      "equations": [],
+      "field_codes": [
+        "CITATION Web14 \\l 1033"
+      ],
+      "citations": [
+        "(Webmaster resources, 2014)"
+      ],
+      "table_rows": []
+    },
+    {
+      "index": 111,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: Webpage Indexed by Google → Legitimate | Otherwise → Phishing]",
+      "equations": [
+        [
+          "Webpage Indexed by Google → Legitimate",
+          "Otherwise → Phishing"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 112,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Number of Links Pointing to Page ",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 113,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "The number of links pointing to the webpage indicates its legitimacy level, even if some links are of the same domain (Dean, 2014). In our datasets and due to its short life span, we find that 98% of phishing dataset items have no links pointing to them. On the other hand, legitimate websites have at least 2 external links pointing to them. ",
+      "equations": [],
+      "field_codes": [
+        "CITATION Dea14 \\l 1033"
+      ],
+      "citations": [
+        "(Dean, 2014)"
+      ],
+      "table_rows": []
+    },
+    {
+      "index": 114,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Rule: IF[EQ: #Of Link Pointing to The Webpage=0 → Phishing | #Of Link Pointing to The Webpage>0 and≤2→Suspicious | Otherwise → Legitimate]",
+      "equations": [
+        [
+          "#Of Link Pointing to The Webpage=0 → Phishing",
+          "#Of Link Pointing to The Webpage>0 and≤2→Suspicious",
+          "Otherwise → Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 115,
+      "kind": "paragraph",
+      "style": "Heading 4",
+      "text": "Statistical-Reports Based Feature",
+      "equations": [],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    },
+    {
+      "index": 116,
+      "kind": "paragraph",
+      "style": "Default",
+      "text": "Several parties such as PhishTank (PhishTank Stats, 2010-2012), and StopBadware (StopBadware, 2010-2012) formulate numerous statistical reports on phishing websites at every given period of time; some are monthly and others are quarterly. In our research, we used 2 forms of the top ten statistics from PhishTank: “Top 10 Domains” and “Top 10 IPs” according to statistical-reports published in the last three years, starting in January2010 to November 2012. Whereas for “StopBadware”, we used “Top 50” IP addresses.",
+      "equations": [],
+      "field_codes": [
+        "CITATION Phi12 \\l 1033",
+        "CITATION Sto12 \\l 1033"
+      ],
+      "citations": [
+        "(PhishTank Stats, 2010-2012)",
+        "(StopBadware, 2010-2012)"
+      ],
+      "table_rows": []
+    },
+    {
+      "index": 117,
+      "kind": "paragraph",
+      "style": "Normal",
+      "text": "Rule: IF[EQ: Host Belongs to Top Phishing IPs or Top Phishing Domains → Phishing | Otherwise → Legitimate]",
+      "equations": [
+        [
+          "Host Belongs to Top Phishing IPs or Top Phishing Domains → Phishing",
+          "Otherwise → Legitimate"
+        ]
+      ],
+      "field_codes": [],
+      "citations": [],
+      "table_rows": []
+    }
+  ],
+  "bibliography": [
+    {
+      "Tag": "Ram12",
+      "SourceType": "ConferenceProceedings",
+      "Guid": "{816CF2D7-C75E-4255-AD52-C52D08A5F9E9}",
+      "Title": "An Assessment of Features Related to Phishing Websites using an Automated Technique",
+      "Year": "2012",
+      "City": "London",
+      "Publisher": "ICITST",
+      "Author": "MohammadRMThabtahFMcCluskeyL",
+      "ConferenceName": "The 7th International Conference for Internet Technology and Secured Transactions (ICITST-2012)",
+      "RefOrder": "25"
+    },
+    {
+      "Tag": "Moh",
+      "SourceType": "JournalArticle",
+      "Guid": "{5E04443D-D1EA-422C-A37B-E3F006073C82}",
+      "Author": "MohammadMustafaRamiThabtahFadiMcCluskeyLee",
+      "Title": "Intelligent Rule based Phishing Websites Classification",
+      "JournalName": "IET Information Security",
+      "Year": "2013",
+      "Month": "July",
+      "Volume": "7",
+      "Issue": "3",
+      "RefOrder": "26"
+    },
+    {
+      "Tag": "Placeholder11",
+      "SourceType": "InternetSite",
+      "Guid": "{6C9887B6-2338-434C-8E3F-3A1F1E415BBF}",
+      "Title": "WhoIS",
+      "URL": "http://who.is/",
+      "Year": "2005",
+      "YearAccessed": "2012",
+      "MonthAccessed": "March",
+      "DayAccessed": "25",
+      "Author": "Whois",
+      "RefOrder": "27"
+    },
+    {
+      "Tag": "Placeholder10",
+      "SourceType": "ConferenceProceedings",
+      "Guid": "{1DC079B1-455C-40F4-90D9-75EC65FB2F38}",
+      "Title": "Anomaly Based Web Phishing Page Detection",
+      "Pages": "381-392",
+      "Year": "2006",
+      "ConferenceName": "The 22nd Annual Computer Security Applications Conference (ACSAC ).",
+      "Publisher": "IEEE",
+      "Author": "PanYing DingXuhua ",
+      "DOI": "10.1109/ACSAC.2006.13",
+      "City": "Miami Beach, Florida, USA.",
+      "RefOrder": "13"
+    },
+    {
+      "Tag": "Ale",
+      "SourceType": "InternetSite",
+      "Guid": "{00ED5FE4-A677-481C-8D2C-B1E659B259B1}",
+      "Title": "Alexa the Web Information Company",
+      "URL": "http://www.alexa.com/",
+      "YearAccessed": "2011",
+      "MonthAccessed": "November",
+      "Year": "1996",
+      "Author": "Alexa the Web Information Company.",
+      "DayAccessed": "10",
+      "RefOrder": "28"
+    },
+    {
+      "Tag": "Web14",
+      "SourceType": "InternetSite",
+      "Guid": "{5E351006-3E11-49A4-9788-F688EB908C36}",
+      "Title": "Site removed from the Google index",
+      "InternetSiteTitle": "Google Webmaster Tools",
+      "Year": "2014",
+      "Month": "Feb",
+      "Day": "4",
+      "URL": "https://support.google.com/webmasters/answer/40052?hl=en",
+      "Author": "Webmaster resources",
+      "RefOrder": "29"
+    },
+    {
+      "Tag": "Dea14",
+      "SourceType": "InternetSite",
+      "Guid": "{E3AB3B74-8592-4AA9-B8D4-03B558B62995}",
+      "Title": "Google’s 200 Ranking Factors: The Complete List",
+      "InternetSiteTitle": "Backlink",
+      "Year": "2014",
+      "Month": "Feb",
+      "Day": "4",
+      "URL": "http://backlinko.com/google-ranking-factors",
+      "Author": "DeanBrian",
+      "RefOrder": "30"
+    },
+    {
+      "Tag": "Phi12",
+      "SourceType": "InternetSite",
+      "Guid": "{8B2EEEB4-E514-4598-8D06-634CBF73CF2F}",
+      "Title": "PhishTank Stats",
+      "InternetSiteTitle": "PhishTank Stats",
+      "Year": "2010-2012",
+      "URL": "http://www.phishtank.com/stats.php",
+      "Author": "PhishTank Stats",
+      "RefOrder": "31"
+    },
+    {
+      "Tag": "Sto12",
+      "SourceType": "InternetSite",
+      "Guid": "{19A24A2A-0E7F-4A32-B89D-C9EDB05525A3}",
+      "Title": "StopBadware",
+      "InternetSiteTitle": "StopBadware",
+      "Year": "2010-2012",
+      "URL": "https://www.stopbadware.org/top-50",
+      "Author": "StopBadware",
+      "RefOrder": "32"
+    }
+  ],
+  "feature_sections": [
+    {
+      "order": 1,
+      "category": "Address Bar based Features",
+      "heading": "Using the IP Address",
+      "description": [
+        "If an IP address is used as an alternative of the domain name in the URL, such as “http://125.98.3.123/fake.html”, users can be sure that someone is trying to steal their personal information. Sometimes, the IP address is even transformed into hexadecimal code as shown in the following link “http://0x58.0xCC.0xCA.0x62/2/paypal.ca/index.html”."
+      ],
+      "rule_rows": [
+        "If The Domain Part has an IP Address → Phishing",
+        "Otherwise→ Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 2,
+      "category": "Address Bar based Features",
+      "heading": "Long URL to Hide the Suspicious Part",
+      "description": [
+        "Phishers can use long URL to hide the doubtful part in the address bar. For example:",
+        "http://federmacedoadv.com.br/3f/aze/ab51e2e319e51502f416dbe46b773a5e/?cmd=_home&amp;dispatch=11004d58f5b74f8dc1e7c2e8dd4105e811004d58f5b74f8dc1e7c2e8dd4105e8@phishing.website.html",
+        "To ensure accuracy of our study, we calculated the length of URLs in the dataset and produced an average URL length. The results showed that if the length of the URL is greater than or equal 54 characters then the URL classified as phishing. By reviewing our dataset we were able to find 1220 URLs lengths equals to 54 or more which constitute 48.8% of the total dataset size.",
+        "We have been able to update this feature rule by using a method based on frequency and thus improving upon its accuracy."
+      ],
+      "rule_rows": [
+        "URL length<54 → feature=Legitimate",
+        "else if URL length≥54 and ≤75 → feature=Suspicious",
+        "otherwise→ feature=Phishing"
+      ],
+      "tables": []
+    },
+    {
+      "order": 3,
+      "category": "Address Bar based Features",
+      "heading": "Using URL Shortening Services “TinyURL”",
+      "description": [
+        "URL shortening is a method on the “World Wide Web” in which a URL may be made considerably smaller in length and still lead to the required webpage. This is accomplished by means of an “HTTP Redirect” on a domain name that is short, which links to the webpage that has a long URL. For example, the URL “http://portal.hud.ac.uk/” can be shortened to “bit.ly/19DXSk4”."
+      ],
+      "rule_rows": [
+        "TinyURL → Phishing",
+        "Otherwise→ Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 4,
+      "category": "Address Bar based Features",
+      "heading": "URL’s having “@” Symbol",
+      "description": [
+        "Using “@” symbol in the URL leads the browser to ignore everything preceding the “@” symbol and the real address often follows the “@” symbol."
+      ],
+      "rule_rows": [
+        "Url Having @ Symbol→ Phishing",
+        "Otherwise→ Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 5,
+      "category": "Address Bar based Features",
+      "heading": "Redirecting using “//”",
+      "description": [
+        "The existence of “//” within the URL path means that the user will be redirected to another website. An example of such URL’s is: “http://www.legitimate.com//http://www.phishing.com”. We examin the location where the “//” appears. We find that if the URL starts with “HTTP”, that means the “//” should appear in the sixth position. However, if the URL employs “HTTPS” then the “//” should appear in seventh position."
+      ],
+      "rule_rows": [
+        "ThePosition of the Last Occurrence of \"//\" in the URL > 7→ Phishing",
+        "Otherwise→ Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 6,
+      "category": "Address Bar based Features",
+      "heading": "Adding Prefix or Suffix Separated by (-) to the Domain",
+      "description": [
+        "The dash symbol is rarely used in legitimate URLs. Phishers tend to add prefixes or suffixes separated by (-) to the domain name so that users feel that they are dealing with a legitimate webpage. For example http://www.Confirme-paypal.com/."
+      ],
+      "rule_rows": [
+        "Domain Name Part Includes (-) Symbol → Phishing",
+        "Otherwise → Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 7,
+      "category": "Address Bar based Features",
+      "heading": "Sub Domain and Multi Sub Domains",
+      "description": [
+        "Let us assume we have the following link: http://www.hud.ac.uk/students/. A domain name might include the country-code top-level domains (ccTLD), which in our example is “uk”. The “ac” part is shorthand for “academic”, the combined “ac.uk” is called a second-level domain (SLD) and “hud” is the actual name of the domain. To produce a rule for extracting this feature, we firstly have to omit the (www.) from the URL which is in fact a sub domain in itself. Then, we have to remove the (ccTLD) if it exists. Finally, we count the remaining dots. If the number of dots is greater than one, then the URL is classified as “Suspicious” since it has one sub domain. However, if the dots are greater than two, it is classified as “Phishing” since it will have multiple sub domains. Otherwise, if the URL has no sub domains, we will assign “Legitimate” to the feature."
+      ],
+      "rule_rows": [
+        "Dots In Domain Part=1 → Legitimate",
+        "Dots In Domain Part=2 → Suspicious",
+        "Otherwise→ Phishing"
+      ],
+      "tables": []
+    },
+    {
+      "order": 8,
+      "category": "Address Bar based Features",
+      "heading": "HTTPS (Hyper Text Transfer Protocol with Secure Sockets Layer)",
+      "description": [
+        "The existence of HTTPS is very important in giving the impression of website legitimacy, but this is clearly not enough. The authors in (Mohammad, Thabtah and McCluskey 2012) (Mohammad, Thabtah and McCluskey 2013) suggest checking the certificate assigned with HTTPS including the extent of the trust certificate issuer, and the certificate age. Certificate Authorities that are consistently listed among the top trustworthy names include: “GeoTrust, GoDaddy, Network Solutions, Thawte, Comodo, Doster and VeriSign”. Furthermore, by testing out our datasets, we find that the minimum age of a reputable certificate is two years."
+      ],
+      "rule_rows": [
+        "Use https and Issuer Is Trusted &and Age of Certificate≥ 1 Years → Legitimate",
+        "Using https and Issuer Is Not Trusted  → Suspicious",
+        "Otherwise→ Phishing"
+      ],
+      "tables": []
+    },
+    {
+      "order": 9,
+      "category": "Address Bar based Features",
+      "heading": "Domain Registration Length",
+      "description": [
+        "Based on the fact that a phishing website lives for a short period of time, we believe that trustworthy domains are regularly paid for several years in advance. In our dataset, we find that the longest fraudulent domains have been used for one year only."
+      ],
+      "rule_rows": [
+        "Domains Expires on≤ 1 years → Phishing",
+        "Otherwise→ Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 10,
+      "category": "Address Bar based Features",
+      "heading": "Favicon",
+      "description": [
+        "A favicon is a graphic image (icon) associated with a specific webpage. Many existing user agents such as graphical browsers and newsreaders show favicon as a visual reminder of the website identity in the address bar. If the favicon is loaded from a domain other than that shown in the address bar, then the webpage is likely to be considered a Phishing attempt."
+      ],
+      "rule_rows": [
+        "Favicon Loaded From External Domain→ Phishing",
+        "Otherwise→ Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 11,
+      "category": "Address Bar based Features",
+      "heading": "Using Non-Standard Port",
+      "description": [
+        "This feature is useful in validating if a particular service (e.g. HTTP) is up or down on a specific server. In the aim of controlling intrusions, it is much better to merely open ports that you need. Several firewalls, Proxy and Network Address Translation (NAT) servers will, by default, block all or most of the ports and only open the ones selected. If all ports are open, phishers can run almost any service they want and as a result, user information is threatened. The most important ports and their preferred status are shown in Table 2."
+      ],
+      "rule_rows": [
+        "Port # is of the Preffered Status→ Phishing",
+        "Otherwise→ Legitimate"
+      ],
+      "tables": [
+        [
+          [
+            "PORT",
+            "Service",
+            "Meaning",
+            "Preferred Status"
+          ],
+          [
+            "21",
+            "FTP",
+            "Transfer files from one host to another",
+            "Close"
+          ],
+          [
+            "22",
+            "SSH",
+            "Secure File Transfer Protocol",
+            "Close"
+          ],
+          [
+            "23",
+            "Telnet",
+            "provide a bidirectional interactive text-oriented communication",
+            "Close"
+          ],
+          [
+            "80",
+            "HTTP",
+            "Hyper test transfer protocol",
+            "Open"
+          ],
+          [
+            "443",
+            "HTTPS",
+            "Hypertext transfer protocol secured",
+            "Open"
+          ],
+          [
+            "445",
+            "SMB",
+            "Providing shared access to files, printers, serial ports",
+            "Close"
+          ],
+          [
+            "1433",
+            "MSSQL",
+            "Store and retrieve data as requested by other software applications",
+            "Close"
+          ],
+          [
+            "1521",
+            "ORACLE",
+            "Access oracle database from web.",
+            "Close"
+          ],
+          [
+            "3306",
+            "MySQL",
+            "Access MySQL database from web.",
+            "Close"
+          ],
+          [
+            "3389",
+            "Remote Desktop",
+            "allow remote access and remote collaboration",
+            "Close"
+          ]
+        ]
+      ]
+    },
+    {
+      "order": 12,
+      "category": "Address Bar based Features",
+      "heading": "The Existence of “HTTPS” Token in the Domain Part of the URL",
+      "description": [
+        "The phishers may add the “HTTPS” token to the domain part of a URL in order to trick users. For example,\nhttp://https-www-paypal-it-webapps-mpp-home.soft-hair.com/."
+      ],
+      "rule_rows": [
+        "Using HTTP Token in Domain Part of The URL→ Phishing",
+        "Otherwise→ Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 13,
+      "category": "Abnormal Based Features",
+      "heading": "Request URL",
+      "description": [
+        "Request URL examines whether the external objects contained within a webpage such as images, videos and sounds are loaded from another domain. In legitimate webpages, the webpage address and most of objects embedded within the webpage are sharing the same domain."
+      ],
+      "rule_rows": [
+        "% of Request URL <22% → Legitimate",
+        "%of Request URL≥22% and 61%→ Suspicious",
+        "Otherwise→ feature=Phishing"
+      ],
+      "tables": []
+    },
+    {
+      "order": 14,
+      "category": "Abnormal Based Features",
+      "heading": "URL of Anchor",
+      "description": [
+        "An anchor is an element defined by the <a> tag. This feature is treated exactly as “Request URL”. However, for this feature we examine:",
+        "If the <a> tags and the website have different domain names. This is similar to request URL feature.",
+        "If the anchor does not link to any webpage, e.g.:",
+        "<a href=“#”>",
+        "<a href=“#content”>",
+        "<a href=“#skip”>",
+        "<a href=“JavaScript ::void(0)”>"
+      ],
+      "rule_rows": [
+        "% of URL Of Anchor <31%  → Legitimate",
+        "% of URL Of Anchor ≥31% And≤67% → Suspicious",
+        "Otherwise→ Phishing"
+      ],
+      "tables": []
+    },
+    {
+      "order": 15,
+      "category": "Abnormal Based Features",
+      "heading": "Links in <Meta>, <Script> and <Link> tags",
+      "description": [
+        "Given that our investigation covers all angles likely to be used in the webpage source code, we find that it is common for legitimate websites to use <Meta> tags to offer metadata about the HTML document; <Script> tags to create a client side script; and <Link> tags to retrieve other web resources. It is expected that these tags are linked to the same domain of the webpage."
+      ],
+      "rule_rows": [
+        "% of Links in \"<Meta>\", \"<Script>\" and \"<Link>\"<17%  → Legitimate",
+        "% of Links in <Meta>\", \"<Script>\" and \"<Link>\" ≥17% And≤81% → Suspicious",
+        "Otherwise→ Phishing"
+      ],
+      "tables": []
+    },
+    {
+      "order": 16,
+      "category": "Abnormal Based Features",
+      "heading": "Server Form Handler (SFH)",
+      "description": [
+        "SFHs that contain an empty string or “about:blank” are considered doubtful because an action should be taken upon the submitted information. In addition, if the domain name in SFHs is different from the domain name of the webpage, this reveals that the webpage is suspicious because the submitted information is rarely handled by external domains."
+      ],
+      "rule_rows": [
+        "SFH is \"about: blank\" Or Is Empty → Phishing",
+        "SFH Refers To A Different Domain→ Suspicious",
+        "Otherwise  → Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 17,
+      "category": "Abnormal Based Features",
+      "heading": "Submitting Information to Email",
+      "description": [
+        "Web form allows a user to submit his personal information that is directed to a server for processing. A phisher might redirect the user’s information to his personal email. To that end, a server-side script language might be used such as “mail()” function in PHP. One more client-side function that might be used for this purpose is the “mailto:” function."
+      ],
+      "rule_rows": [
+        "Using \"mail()\" or \"mailto:\" Function to Submit User Information→ Phishing",
+        "Otherwise  → Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 18,
+      "category": "Abnormal Based Features",
+      "heading": "Abnormal URL",
+      "description": [
+        "This feature can be extracted from WHOIS database. For a legitimate website, identity is typically part of its URL."
+      ],
+      "rule_rows": [
+        "The Host Name Is Not Included In URL → Phishing",
+        "Otherwise→ Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 19,
+      "category": "HTML and JavaScript based Features",
+      "heading": "Website Forwarding",
+      "description": [
+        "The fine line that distinguishes phishing websites from legitimate ones is how many times a website has been redirected. In our dataset, we find that legitimate websites have been redirected one time max. On the other hand, phishing websites containing this feature have been redirected at least 4 times."
+      ],
+      "rule_rows": [
+        "#ofRedirect Page≤1 → Legitimate",
+        "#of Redirect Page≥2 &And<4→ Suspicious",
+        "Otherwise → Phishing"
+      ],
+      "tables": []
+    },
+    {
+      "order": 20,
+      "category": "HTML and JavaScript based Features",
+      "heading": "Status Bar Customization",
+      "description": [
+        "Phishers may use JavaScript to show a fake URL in the status bar to users. To extract this feature, we must dig-out the webpage source code, particularly the “onMouseOver” event, and check if it makes any changes on the status bar."
+      ],
+      "rule_rows": [
+        "onMouseOver Changes Status Bar→ Phishing",
+        "It Does't Change Status Bar→Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 21,
+      "category": "HTML and JavaScript based Features",
+      "heading": "Disabling Right Click",
+      "description": [
+        "Phishers use JavaScript to disable the right-click function, so that users cannot view and save the webpage source code. This feature is treated exactly as “Using onMouseOver to hide the Link”. Nonetheless, for this feature, we will search for event “event.button==2” in the webpage source code and check if the right click is disabled."
+      ],
+      "rule_rows": [
+        "Right Click Disabled → Phishing",
+        "Otherwise→Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 22,
+      "category": "HTML and JavaScript based Features",
+      "heading": "Using Pop-up Window",
+      "description": [
+        "It is unusual to find a legitimate website asking users to submit their personal information through a pop-up window. On the other hand, this feature has been used in some legitimate websites and its main goal is to warn users about fraudulent activities or broadcast a welcome announcement, though no personal information was asked to be filled in through these pop-up windows."
+      ],
+      "rule_rows": [
+        "Popoup Window Contains Text Fields→ Phishing",
+        "Otherwise → Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 23,
+      "category": "HTML and JavaScript based Features",
+      "heading": "IFrame Redirection",
+      "description": [
+        "IFrame is an HTML tag used to display an additional webpage into one that is currently shown. Phishers can make use of the “iframe” tag and make it invisible i.e. without frame borders. In this regard, phishers make use of the “frameBorder” attribute which causes the browser to render a visual delineation."
+      ],
+      "rule_rows": [
+        "Using iframe→ Phishing",
+        "Otherwise → Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 24,
+      "category": "Domain based Features",
+      "heading": "Age of Domain",
+      "description": [
+        "This feature can be extracted from WHOIS database (Whois 2005). Most phishing websites live for a short period of time. By reviewing our dataset, we find that the minimum age of the legitimate domain is 6 months."
+      ],
+      "rule_rows": [
+        "Age Of Domain≥6 months → Legitimate",
+        "Otherwise → Phishing"
+      ],
+      "tables": []
+    },
+    {
+      "order": 25,
+      "category": "Domain based Features",
+      "heading": "DNS Record",
+      "description": [
+        "For phishing websites, either the claimed identity is not recognized by the WHOIS database (Whois 2005) or no records founded for the hostname (Pan and Ding 2006). If the DNS record is empty or not found then the website is classified as “Phishing”, otherwise it is classified as “Legitimate”."
+      ],
+      "rule_rows": [
+        "no DNS Record For The Domain → Phishing",
+        "Otherwise→ Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 26,
+      "category": "Domain based Features",
+      "heading": "Website Traffic",
+      "description": [
+        "This feature measures the popularity of the website by determining the number of visitors and the number of pages they visit. However, since phishing websites live for a short period of time, they may not be recognized by the Alexa database (Alexa the Web Information Company., 1996). By reviewing our dataset, we find that in worst scenarios, legitimate websites ranked among the top 100,000. Furthermore, if the domain has no traffic or is not recognized by the Alexa database, it is classified as “Phishing”. Otherwise, it is classified as “Suspicious”."
+      ],
+      "rule_rows": [
+        "Website Rank<100,000 → Legitimate",
+        "Website Rank>100,000 →Suspicious",
+        "Otherwise → Phish"
+      ],
+      "tables": []
+    },
+    {
+      "order": 27,
+      "category": "Domain based Features",
+      "heading": "PageRank",
+      "description": [
+        "PageRank is a value ranging from “0” to “1”. PageRank aims to measure how important a webpage is on the Internet. The greater the PageRank value the more important the webpage. In our datasets, we find that about 95% of phishing webpages have no PageRank. Moreover, we find that the remaining 5% of phishing webpages may reach a PageRank value up to “0.2”."
+      ],
+      "rule_rows": [
+        "PageRank<0.2 → Phishing",
+        "Otherwise → Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 28,
+      "category": "Domain based Features",
+      "heading": "Google Index",
+      "description": [
+        "This feature examines whether a website is in Google’s index or not. When a site is indexed by Google, it is displayed on search results (Webmaster resources, 2014). Usually, phishing webpages are merely accessible for a short period and as a result, many phishing webpages may not be found on the Google index."
+      ],
+      "rule_rows": [
+        "Webpage Indexed by Google → Legitimate",
+        "Otherwise → Phishing"
+      ],
+      "tables": []
+    },
+    {
+      "order": 29,
+      "category": "Domain based Features",
+      "heading": "Number of Links Pointing to Page",
+      "description": [
+        "The number of links pointing to the webpage indicates its legitimacy level, even if some links are of the same domain (Dean, 2014). In our datasets and due to its short life span, we find that 98% of phishing dataset items have no links pointing to them. On the other hand, legitimate websites have at least 2 external links pointing to them."
+      ],
+      "rule_rows": [
+        "#Of Link Pointing to The Webpage=0 → Phishing",
+        "#Of Link Pointing to The Webpage>0 and≤2→Suspicious",
+        "Otherwise → Legitimate"
+      ],
+      "tables": []
+    },
+    {
+      "order": 30,
+      "category": "Domain based Features",
+      "heading": "Statistical-Reports Based Feature",
+      "description": [
+        "Several parties such as PhishTank (PhishTank Stats, 2010-2012), and StopBadware (StopBadware, 2010-2012) formulate numerous statistical reports on phishing websites at every given period of time; some are monthly and others are quarterly. In our research, we used 2 forms of the top ten statistics from PhishTank: “Top 10 Domains” and “Top 10 IPs” according to statistical-reports published in the last three years, starting in January2010 to November 2012. Whereas for “StopBadware”, we used “Top 50” IP addresses."
+      ],
+      "rule_rows": [
+        "Host Belongs to Top Phishing IPs or Top Phishing Domains → Phishing",
+        "Otherwise → Legitimate"
+      ],
+      "tables": []
+    }
+  ]
+}

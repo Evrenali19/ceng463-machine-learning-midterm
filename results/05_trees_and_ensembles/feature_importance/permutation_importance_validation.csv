@@ -1,0 +1,241 @@
+family,model,metric,feature,baseline_score,importance_mean,importance_sd,n_repeats_with_drop_gt_0,within_2sd_of_zero,rank_within_model
+decision_tree,Decision Tree,macro_f1,having_IP_Address,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,URL_Length,0.9238911676708753,0.005384991517084833,0.0011551228019650592,30,False,9
+decision_tree,Decision Tree,macro_f1,Shortining_Service,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,having_At_Symbol,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,double_slash_redirecting,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,Prefix_Suffix,0.9238911676708753,0.018517700204329048,0.0043906786939020255,30,False,4
+decision_tree,Decision Tree,macro_f1,having_Sub_Domain,0.9238911676708753,0.017912761350049714,0.003182976973738133,30,False,5
+decision_tree,Decision Tree,macro_f1,SSLfinal_State,0.9238911676708753,0.1279716327928703,0.00887992002599191,30,False,2
+decision_tree,Decision Tree,macro_f1,Domain_registeration_length,0.9238911676708753,0.012820546503046214,0.0025435358747992955,30,False,7
+decision_tree,Decision Tree,macro_f1,Favicon,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,port,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,HTTPS_token,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,Request_URL,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,URL_of_Anchor,0.9238911676708753,0.15413317596239381,0.008081111277092594,30,False,1
+decision_tree,Decision Tree,macro_f1,Links_in_tags,0.9238911676708753,0.013952446147342756,0.0026487522526635232,30,False,6
+decision_tree,Decision Tree,macro_f1,SFH,0.9238911676708753,-3.0358382275700684e-05,0.000543290117126122,12,True,30
+decision_tree,Decision Tree,macro_f1,Submitting_to_email,0.9238911676708753,0.0021633838665143347,0.0004840982498507769,30,False,10
+decision_tree,Decision Tree,macro_f1,Abnormal_URL,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,Redirect,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,on_mouseover,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,RightClick,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,popUpWidnow,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,Iframe,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,age_of_domain,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,DNSRecord,0.9238911676708753,0.002037120605681005,0.001339615891196331,27,True,11
+decision_tree,Decision Tree,macro_f1,web_traffic,0.9238911676708753,0.02598486639298012,0.003240329502767741,30,False,3
+decision_tree,Decision Tree,macro_f1,Page_Rank,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,macro_f1,Google_Index,0.9238911676708753,0.0013936433354730048,0.0007948763428136845,29,True,12
+decision_tree,Decision Tree,macro_f1,Links_pointing_to_page,0.9238911676708753,0.012483734613006192,0.0028647190670205106,30,False,8
+decision_tree,Decision Tree,macro_f1,Statistical_report,0.9238911676708753,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,having_IP_Address,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,URL_Length,0.9246987951807228,0.0053815261044176405,0.0011528273168198708,30,False,9
+decision_tree,Decision Tree,accuracy,Shortining_Service,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,having_At_Symbol,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,double_slash_redirecting,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,Prefix_Suffix,0.9246987951807228,0.017851405622489925,0.004261051747038004,30,False,5
+decision_tree,Decision Tree,accuracy,having_Sub_Domain,0.9246987951807228,0.01805220883534133,0.003178087525337287,30,False,4
+decision_tree,Decision Tree,accuracy,SSLfinal_State,0.9246987951807228,0.12837349397590356,0.008905820574353561,30,False,2
+decision_tree,Decision Tree,accuracy,Domain_registeration_length,0.9246987951807228,0.01277108433734937,0.0025434721339066655,30,False,7
+decision_tree,Decision Tree,accuracy,Favicon,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,port,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,HTTPS_token,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,Request_URL,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,URL_of_Anchor,0.9246987951807228,0.15455823293172688,0.008130943372399,30,False,1
+decision_tree,Decision Tree,accuracy,Links_in_tags,0.9246987951807228,0.013855421686746949,0.0026304454447892063,30,False,6
+decision_tree,Decision Tree,accuracy,SFH,0.9246987951807228,-4.016064257031567e-05,0.0005373127775204779,8,True,30
+decision_tree,Decision Tree,accuracy,Submitting_to_email,0.9246987951807228,0.0021686746987951513,0.0004819277108433588,30,False,10
+decision_tree,Decision Tree,accuracy,Abnormal_URL,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,Redirect,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,on_mouseover,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,RightClick,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,popUpWidnow,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,Iframe,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,age_of_domain,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,DNSRecord,0.9246987951807228,0.0020481927710843005,0.0013343974076976935,27,True,11
+decision_tree,Decision Tree,accuracy,web_traffic,0.9246987951807228,0.025742971887550165,0.003258708879534265,30,False,3
+decision_tree,Decision Tree,accuracy,Page_Rank,0.9246987951807228,0.0,0.0,0,True,13
+decision_tree,Decision Tree,accuracy,Google_Index,0.9246987951807228,0.0014056224899597902,0.0007981769845121232,29,True,12
+decision_tree,Decision Tree,accuracy,Links_pointing_to_page,0.9246987951807228,0.012489959839357401,0.0028465935978585315,30,False,8
+decision_tree,Decision Tree,accuracy,Statistical_report,0.9246987951807228,0.0,0.0,0,True,13
+random_forest,Random Forest,macro_f1,having_IP_Address,0.9365528312343532,-0.0023610818531289027,0.0022418135923621533,6,True,29
+random_forest,Random Forest,macro_f1,URL_Length,0.9365528312343532,0.001460799630750076,0.0010366332122652522,28,True,13
+random_forest,Random Forest,macro_f1,Shortining_Service,0.9365528312343532,-0.0010494981086475545,0.0007323486280201649,1,True,26
+random_forest,Random Forest,macro_f1,having_At_Symbol,0.9365528312343532,-0.00044220385797211583,0.0010410249174352807,10,True,24
+random_forest,Random Forest,macro_f1,double_slash_redirecting,0.9365528312343532,1.7675108491747398e-05,0.0008708293862686532,10,True,21
+random_forest,Random Forest,macro_f1,Prefix_Suffix,0.9365528312343532,0.040917501674481355,0.005368261850098713,30,False,3
+random_forest,Random Forest,macro_f1,having_Sub_Domain,0.9365528312343532,0.009315995932051561,0.0025317359692043876,30,False,6
+random_forest,Random Forest,macro_f1,SSLfinal_State,0.9365528312343532,0.13090614236469367,0.008261538132182339,30,False,1
+random_forest,Random Forest,macro_f1,Domain_registeration_length,0.9365528312343532,0.004293772700059358,0.002115252166762758,29,False,9
+random_forest,Random Forest,macro_f1,Favicon,0.9365528312343532,0.0016808140559432065,0.0011596745058385794,27,True,11
+random_forest,Random Forest,macro_f1,port,0.9365528312343532,0.0007306541061288807,0.0007150689953159021,22,True,15
+random_forest,Random Forest,macro_f1,HTTPS_token,0.9365528312343532,-0.0002541299853948057,0.0009531588040501334,10,True,23
+random_forest,Random Forest,macro_f1,Request_URL,0.9365528312343532,0.004885053829394633,0.0023440814457149255,29,False,7
+random_forest,Random Forest,macro_f1,URL_of_Anchor,0.9365528312343532,0.10783264129616012,0.006859899767147576,30,False,2
+random_forest,Random Forest,macro_f1,Links_in_tags,0.9365528312343532,0.012930434327884361,0.002454626345014101,30,False,4
+random_forest,Random Forest,macro_f1,SFH,0.9365528312343532,0.004527834116890553,0.0017214484850362828,30,False,8
+random_forest,Random Forest,macro_f1,Submitting_to_email,0.9365528312343532,0.0025211500220039076,0.001069150819457729,30,False,10
+random_forest,Random Forest,macro_f1,Abnormal_URL,0.9365528312343532,-9.842845355279757e-05,0.0006156630951919543,7,True,22
+random_forest,Random Forest,macro_f1,Redirect,0.9365528312343532,-0.0014712563239819732,0.0012272203293926351,4,True,27
+random_forest,Random Forest,macro_f1,on_mouseover,0.9365528312343532,-0.0017132435100151685,0.0004615610495261254,0,True,28
+random_forest,Random Forest,macro_f1,RightClick,0.9365528312343532,6.188512128066926e-05,0.00018565536384200778,3,True,20
+random_forest,Random Forest,macro_f1,popUpWidnow,0.9365528312343532,0.00044438719914466167,0.001241203657273688,18,True,19
+random_forest,Random Forest,macro_f1,Iframe,0.9365528312343532,-0.0006404442700638298,0.0006223104322718647,2,True,25
+random_forest,Random Forest,macro_f1,age_of_domain,0.9365528312343532,0.0005916494243755251,0.0013190564744983689,18,True,18
+random_forest,Random Forest,macro_f1,DNSRecord,0.9365528312343532,0.0006931060034060262,0.0019099075996096232,20,True,16
+random_forest,Random Forest,macro_f1,web_traffic,0.9365528312343532,0.012797024846498417,0.0030411992983721795,30,False,5
+random_forest,Random Forest,macro_f1,Page_Rank,0.9365528312343532,0.0006781213310701991,0.0017284187458714885,20,True,17
+random_forest,Random Forest,macro_f1,Google_Index,0.9365528312343532,-0.0031388185518555676,0.0022695622385597437,1,True,30
+random_forest,Random Forest,macro_f1,Links_pointing_to_page,0.9365528312343532,0.0016036197312461716,0.002062354329196183,22,True,12
+random_forest,Random Forest,macro_f1,Statistical_report,0.9365528312343532,0.0012423710870120507,0.0010543120108372148,23,True,14
+random_forest,Random Forest,accuracy,having_IP_Address,0.9373493975903614,-0.002389558232931762,0.002229639160409706,2,True,29
+random_forest,Random Forest,accuracy,URL_Length,0.9373493975903614,0.0014257028112449443,0.0010256701035439464,27,True,13
+random_forest,Random Forest,accuracy,Shortining_Service,0.9373493975903614,-0.001044176706827345,0.0007284480782014961,0,True,26
+random_forest,Random Forest,accuracy,having_At_Symbol,0.9373493975903614,-0.0004417670682731245,0.0010309636669071011,7,True,24
+random_forest,Random Forest,accuracy,double_slash_redirecting,0.9373493975903614,4.016064257024536e-05,0.0008650867160055403,10,True,21
+random_forest,Random Forest,accuracy,Prefix_Suffix,0.9373493975903614,0.03933734939759034,0.0051402877060221265,30,False,3
+random_forest,Random Forest,accuracy,having_Sub_Domain,0.9373493975903614,0.009317269076305172,0.002516377541818562,30,False,6
+random_forest,Random Forest,accuracy,SSLfinal_State,0.9373493975903614,0.1312248995983935,0.008273116738763962,30,False,1
+random_forest,Random Forest,accuracy,Domain_registeration_length,0.9373493975903614,0.0042771084337348995,0.002100386248571249,29,False,9
+random_forest,Random Forest,accuracy,Favicon,0.9373493975903614,0.0017068273092369173,0.0011544001888999917,27,True,11
+random_forest,Random Forest,accuracy,port,0.9373493975903614,0.000742971887550159,0.0007073861427232344,22,True,15
+random_forest,Random Forest,accuracy,HTTPS_token,0.9373493975903614,-0.00022088353413658816,0.0009394929771316919,10,True,23
+random_forest,Random Forest,accuracy,Request_URL,0.9373493975903614,0.004939759036144542,0.0023351954634709413,29,False,7
+random_forest,Random Forest,accuracy,URL_of_Anchor,0.9373493975903614,0.10847389558232927,0.006907046767152246,30,False,2
+random_forest,Random Forest,accuracy,Links_in_tags,0.9373493975903614,0.012951807228915627,0.002433367104096499,30,False,4
+random_forest,Random Forest,accuracy,SFH,0.9373493975903614,0.004377510040160611,0.0016891358108283598,29,False,8
+random_forest,Random Forest,accuracy,Submitting_to_email,0.9373493975903614,0.0024899598393573956,0.0010518715545147549,30,False,10
+random_forest,Random Forest,accuracy,Abnormal_URL,0.9373493975903614,-0.00010040160642572626,0.0006040806809836007,5,True,22
+random_forest,Random Forest,accuracy,Redirect,0.9373493975903614,-0.0014658634538153006,0.001221603307169092,3,True,27
+random_forest,Random Forest,accuracy,on_mouseover,0.9373493975903614,-0.0016666666666666904,0.00045834185584390467,0,True,28
+random_forest,Random Forest,accuracy,RightClick,0.9373493975903614,6.0240963855418e-05,0.00018072289156625398,3,True,20
+random_forest,Random Forest,accuracy,popUpWidnow,0.9373493975903614,0.0004417670682730505,0.001233918995641542,17,True,19
+random_forest,Random Forest,accuracy,Iframe,0.9373493975903614,-0.0006425702811245326,0.00062086846721849,1,True,25
+random_forest,Random Forest,accuracy,age_of_domain,0.9373493975903614,0.0006024096385541836,0.0013013535538971683,18,True,17
+random_forest,Random Forest,accuracy,DNSRecord,0.9373493975903614,0.0007228915662650271,0.0018884044892383534,20,True,16
+random_forest,Random Forest,accuracy,web_traffic,0.9373493975903614,0.012610441767068244,0.003027803506019394,30,False,5
+random_forest,Random Forest,accuracy,Page_Rank,0.9373493975903614,0.0006024096385541763,0.001710956498324557,17,True,18
+random_forest,Random Forest,accuracy,Google_Index,0.9373493975903614,-0.003112449799196822,0.0022598169110376576,1,True,30
+random_forest,Random Forest,accuracy,Links_pointing_to_page,0.9373493975903614,0.0016265060240963488,0.002040796947225163,22,True,12
+random_forest,Random Forest,accuracy,Statistical_report,0.9373493975903614,0.001265060240963826,0.0010474539241562197,23,True,14
+adaboost,AdaBoost,macro_f1,having_IP_Address,0.9237517798906802,0.00461701892258097,0.0030357922760752194,27,True,8
+adaboost,AdaBoost,macro_f1,URL_Length,0.9237517798906802,0.0,0.0,0,True,18
+adaboost,AdaBoost,macro_f1,Shortining_Service,0.9237517798906802,0.001569503277841803,0.0015581312838947145,27,True,11
+adaboost,AdaBoost,macro_f1,having_At_Symbol,0.9237517798906802,-0.0008055010395553342,0.0010351750736430866,4,True,27
+adaboost,AdaBoost,macro_f1,double_slash_redirecting,0.9237517798906802,0.0,0.0,0,True,18
+adaboost,AdaBoost,macro_f1,Prefix_Suffix,0.9237517798906802,0.04231822373908599,0.005739738518981024,30,False,3
+adaboost,AdaBoost,macro_f1,having_Sub_Domain,0.9237517798906802,0.002513466926510314,0.002959570558016696,24,True,10
+adaboost,AdaBoost,macro_f1,SSLfinal_State,0.9237517798906802,0.08606964552156175,0.0065143881127178475,30,False,2
+adaboost,AdaBoost,macro_f1,Domain_registeration_length,0.9237517798906802,0.0009021852179562639,0.0010434122737922043,21,True,14
+adaboost,AdaBoost,macro_f1,Favicon,0.9237517798906802,0.0009366771332142439,0.0016245720768568856,22,True,13
+adaboost,AdaBoost,macro_f1,port,0.9237517798906802,0.0,0.0,0,True,18
+adaboost,AdaBoost,macro_f1,HTTPS_token,0.9237517798906802,0.0008944097709149983,0.0014623666942863225,25,True,15
+adaboost,AdaBoost,macro_f1,Request_URL,0.9237517798906802,0.0014727479057531022,0.001863897058560027,23,True,12
+adaboost,AdaBoost,macro_f1,URL_of_Anchor,0.9237517798906802,0.12975899781532868,0.008742113919338414,30,False,1
+adaboost,AdaBoost,macro_f1,Links_in_tags,0.9237517798906802,0.007318441177696359,0.003009929235889399,30,False,6
+adaboost,AdaBoost,macro_f1,SFH,0.9237517798906802,0.003945546779638187,0.002287853196076551,29,True,9
+adaboost,AdaBoost,macro_f1,Submitting_to_email,0.9237517798906802,0.0,0.0,0,True,18
+adaboost,AdaBoost,macro_f1,Abnormal_URL,0.9237517798906802,-0.0001694884597571981,0.0006501392316856951,10,True,26
+adaboost,AdaBoost,macro_f1,Redirect,0.9237517798906802,0.00027308236513724126,0.0012670541316811884,15,True,17
+adaboost,AdaBoost,macro_f1,on_mouseover,0.9237517798906802,0.0,0.0,0,True,18
+adaboost,AdaBoost,macro_f1,RightClick,0.9237517798906802,0.0,0.0,0,True,18
+adaboost,AdaBoost,macro_f1,popUpWidnow,0.9237517798906802,0.0,0.0,0,True,18
+adaboost,AdaBoost,macro_f1,Iframe,0.9237517798906802,0.0,0.0,0,True,18
+adaboost,AdaBoost,macro_f1,age_of_domain,0.9237517798906802,-0.00221058512645194,0.0013443166877430102,2,True,30
+adaboost,AdaBoost,macro_f1,DNSRecord,0.9237517798906802,0.0065039179573437075,0.002962661955123507,28,False,7
+adaboost,AdaBoost,macro_f1,web_traffic,0.9237517798906802,0.015063417577779067,0.002914214601783605,30,False,4
+adaboost,AdaBoost,macro_f1,Page_Rank,0.9237517798906802,-0.0016893842666824773,0.0010569953572008418,1,True,29
+adaboost,AdaBoost,macro_f1,Google_Index,0.9237517798906802,0.00047716368878178244,0.0018387287763431783,17,True,16
+adaboost,AdaBoost,macro_f1,Links_pointing_to_page,0.9237517798906802,0.007515297761680143,0.003052164640560247,30,False,5
+adaboost,AdaBoost,macro_f1,Statistical_report,0.9237517798906802,-0.0009342145159162097,0.0007758049279668935,1,True,28
+adaboost,AdaBoost,accuracy,having_IP_Address,0.9246987951807228,0.004618473895582295,0.0030173981937770037,27,True,8
+adaboost,AdaBoost,accuracy,URL_Length,0.9246987951807228,0.0,0.0,0,True,18
+adaboost,AdaBoost,accuracy,Shortining_Service,0.9246987951807228,0.0015060240963855164,0.001545663084170746,23,True,11
+adaboost,AdaBoost,accuracy,having_At_Symbol,0.9246987951807228,-0.0007831325301205154,0.001021731263711536,3,True,27
+adaboost,AdaBoost,accuracy,double_slash_redirecting,0.9246987951807228,0.0,0.0,0,True,18
+adaboost,AdaBoost,accuracy,Prefix_Suffix,0.9246987951807228,0.04038152610441765,0.005498085841471999,30,False,3
+adaboost,AdaBoost,accuracy,having_Sub_Domain,0.9246987951807228,0.002570281124497964,0.002930351220394338,24,True,10
+adaboost,AdaBoost,accuracy,SSLfinal_State,0.9246987951807228,0.08600401606425698,0.006513611768593771,30,False,2
+adaboost,AdaBoost,accuracy,Domain_registeration_length,0.9246987951807228,0.0009036144578312773,0.0010288103178674294,21,True,14
+adaboost,AdaBoost,accuracy,Favicon,0.9246987951807228,0.0009036144578312848,0.0015995081984761226,19,True,13
+adaboost,AdaBoost,accuracy,port,0.9246987951807228,0.0,0.0,0,True,18
+adaboost,AdaBoost,accuracy,HTTPS_token,0.9246987951807228,0.0008232931726907274,0.0014464801978676264,18,True,15
+adaboost,AdaBoost,accuracy,Request_URL,0.9246987951807228,0.0014658634538152267,0.0018514230456802348,22,True,12
+adaboost,AdaBoost,accuracy,URL_of_Anchor,0.9246987951807228,0.13042168674698787,0.00876397335206256,30,False,1
+adaboost,AdaBoost,accuracy,Links_in_tags,0.9246987951807228,0.007329317269076267,0.0029841411335367594,30,False,6
+adaboost,AdaBoost,accuracy,SFH,0.9246987951807228,0.003755020080321255,0.002241543158990518,29,True,9
+adaboost,AdaBoost,accuracy,Submitting_to_email,0.9246987951807228,0.0,0.0,0,True,18
+adaboost,AdaBoost,accuracy,Abnormal_URL,0.9246987951807228,-0.0001807228915663021,0.0006441371458773328,7,True,26
+adaboost,AdaBoost,accuracy,Redirect,0.9246987951807228,0.0003012048192770752,0.001251601770461642,15,True,17
+adaboost,AdaBoost,accuracy,on_mouseover,0.9246987951807228,0.0,0.0,0,True,18
+adaboost,AdaBoost,accuracy,RightClick,0.9246987951807228,0.0,0.0,0,True,18
+adaboost,AdaBoost,accuracy,popUpWidnow,0.9246987951807228,0.0,0.0,0,True,18
+adaboost,AdaBoost,accuracy,Iframe,0.9246987951807228,0.0,0.0,0,True,18
+adaboost,AdaBoost,accuracy,age_of_domain,0.9246987951807228,-0.0021887550200803646,0.0013333393816091553,2,True,30
+adaboost,AdaBoost,accuracy,DNSRecord,0.9246987951807228,0.006526104417670649,0.002947432761114703,28,False,7
+adaboost,AdaBoost,accuracy,web_traffic,0.9246987951807228,0.014759036144578278,0.002879618892220991,30,False,4
+adaboost,AdaBoost,accuracy,Page_Rank,0.9246987951807228,-0.0016465863453815658,0.0010426309225499784,1,True,29
+adaboost,AdaBoost,accuracy,Google_Index,0.9246987951807228,0.0005020080321284722,0.0018211201955037183,17,True,16
+adaboost,AdaBoost,accuracy,Links_pointing_to_page,0.9246987951807228,0.007469879518072261,0.003022471923249279,30,False,5
+adaboost,AdaBoost,accuracy,Statistical_report,0.9246987951807228,-0.0009036144578313587,0.0007580155055492786,1,True,28
+gradient_boosting,Gradient Boosting,macro_f1,having_IP_Address,0.9451380728554641,0.012631122915587567,0.0032336859065135956,30,False,6
+gradient_boosting,Gradient Boosting,macro_f1,URL_Length,0.9451380728554641,0.0029908951314161786,0.0012894784695137956,30,False,20
+gradient_boosting,Gradient Boosting,macro_f1,Shortining_Service,0.9451380728554641,0.001754378188326818,0.001723153432723109,22,True,23
+gradient_boosting,Gradient Boosting,macro_f1,having_At_Symbol,0.9451380728554641,5.6393955726430356e-05,0.0010574075331388556,14,True,27
+gradient_boosting,Gradient Boosting,macro_f1,double_slash_redirecting,0.9451380728554641,0.006014970331702326,0.002267828677592709,30,False,12
+gradient_boosting,Gradient Boosting,macro_f1,Prefix_Suffix,0.9451380728554641,0.054614070015013824,0.006374367107946485,30,False,3
+gradient_boosting,Gradient Boosting,macro_f1,having_Sub_Domain,0.9451380728554641,0.012867520940677031,0.0028146256817705015,30,False,5
+gradient_boosting,Gradient Boosting,macro_f1,SSLfinal_State,0.9451380728554641,0.09907211846835144,0.005496487223455434,30,False,2
+gradient_boosting,Gradient Boosting,macro_f1,Domain_registeration_length,0.9451380728554641,0.004150603374118951,0.0017216803029300877,30,False,15
+gradient_boosting,Gradient Boosting,macro_f1,Favicon,0.9451380728554641,0.0036610567156511896,0.001705885470732798,29,False,18
+gradient_boosting,Gradient Boosting,macro_f1,port,0.9451380728554641,0.0026967444442132136,0.001659754593288446,29,True,21
+gradient_boosting,Gradient Boosting,macro_f1,HTTPS_token,0.9451380728554641,-0.0014148378731541548,0.0014437947136672587,4,True,30
+gradient_boosting,Gradient Boosting,macro_f1,Request_URL,0.9451380728554641,0.003309580166418006,0.0014977203241686486,29,False,19
+gradient_boosting,Gradient Boosting,macro_f1,URL_of_Anchor,0.9451380728554641,0.1292439750739158,0.00723395342998397,30,False,1
+gradient_boosting,Gradient Boosting,macro_f1,Links_in_tags,0.9451380728554641,0.00805599701434185,0.003268667547171917,30,False,9
+gradient_boosting,Gradient Boosting,macro_f1,SFH,0.9451380728554641,0.004519235415967993,0.0019232699032626737,30,False,14
+gradient_boosting,Gradient Boosting,macro_f1,Submitting_to_email,0.9451380728554641,0.0037820992349284046,0.0011632669759105109,30,False,16
+gradient_boosting,Gradient Boosting,macro_f1,Abnormal_URL,0.9451380728554641,0.0008275971073093895,0.0007957197525436839,24,True,24
+gradient_boosting,Gradient Boosting,macro_f1,Redirect,0.9451380728554641,-0.00021860956501439747,0.0015016638587336674,12,True,28
+gradient_boosting,Gradient Boosting,macro_f1,on_mouseover,0.9451380728554641,0.0007555107650757916,0.001072574886670348,21,True,25
+gradient_boosting,Gradient Boosting,macro_f1,RightClick,0.9451380728554641,0.0003236821140366645,0.0006806434669874273,14,True,26
+gradient_boosting,Gradient Boosting,macro_f1,popUpWidnow,0.9451380728554641,0.006104872267450981,0.0016536373493443058,30,False,11
+gradient_boosting,Gradient Boosting,macro_f1,Iframe,0.9451380728554641,-0.0007586656681126791,0.0006801424442328195,1,True,29
+gradient_boosting,Gradient Boosting,macro_f1,age_of_domain,0.9451380728554641,0.0037518181331019176,0.001535755074807073,30,False,17
+gradient_boosting,Gradient Boosting,macro_f1,DNSRecord,0.9451380728554641,0.00827425075860381,0.002227935128171604,30,False,8
+gradient_boosting,Gradient Boosting,macro_f1,web_traffic,0.9451380728554641,0.021371545428297545,0.003122136859637301,30,False,4
+gradient_boosting,Gradient Boosting,macro_f1,Page_Rank,0.9451380728554641,0.005930865094497621,0.002057338231206891,30,False,13
+gradient_boosting,Gradient Boosting,macro_f1,Google_Index,0.9451380728554641,0.007652913459629862,0.002114339087013833,30,False,10
+gradient_boosting,Gradient Boosting,macro_f1,Links_pointing_to_page,0.9451380728554641,0.010614564379454027,0.0025593370015718794,30,False,7
+gradient_boosting,Gradient Boosting,macro_f1,Statistical_report,0.9451380728554641,0.0018309873427035494,0.0013917395257989082,28,True,22
+gradient_boosting,Gradient Boosting,accuracy,having_IP_Address,0.9457831325301205,0.012570281124497994,0.0032168649629720205,30,False,6
+gradient_boosting,Gradient Boosting,accuracy,URL_Length,0.9457831325301205,0.0029518072289156667,0.0012764831385793536,30,False,20
+gradient_boosting,Gradient Boosting,accuracy,Shortining_Service,0.9457831325301205,0.0017469879518072328,0.0016992508432160543,22,True,23
+gradient_boosting,Gradient Boosting,accuracy,having_At_Symbol,0.9457831325301205,6.0240963855418e-05,0.001047453924156223,12,True,27
+gradient_boosting,Gradient Boosting,accuracy,double_slash_redirecting,0.9457831325301205,0.006084337349397595,0.0022558880340308456,30,False,11
+gradient_boosting,Gradient Boosting,accuracy,Prefix_Suffix,0.9457831325301205,0.05248995983935745,0.006071566647056788,30,False,3
+gradient_boosting,Gradient Boosting,accuracy,having_Sub_Domain,0.9457831325301205,0.012831325301204824,0.0027917424498033055,30,False,5
+gradient_boosting,Gradient Boosting,accuracy,SSLfinal_State,0.9457831325301205,0.09899598393574296,0.00548674340165405,30,False,2
+gradient_boosting,Gradient Boosting,accuracy,Domain_registeration_length,0.9457831325301205,0.004156626506024093,0.0017134292353407077,30,False,15
+gradient_boosting,Gradient Boosting,accuracy,Favicon,0.9457831325301205,0.0036947791164658626,0.0016948552486754345,29,False,17
+gradient_boosting,Gradient Boosting,accuracy,port,0.9457831325301205,0.002751004016064255,0.0016511104466403032,29,True,21
+gradient_boosting,Gradient Boosting,accuracy,HTTPS_token,0.9457831325301205,-0.001385542168674699,0.001426833648473131,3,True,30
+gradient_boosting,Gradient Boosting,accuracy,Request_URL,0.9457831325301205,0.0033333333333333253,0.0014815957225459203,29,False,19
+gradient_boosting,Gradient Boosting,accuracy,URL_of_Anchor,0.9457831325301205,0.12963855421686746,0.007267966810532851,30,False,1
+gradient_boosting,Gradient Boosting,accuracy,Links_in_tags,0.9457831325301205,0.008032128514056224,0.003252764133544834,30,False,9
+gradient_boosting,Gradient Boosting,accuracy,SFH,0.9457831325301205,0.004417670682730923,0.0018879773933402604,30,False,14
+gradient_boosting,Gradient Boosting,accuracy,Submitting_to_email,0.9457831325301205,0.0037349397590361487,0.001147217418239812,30,False,16
+gradient_boosting,Gradient Boosting,accuracy,Abnormal_URL,0.9457831325301205,0.0008835341365461861,0.0007890314339111901,24,True,24
+gradient_boosting,Gradient Boosting,accuracy,Redirect,0.9457831325301205,-0.0002008032128514044,0.0014946019330063021,10,True,28
+gradient_boosting,Gradient Boosting,accuracy,on_mouseover,0.9457831325301205,0.0007429718875501997,0.0010627404515983307,15,True,25
+gradient_boosting,Gradient Boosting,accuracy,RightClick,0.9457831325301205,0.0003212851405622441,0.0006732150447485909,13,True,26
+gradient_boosting,Gradient Boosting,accuracy,popUpWidnow,0.9457831325301205,0.006084337349397595,0.001641312938708386,30,False,11
+gradient_boosting,Gradient Boosting,accuracy,Iframe,0.9457831325301205,-0.000742971887550196,0.00067231602581459,1,True,29
+gradient_boosting,Gradient Boosting,accuracy,age_of_domain,0.9457831325301205,0.0036947791164658626,0.0015218711101603552,30,False,17
+gradient_boosting,Gradient Boosting,accuracy,DNSRecord,0.9457831325301205,0.008253012048192771,0.002211480708722006,30,False,8
+gradient_boosting,Gradient Boosting,accuracy,web_traffic,0.9457831325301205,0.021064257028112446,0.003101028402837871,30,False,4
+gradient_boosting,Gradient Boosting,accuracy,Page_Rank,0.9457831325301205,0.005783132530120472,0.0020256257370150103,30,False,13
+gradient_boosting,Gradient Boosting,accuracy,Google_Index,0.9457831325301205,0.007610441767068277,0.002106903250219473,30,False,10
+gradient_boosting,Gradient Boosting,accuracy,Links_pointing_to_page,0.9457831325301205,0.010582329317269075,0.002540061429559209,30,False,7
+gradient_boosting,Gradient Boosting,accuracy,Statistical_report,0.9457831325301205,0.0018473895582329332,0.0013818996412919954,28,True,22

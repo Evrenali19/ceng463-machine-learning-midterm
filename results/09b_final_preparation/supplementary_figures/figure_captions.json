@@ -1,0 +1,18 @@
+[
+  {
+    "figure": "fig_9b_q3c_dt_depth_train_vs_validation",
+    "files": [
+      "fig_9b_q3c_dt_depth_train_vs_validation.png",
+      "fig_9b_q3c_dt_depth_train_vs_validation.pdf"
+    ],
+    "caption": "POST-HOC DESCRIPTIVE DIAGNOSTIC (Phase 9B). Decision tree regressor (tree_raw), max_depth 1–25 and None: each configuration fitted once on the full Train partition (43,555 rows) and evaluated on Train (resubstitution) and on the Validation partition (9,325 rows). Configurations are the documented Q3(c) values of Phase 6 (D-033). Created on 2026-12-08, after the final Test evaluations; the Test partition was not read; not used for model selection (supplementary_figures/q3c_train_vs_validation_curve_data.csv)."
+  },
+  {
+    "figure": "fig_9b_q3c_polynomial_train_vs_validation",
+    "files": [
+      "fig_9b_q3c_polynomial_train_vs_validation.png",
+      "fig_9b_q3c_polynomial_train_vs_validation.pdf"
+    ],
+    "caption": "POST-HOC DESCRIPTIVE DIAGNOSTIC (Phase 9B). OLS on polynomial features (degree 1–4) of the 9 raw predictors, expanded and scaled inside the pipeline: each configuration fitted once on the full Train partition (43,555 rows) and evaluated on Train (resubstitution) and on the Validation partition (9,325 rows). Log y-axis for MAE / RMSE and symlog for R² only where the range requires it. Configurations are the documented Q3(c) values of Phase 6 (D-033). Created on 2026-12-08, after the final Test evaluations; the Test partition was not read; not used for model selection (supplementary_figures/q3c_train_vs_validation_curve_data.csv)."
+  }
+]

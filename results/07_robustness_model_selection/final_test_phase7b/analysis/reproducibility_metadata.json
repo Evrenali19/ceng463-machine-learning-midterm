@@ -1,0 +1,77 @@
+{
+  "generator": "python -m src.run_phase7b_report",
+  "one_time_generator": "python -m src.run_phase7b --confirm-one-time-test-evaluation",
+  "prompt": "docs/prompts/phase7b_prompt.md",
+  "decision_records": [
+    "D-045",
+    "D-048",
+    "D-049"
+  ],
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "pytest": "9.2.0"
+  },
+  "python": "3.12.4",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "test_execution": {
+    "started_utc": "2026-12-05T20:10:41+00:00",
+    "finished_utc": "2026-12-05T20:10:41+00:00",
+    "duration_s": 0.3146657501347363,
+    "n_test_rows": 1664,
+    "manifest_sha256": "ed4de79a008b4e505a40c7018ff4afb33d60d8c3cca96bda052b69b72a95409d"
+  },
+  "one_time_output_sha256": {
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/metric_configuration.json": "7dde9fb1e7a9a2a8e550a4abd9b1eab261ca311dcf6e4f784b692eae7f6b0fa7",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_class_metrics.csv": "8fea2534801d88e8d5ec21076ac255cc9237b51a376db759a1dab40320de90d4",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_confusion_matrices.csv": "016f80588361ae0dd065c2591a128e5ab49384637775384b6ec8233895751a13",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_inference_times.csv": "f8b53f648dfa3e5d2ae8432871514d7fab7504dd7febea76314c803bd6689712",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_model_metrics.csv": "693d6f56332dc17fe40251e859ac4e059416a8159776816a735e952d8add98e5",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_predictions.csv": "140a710266b02d389764051d0525f4fa970d583e5f4a864354a2429223dfefe2",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_rows.csv": "475c42a52d55a6312392d34320498ea4b40ebe736c99425ef7791cfb992108d9",
+    "results/07_robustness_model_selection/final_test_phase7b/final_approved_selection_manifest.json": "ed4de79a008b4e505a40c7018ff4afb33d60d8c3cca96bda052b69b72a95409d",
+    "results/07_robustness_model_selection/final_test_phase7b/phase7b_pretest_checks.json": "efa82dd7fd225561d0ea9ceb56e2858e040c7829bf5aa0ce12e379e95d87467f"
+  },
+  "analysis_output_sha256": {
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/confusion_matrices_test.csv": "016f80588361ae0dd065c2591a128e5ab49384637775384b6ec8233895751a13",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/feature_distribution_shift.csv": "0122ed8ae6bf65b1340544fc94596a85e7fe9b8bb3e88d91f59bf3a8ca4f4547",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/figures/figure_captions.json": "91be39e5ce15fa8cfdce74e2be2ad8a235c116f0f07ebcfe9295579478a5b267",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/final_evaluation_methodology.md": "56de3927533da16d4e7ddc3a845cac35ac551df088c541b3d0f4767ecac6b488",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/final_test_metrics.csv": "448d9f2fb06ba5e59dc9540578fcabaa552eced1fab9e61eb775edb5d639a5e8",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/integrity_verification_report.json": "e1973c4c4ece193e11d82febe4325344461034b192e9b2e7420d2bf40368c031",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/integrity_verification_report.md": "ddaa6666a8c6f7aae9964087ed0025055916267420c26c65f0ace7221f65568a",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/official_pretest_selection_ranking.csv": "0efde8905efed9891ce6a3505142d91241a11fe08b8f25e72545aec75ad20406",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/per_class_metrics_validation_test.csv": "ef57d08194c923a8f6fe5df6929bb8cf89e889769310ca67e96976a16460d92a",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/phase7b_requirements_checklist.md": "9a027715e63dc0faa7c686e20962d13ca7d50e44d1a5ae695f94e281d21b9eaf",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/phase7b_technical_summary.md": "dd410d5b5c4a642a621b01879c6aaa2783255791688aefe228914754a14080d6",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/rf_error_overlap_by_model.csv": "b377aaf1475120f7dda409c7e551c83a2bb5c799dd7c033986f2f646dd45b28a",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/rf_error_overlap_counts.csv": "f47a6e29d3ed1b1c9ae9c676af407cff87a58426828c5d264743a75013c3f281",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/rf_error_summary.csv": "6f76bfd57dca14517154fbd4a93c094a724429b33674b1ddb0046d3ee3872350",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/rf_errors_by_distance_to_train.csv": "715fa54c8ad5cc71fabba3585685e91f4173a6daaa7c384db3e84578bdf0ab15",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/rf_errors_by_group_structure.csv": "87c78550886ed94c435d2244e9e47f5994f1de79007c87976ef6bfcb340ede27",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/rf_errors_by_probability_bin.csv": "86b3dc8a82cf7dbd165e541b72228871a429571bea9470354f0fba7cedc49ee4",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/rf_errors_vs_nearest_train_labels.csv": "0e827bb5a749ecafc81f05c7866084e52eff1327ba78b91d4bff33c8325d02d9",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/rf_feature_value_error_rates.csv": "130c59e4af0717792f27d17d420470fcf5fc84e6cba3f5dd52d3176e1479e6c4",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/rf_test_error_rows.csv": "11b10bf8aea34d681cf5dc8fd96eb020c3c3494980c445f6976196c115f4ad9d",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/test_metrics_group_bootstrap_ci.csv": "2cdc98c7ee2c488051350ddf00bc0bb249e81986a8b235791a847f687c6ad205",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/test_performance_ranking_DESCRIPTIVE_NOT_SELECTION.csv": "7908fee0abc09f9d4a15136085163ef067e586a41a2928862702a6e13c9d3988",
+    "results/07_robustness_model_selection/final_test_phase7b/analysis/unified_cv_val_test_comparison.csv": "b88fa3019d0eef4da5575f42c28b073757389b7a7fc487f40fb193510bae07a2"
+  },
+  "bootstrap": {
+    "n_resamples": 10000,
+    "seed": 42,
+    "unit": "test feature-vector group"
+  },
+  "commands": [
+    "python -m src.run_phase7a --stage selection  (before test access; now refuses)",
+    "python -m src.run_phase7b --pretest-checks-only  (before test access; now refuses)",
+    "python -m src.run_phase7b --confirm-one-time-test-evaluation  (executed once; now refuses)",
+    "python -m src.run_phase7b_report  (re-runnable; reads saved results only)",
+    "python -m pytest"
+  ]
+}

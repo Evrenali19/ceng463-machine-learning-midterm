@@ -1,0 +1,37 @@
+family,predictor_group,contribution_to_mean_prediction_shift
+ols,hour,-3.3828521229793522
+ols,is_holiday,0.0
+ols,is_weekend,0.05555252089404778
+ols,day_of_week,0.07402901932106114
+ols,is_start_of_semester,0.22277015890991764
+ols,timestamp,0.8345657568272228
+ols,temperature,1.712018198495599
+ols,month,2.6863995030356755
+ols,is_during_semester,7.7986218637634535
+ols,TOTAL (sum of contributions),10.001104898267625
+ols,CHECK: mean pred Validation - mean pred Train,10.001104898265623
+ols,REFERENCE: mean y Validation - mean y Train,-9.851154440027294
+ridge,hour,-1.6488329259743084
+ridge,timestamp,-0.8412451816963331
+ridge,is_holiday,0.0
+ridge,is_weekend,0.05508126450927692
+ridge,day_of_week,0.07368999889740659
+ridge,is_start_of_semester,0.09394887893503413
+ridge,temperature,1.7221507202060848
+ridge,month,3.332426436261181
+ridge,is_during_semester,7.099087406870652
+ridge,TOTAL (sum of contributions),9.886306598008993
+ridge,CHECK: mean pred Validation - mean pred Train,9.886306598007096
+ridge,REFERENCE: mean y Validation - mean y Train,-9.851154440027294
+lasso,timestamp,-1.5430086853784393
+lasso,hour,-0.8969058787361482
+lasso,is_holiday,0.0
+lasso,day_of_week,0.026698082810549643
+lasso,is_weekend,0.09847752296418986
+lasso,is_start_of_semester,0.10020486692077715
+lasso,temperature,1.726029329805651
+lasso,month,2.6968571700273376
+lasso,is_during_semester,7.469192207408902
+lasso,TOTAL (sum of contributions),9.67754461582282
+lasso,CHECK: mean pred Validation - mean pred Train,9.677544615820779
+lasso,REFERENCE: mean y Validation - mean y Train,-9.851154440027294

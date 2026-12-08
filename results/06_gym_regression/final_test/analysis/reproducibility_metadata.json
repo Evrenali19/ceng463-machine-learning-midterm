@@ -1,0 +1,89 @@
+{
+  "generator": "python -m src.run_phase8_report",
+  "one_time_generator": "python -m src.run_phase8 --confirm-one-time-test-evaluation",
+  "prompt": "docs/prompts/phase8_gym_final_test_prompt.md",
+  "decision_records": [
+    "D-029 \u2013 D-038",
+    "D-050",
+    "D-051"
+  ],
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "pytest": "9.2.0"
+  },
+  "python": "3.12.4",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "test_execution": {
+    "started_utc": "2026-12-06T07:19:17+00:00",
+    "finished_utc": "2026-12-06T07:19:17+00:00",
+    "duration_s": 0.28772695804946125,
+    "n_test_rows": 9304,
+    "manifest_sha256": "a193dc4113780055d3cb4f715cec725eb715b4313d221384f0f0bcc470d1431f"
+  },
+  "one_time_output_sha256": {
+    "results/06_gym_regression/final_test/EXECUTION_STARTED.json": "00841bd604d9b9a085dfc134119a5b199bbf3077a4275a9cf1fada8332bb82ed",
+    "results/06_gym_regression/final_test/evaluation/metric_configuration.json": "19ef24d2ff5e0e98dc501f39f12be044b7b371a6d66f8e911cbb74cacb9b6928",
+    "results/06_gym_regression/final_test/evaluation/test_inference_times.csv": "85bc2d859dcd8597894f0e28550ba99ebc35e9debb81db1823b5f3901400eba8",
+    "results/06_gym_regression/final_test/evaluation/test_metrics.csv": "868cd4be387d10e1afcef3c144b66dd16236732c712711d1f90873ae7b7c6714",
+    "results/06_gym_regression/final_test/evaluation/test_predictions.csv": "efbc4a680293b74f68bbaa36d0ee4ef933411e68984473082613c9fdebf8f01a",
+    "results/06_gym_regression/final_test/evaluation/test_rows.csv": "ab169f9c89544963f159962fc4ba32e8a34c6e876ab37d3b4977d7b105c239fa",
+    "results/06_gym_regression/final_test/final_regression_selection_manifest.json": "a193dc4113780055d3cb4f715cec725eb715b4313d221384f0f0bcc470d1431f",
+    "results/06_gym_regression/final_test/phase8_pretest_checks.json": "50984f02455470b00f43be53d5bd794babc34025884b29c0c483aa2fab705b31",
+    "results/06_gym_regression/final_test/pretest_freeze/final_regression_selection_manifest.json": "a193dc4113780055d3cb4f715cec725eb715b4313d221384f0f0bcc470d1431f",
+    "results/06_gym_regression/final_test/pretest_freeze/manifest_sha256.txt": "73cc609e6d431af299dd68ae4a493214bc9780ebf3d71ef1fcbead668e6cb852",
+    "results/06_gym_regression/final_test/pretest_freeze/phase8_pretest_checks.json": "50984f02455470b00f43be53d5bd794babc34025884b29c0c483aa2fab705b31"
+  },
+  "analysis_output_sha256": {
+    "results/06_gym_regression/final_test/analysis/feature_distribution_comparison.csv": "c17921926e1c56447ea681c5b0e5dfc89ce1d1985995191bc6c3ea4dfe04b403",
+    "results/06_gym_regression/final_test/analysis/feature_values_unseen_in_train.csv": "916fd088b1483dbbed32336e721ed15ac14ee9a1c98b4f1e6fa5a3cd3de1524a",
+    "results/06_gym_regression/final_test/analysis/figures/figure_captions.json": "47892ee6c688c2143248805609e2c3d1fd761c0f8597c3f16ca5a0763862b492",
+    "results/06_gym_regression/final_test/analysis/final_evaluation_methodology.md": "6e5a5365059a161d122eb93cf79c4b70804538389cd375962f9289670c6c55dc",
+    "results/06_gym_regression/final_test/analysis/final_test_metrics.csv": "07bab8327fdeb35716f1816b34e5b76f6c2cb708f41c4d97fd58410065b217a6",
+    "results/06_gym_regression/final_test/analysis/integrity_verification_report.json": "2e92d93c35fabda018cee8f3c8b198a226a62ad604911fbf85cdd2669898ef90",
+    "results/06_gym_regression/final_test/analysis/integrity_verification_report.md": "7eacbf262a4c42a43cf77fb94d48ba978b9729a4fc2cb19078b49143f01dd3ca",
+    "results/06_gym_regression/final_test/analysis/official_pretest_selection_ranking.csv": "7e4f6acc4c63f4073a7ab3937df1aed9b6ef78f940c85c8658eedb97e4b65fda",
+    "results/06_gym_regression/final_test/analysis/phase8_requirements_checklist.md": "4dfcf89b11e16e03561352867421a4c024f49a03276c399c40c8260f45520291",
+    "results/06_gym_regression/final_test/analysis/phase8_technical_summary.md": "d37c81a24183e26d6bdfb05b769e4bfcf2b57972b0a3cd95d55bbbbf4974e1f3",
+    "results/06_gym_regression/final_test/analysis/r2_decomposition.csv": "901d584c60d82d845378fb03e1e6b33d427990e14caab3bee5a242ec75e537c0",
+    "results/06_gym_regression/final_test/analysis/rf_daily_residual_trend.csv": "1ec029c3c9afb212e3822c4c0c5a495448d31fd9eb0529fbfd4638a22e44c29e",
+    "results/06_gym_regression/final_test/analysis/rf_errors_by_actual_range.csv": "48f4e86c5af3e64b7f95a7e82f80bdfbf72b6c7fd8321ee35d1aba5a6630ca73",
+    "results/06_gym_regression/final_test/analysis/rf_errors_by_day_of_week.csv": "bfed2f805d10d0239e0146ea0af537c9475f88df58ba93c2dac606344916ca4f",
+    "results/06_gym_regression/final_test/analysis/rf_errors_by_holiday_flag.csv": "75b2cef4cfb3e264a611b4e53f9a5258d5bdd3a43c7ed3cc33aaa7dc5536a7db",
+    "results/06_gym_regression/final_test/analysis/rf_errors_by_hour.csv": "d0e317b6a6f82d6793417d0ceec05f0145c3ca4b8678b22861a0f8419e085837",
+    "results/06_gym_regression/final_test/analysis/rf_errors_by_month.csv": "c2c07a8f300b95fc073cb69e85ddb8229e5a14a88d9e1d0761069b0fc5a6721c",
+    "results/06_gym_regression/final_test/analysis/rf_errors_by_semester_flag.csv": "0682fdfdce29b4bf1bf46aa5b7acb20ff9e2c152a070548cd8b07c0408f3dc1b",
+    "results/06_gym_regression/final_test/analysis/rf_errors_by_start_of_semester_flag.csv": "8826b98bca52fff05e1d685f4a33727073561a8c35a37375035544a59777b045",
+    "results/06_gym_regression/final_test/analysis/rf_errors_by_weekday_weekend.csv": "fb0a69aadd08a21871d78984a85fbe71a5496590d047fba55aa417644bd0ca7b",
+    "results/06_gym_regression/final_test/analysis/rf_largest_errors.csv": "5da253f192b15618a4103e2f1eb5e2a2d0d4fb4f70c40adb9fea10c5d18c0107",
+    "results/06_gym_regression/final_test/analysis/rf_largest_errors_distinct_dates.csv": "6367d60f905ddc4a314d46326fd82c8500770ef315293a3c83e8fd07f0d8dac6",
+    "results/06_gym_regression/final_test/analysis/rf_overprediction_share.csv": "1bfd6b82fe6be9a4734c4faec193b663885a9c0dac453ed690e5833eeffb15a4",
+    "results/06_gym_regression/final_test/analysis/rf_residual_summary.csv": "a435e6aa89e47a308e647cf645bac079f66144a4ea8048a49660e2956a8b6bdd",
+    "results/06_gym_regression/final_test/analysis/target_by_day_of_week.csv": "2d7e4cc2c16da46989768e9946517d7021e57c1908476fd8d53636016c969ce8",
+    "results/06_gym_regression/final_test/analysis/target_by_hour.csv": "7d7f03e3e0d38d04d208e26db5ba03f66c2980e9398f848eb4ae794ba7672b2d",
+    "results/06_gym_regression/final_test/analysis/target_by_month.csv": "b9ebe6197a6ccbc316f13f12f3248241d64dff786fb14ce6b4fd3575e936db74",
+    "results/06_gym_regression/final_test/analysis/target_distribution_comparison.csv": "970ce24d0354f0f0a52bab7fe7b299419b594ef4c7fc556a34686253c5be9f55",
+    "results/06_gym_regression/final_test/analysis/temperature_distribution_comparison.csv": "8483a460f8345766f1e7235fbf7e65bf910cc971f4f582bdfc52040a00c648ce",
+    "results/06_gym_regression/final_test/analysis/test_mae_date_block_bootstrap.csv": "48d926b9c56b15ff639680cf780481663786ad06416213e0dd4f3f7f43b3884a",
+    "results/06_gym_regression/final_test/analysis/test_mae_difference_date_block_bootstrap.csv": "96bf2a19b0ea6fe2a337dcbbdf366fb9c9cb03b98495fd159493a2f4c53f479f",
+    "results/06_gym_regression/final_test/analysis/test_mae_ranking_DESCRIPTIVE_NOT_SELECTION.csv": "d8d588edeb6b97defd9dd3437a7e41dd9dea95ea05437336089422c40166e18d",
+    "results/06_gym_regression/final_test/analysis/unified_cv_val_test_comparison.csv": "f153edf488961ed3cc1ccfe05cdd7378b330d765c3c1bb11e8110e59ef916e39"
+  },
+  "bootstrap": {
+    "n_resamples": 10000,
+    "seed": 42,
+    "unit": "local calendar date of the test period"
+  },
+  "commands": [
+    "python -m src.run_phase8 --freeze-selection  (before test access; now refuses)",
+    "python -m src.run_phase8 --pretest-checks-only  (before test access; now refuses)",
+    "python -m src.run_phase8 --confirm-one-time-test-evaluation  (executed once; now refuses)",
+    "python -m src.run_phase8_report  (re-runnable; saved results only)",
+    "python -m pytest"
+  ]
+}

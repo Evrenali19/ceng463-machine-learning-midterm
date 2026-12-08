@@ -1,0 +1,10 @@
+{
+  "frozen_utc": "2026-12-03T11:26:22+00:00",
+  "source_csv": {
+    "path": "data/raw/gym_crowdedness/data.csv",
+    "sha256": "490412204d0d90c58036788adaaba1a16968dfab525fad3fefe78a18bc998ff4"
+  },
+  "manifest": "results/06_gym_regression/splits/regression_split_manifest.csv",
+  "manifest_sha256": "1617b6fa40772277e025e4c0a226dbf74e113813d98109bffe8e913f82e56a19",
+  "config_sha256": "34f6543028b884bfcd02ce78fde3f2e7c94566f86642bddf7341aea9c05345f6"
+}

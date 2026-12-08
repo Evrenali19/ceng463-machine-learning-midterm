@@ -1,0 +1,219 @@
+{
+  "all_passed": true,
+  "data_accessed": {
+    "train": "features (+labels only for the no-target-dependency check)",
+    "val": "feature values only (unseen-level check)",
+    "test": "not accessed"
+  },
+  "checks": {
+    "predictor_column_isolation": {
+      "passed": true,
+      "n_output_columns": 68,
+      "expected": 68,
+      "metadata_columns_in_input": [
+        "Result",
+        "row_id",
+        "group_id",
+        "group_index",
+        "cv_fold"
+      ]
+    },
+    "output_shapes_and_types": {
+      "passed": true,
+      "onehot_sparse": "csr_matrix (7731, 68) nnz=231930",
+      "onehot_dense": "ndarray (7731, 68)",
+      "ordinal": "ndarray (7731, 30) dtype=int64",
+      "onehot_density": 0.4412,
+      "each_row_has_30_active_indicators": true
+    },
+    "zero_preserved_as_category": {
+      "passed": true,
+      "n_zero_cells_in_training_input": 23817,
+      "redirect_0_indicator_matches_input": true,
+      "nan_in_output": false,
+      "imputer_missing_values": "np.nan only"
+    },
+    "unknown_category_handling": {
+      "passed": true,
+      "onehot": "unknown -> all-zero block for that feature (no error)",
+      "ordinal": "unknown -> index 3"
+    },
+    "no_target_dependency": {
+      "passed": true,
+      "detail": "fit with y, with flipped y and without y give identical outputs"
+    },
+    "deterministic": {
+      "passed": true
+    },
+    "fit_boundaries": {
+      "passed": true,
+      "per_fold": [
+        {
+          "fold": 0,
+          "categories_equal_fit_rows_values": true,
+          "all_schema_levels_present_in_fit_rows": true
+        },
+        {
+          "fold": 1,
+          "categories_equal_fit_rows_values": true,
+          "all_schema_levels_present_in_fit_rows": true
+        },
+        {
+          "fold": 2,
+          "categories_equal_fit_rows_values": true,
+          "all_schema_levels_present_in_fit_rows": true
+        },
+        {
+          "fold": 3,
+          "categories_equal_fit_rows_values": true,
+          "all_schema_levels_present_in_fit_rows": true
+        },
+        {
+          "fold": 4,
+          "categories_equal_fit_rows_values": true,
+          "all_schema_levels_present_in_fit_rows": true
+        }
+      ],
+      "level_absent_from_fit_rows_treated_as_unknown": true
+    },
+    "auto_and_schema_categories_equivalent_on_frozen_folds": {
+      "passed": true,
+      "detail": "every declared level occurs in every CV fit set, so categories='auto' == 'schema'"
+    },
+    "validation_levels_seen_in_training": {
+      "passed": true,
+      "unseen_levels": {},
+      "note": "feature values only; test partition not accessed"
+    },
+    "model_family_input_contracts": {
+      "passed": true,
+      "families": {
+        "logistic_regression": {
+          "representation": "onehot",
+          "sparse_output": true,
+          "sparse_expected": true,
+          "shape": [
+            7731,
+            68
+          ],
+          "min": 0.0,
+          "max": 1.0,
+          "contract_ok": true
+        },
+        "knn": {
+          "representation": "onehot",
+          "sparse_output": false,
+          "sparse_expected": false,
+          "shape": [
+            7731,
+            68
+          ],
+          "min": 0.0,
+          "max": 1.0,
+          "contract_ok": true
+        },
+        "multinomial_nb": {
+          "representation": "onehot",
+          "sparse_output": true,
+          "sparse_expected": true,
+          "shape": [
+            7731,
+            68
+          ],
+          "min": 0.0,
+          "max": 1.0,
+          "contract_ok": true
+        },
+        "bernoulli_nb": {
+          "representation": "onehot",
+          "sparse_output": true,
+          "sparse_expected": true,
+          "shape": [
+            7731,
+            68
+          ],
+          "min": 0.0,
+          "max": 1.0,
+          "contract_ok": true
+        },
+        "categorical_nb": {
+          "representation": "ordinal",
+          "sparse_output": false,
+          "sparse_expected": false,
+          "shape": [
+            7731,
+            30
+          ],
+          "min": 0.0,
+          "max": 2.0,
+          "contract_ok": true
+        },
+        "decision_tree": {
+          "representation": "onehot",
+          "sparse_output": false,
+          "sparse_expected": false,
+          "shape": [
+            7731,
+            68
+          ],
+          "min": 0.0,
+          "max": 1.0,
+          "contract_ok": true
+        },
+        "random_forest": {
+          "representation": "onehot",
+          "sparse_output": false,
+          "sparse_expected": false,
+          "shape": [
+            7731,
+            68
+          ],
+          "min": 0.0,
+          "max": 1.0,
+          "contract_ok": true
+        },
+        "adaboost": {
+          "representation": "onehot",
+          "sparse_output": false,
+          "sparse_expected": false,
+          "shape": [
+            7731,
+            68
+          ],
+          "min": 0.0,
+          "max": 1.0,
+          "contract_ok": true
+        },
+        "gradient_boosting": {
+          "representation": "onehot",
+          "sparse_output": false,
+          "sparse_expected": false,
+          "shape": [
+            7731,
+            68
+          ],
+          "min": 0.0,
+          "max": 1.0,
+          "contract_ok": true
+        },
+        "mlp": {
+          "representation": "onehot",
+          "sparse_output": false,
+          "sparse_expected": false,
+          "shape": [
+            7731,
+            68
+          ],
+          "min": 0.0,
+          "max": 1.0,
+          "contract_ok": true
+        }
+      }
+    },
+    "numeric_branch": {
+      "passed": true,
+      "numeric_features": [],
+      "detail": "no verified continuous predictor; numeric branch (median imputation + StandardScaler) is added automatically if numeric features are declared"
+    }
+  }
+}

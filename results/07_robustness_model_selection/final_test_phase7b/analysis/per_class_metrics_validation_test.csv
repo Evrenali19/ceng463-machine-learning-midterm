@@ -1,0 +1,21 @@
+key,model,class,class_name,precision,recall,f1,support,partition
+logistic_regression,Logistic Regression,-1,Phishing (-1),0.9133333333,0.9307065217,0.9219380888,736,validation
+logistic_regression,Logistic Regression,1,Legitimate (1),0.943956044,0.9296536797,0.9367502726,924,validation
+knn,k-NN,-1,Phishing (-1),0.9172413793,0.9035326087,0.9103353867,736,validation
+knn,k-NN,1,Legitimate (1),0.9240641711,0.9350649351,0.9295320065,924,validation
+decision_tree,Decision Tree,-1,Phishing (-1),0.9057104914,0.9266304348,0.916051041,736,validation
+decision_tree,Decision Tree,1,Legitimate (1),0.940463065,0.9231601732,0.9317312944,924,validation
+random_forest,Random Forest,-1,Phishing (-1),0.9281842818,0.9307065217,0.9294436906,736,validation
+random_forest,Random Forest,1,Legitimate (1),0.9446854664,0.9426406926,0.9436619718,924,validation
+gradient_boosting,Gradient Boosting,-1,Phishing (-1),0.9341397849,0.9442934783,0.9391891892,736,validation
+gradient_boosting,Gradient Boosting,1,Legitimate (1),0.9552401747,0.946969697,0.9510869565,924,validation
+logistic_regression,Logistic Regression,-1,Phishing (-1),0.9398395722,0.9538670285,0.9468013468,737,test
+logistic_regression,Logistic Regression,1,Legitimate (1),0.9628820961,0.9514563107,0.9571351058,927,test
+knn,k-NN,-1,Phishing (-1),0.9331550802,0.947082768,0.9400673401,737,test
+knn,k-NN,1,Legitimate (1),0.9574235808,0.9460625674,0.9517091698,927,test
+decision_tree,Decision Tree,-1,Phishing (-1),0.9205298013,0.9430122117,0.9316353887,737,test
+decision_tree,Decision Tree,1,Legitimate (1),0.9537953795,0.9352750809,0.9444444444,927,test
+random_forest,Random Forest,-1,Phishing (-1),0.9591280654,0.9552238806,0.9571719918,737,test
+random_forest,Random Forest,1,Legitimate (1),0.964516129,0.9676375405,0.9660743134,927,test
+gradient_boosting,Gradient Boosting,-1,Phishing (-1),0.9469496021,0.9687924016,0.9577464789,737,test
+gradient_boosting,Gradient Boosting,1,Legitimate (1),0.9747252747,0.9568500539,0.9657049537,927,test

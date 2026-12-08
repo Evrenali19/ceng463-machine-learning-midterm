@@ -1,0 +1,78 @@
+section,section_title,item_type,path_or_item,questions,note,path_exists
+1,"Introduction, research questions and datasets",evidence,docs/assignment/CENG463_Fall_2026_27_TakeHome.pdf,all,official requirements,True
+1,"Introduction, research questions and datasets",evidence,data/processed/provenance.json,Q1,"UCI source, DOI, licence, hashes",True
+1,"Introduction, research questions and datasets",evidence,results/06_gym_regression/audit/dataset_audit.md,Q3,Gym dataset description; source NOT documented,True
+1,"Introduction, research questions and datasets",table,results/03_preprocessing_and_leakage/q1_dataset_audit_table.csv,Q1,,True
+1,"Introduction, research questions and datasets",citation_required,"UCI Phishing Websites (Mohammad & McCluskey, DOI 10.24432/C51W2X, CC BY 4.0)","Q1-Q2, Q4-Q5",metadata recorded in data/processed/provenance.json and checked on the UCI page (Phase 9),
+1,"Introduction, research questions and datasets",citation_required,Gym Crowdedness upstream source and licence,Q3,MISSING: see source_and_citation_audit.md,
+1,"Introduction, research questions and datasets",student_question,Research questions and motivation for both datasets,all,student-authored,
+2,"Data audit, preprocessing and leakage controls",evidence,results/01_dataset_audit/dataset_audit.md,Q1(a),,True
+2,"Data audit, preprocessing and leakage controls",table,results/01_dataset_audit/duplicate_summary.csv,Q1(a),,True
+2,"Data audit, preprocessing and leakage controls",table,results/01_dataset_audit/missing_values.csv,Q1(a),,True
+2,"Data audit, preprocessing and leakage controls",figure,results/01_dataset_audit/class_distribution.png,Q1(a),PNG only,True
+2,"Data audit, preprocessing and leakage controls",table,results/02_experimental_protocol/split_comparison.csv,Q1(b),,True
+2,"Data audit, preprocessing and leakage controls",figure,results/02_experimental_protocol/class_proportion_comparison.png,Q1(b),PNG only,True
+2,"Data audit, preprocessing and leakage controls",evidence,results/03_preprocessing_and_leakage/preprocessing_config.json,Q1(c),,True
+2,"Data audit, preprocessing and leakage controls",figure,results/03_preprocessing_and_leakage/preprocessing_leakage_diagram.png,"Q1(c), Q1(d)",PNG only,True
+2,"Data audit, preprocessing and leakage controls",table,results/03_preprocessing_and_leakage/target_leakage_demo/q1d_demonstrations_comparison.csv,Q1(d),,True
+2,"Data audit, preprocessing and leakage controls",figure,results/03_preprocessing_and_leakage/leakage_comparison.png,Q1(d),PNG only,True
+2,"Data audit, preprocessing and leakage controls",figure,results/03_preprocessing_and_leakage/target_leakage_demo/target_leakage_comparison.png,Q1(d),PNG only,True
+2,"Data audit, preprocessing and leakage controls",evidence,results/06_gym_regression/audit/,Q3(a),,True
+2,"Data audit, preprocessing and leakage controls",evidence,results/06_gym_regression/independent_audit/audit_findings.md,"Q3(a), Q3(e)",,True
+2,"Data audit, preprocessing and leakage controls",student_question,Which predictors are problematic; why the split and preprocessing are leakage-safe,"Q1, Q3",,
+3,Methods and experimental design (Q1-Q5),evidence,docs/experimental_decisions.md,all,D-001 ... D-051 with alternatives and rationale,True
+3,Methods and experimental design (Q1-Q5),figure,results/02_experimental_protocol/experimental_protocol_diagram.png,Q1(e),PNG only,True
+3,Methods and experimental design (Q1-Q5),figure,results/06_gym_regression/figures/fig_cv_scheme.png,Q3(a),,True
+3,Methods and experimental design (Q1-Q5),evidence,results/04_classification/configs/model_search_spaces.json,Q2,,True
+3,Methods and experimental design (Q1-Q5),evidence,results/05_trees_and_ensembles/configs/model_search_spaces.json,Q4,,True
+3,Methods and experimental design (Q1-Q5),evidence,results/06_gym_regression/configs/regression_search_spaces.json,Q3,,True
+3,Methods and experimental design (Q1-Q5),evidence,results/07_robustness_model_selection/configurations/phase7a_protocol.json,Q5,,True
+3,Methods and experimental design (Q1-Q5),student_question,Design rationale for each experiment (student's own words),all,,
+4,"Validation scheme, tuning grids, random seeds and computing environment",evidence,data/splits/split_config.json,Q1(b),"seed 42, ratios, CV",True
+4,"Validation scheme, tuning grids, random seeds and computing environment",evidence,results/06_gym_regression/splits/regression_split_config.json,Q3(a),,True
+4,"Validation scheme, tuning grids, random seeds and computing environment",table,results/02_experimental_protocol/cv_fold_summary.csv,Q1(b),,True
+4,"Validation scheme, tuning grids, random seeds and computing environment",table,results/06_gym_regression/splits/cv_fold_summary.csv,Q3,,True
+4,"Validation scheme, tuning grids, random seeds and computing environment",evidence,results/04_classification/configs/run_config.json,Q2,"versions, hardware",True
+4,"Validation scheme, tuning grids, random seeds and computing environment",evidence,results/05_trees_and_ensembles/configs/run_config.json,Q4,,True
+4,"Validation scheme, tuning grids, random seeds and computing environment",evidence,results/06_gym_regression/configs/run_config.json,Q3,,True
+4,"Validation scheme, tuning grids, random seeds and computing environment",evidence,results/07_robustness_model_selection/configurations/run_config.json,Q5,,True
+4,"Validation scheme, tuning grids, random seeds and computing environment",evidence,requirements.txt,all,,
+4,"Validation scheme, tuning grids, random seeds and computing environment",evidence,results/09_project_readiness_audit/reproducibility_audit.md,all,Phase 9 environment summary,True
+4,"Validation scheme, tuning grids, random seeds and computing environment",student_question,Compact hardware/software summary in the report,all,,
+5,Results (labelled tables and plots),figure,results/04_classification/figures/,Q2,"8 figures, PNG + PDF + captions",True
+5,Results (labelled tables and plots),table,results/04_classification/validation/validation_model_metrics.csv,Q2(c),Accuracy and Macro-F1 present,True
+5,Results (labelled tables and plots),figure,results/05_trees_and_ensembles/figures/,Q4,"14 figures, PNG + PDF + captions",True
+5,Results (labelled tables and plots),table,results/05_trees_and_ensembles/model_comparison.csv,"Q4(a), Q4(e)",Accuracy and Macro-F1 present,True
+5,Results (labelled tables and plots),figure,results/06_gym_regression/figures/,Q3,"15 figures, PNG + PDF + captions",True
+5,Results (labelled tables and plots),table,results/06_gym_regression/regression_model_comparison.csv,"Q3(b), Q3(e)","MAE / RMSE (people), R2; add units in report",True
+5,Results (labelled tables and plots),figure,results/07_robustness_model_selection/figures/,Q5,"9 figures, PNG + PDF + captions",True
+5,Results (labelled tables and plots),table,results/07_robustness_model_selection/validation_comparison/integrated_model_comparison.csv,Q5(a),,True
+5,Results (labelled tables and plots),student_question,Interpretation of every table and plot,all,student-authored,
+6,"Error analysis, robustness, uncertainty and limitations",table,results/04_classification/error_analysis/misclassified_validation_examples.csv,Q2(e),,True
+6,"Error analysis, robustness, uncertainty and limitations",table,results/06_gym_regression/residual_analysis/large_validation_residuals.csv,Q3(e),,True
+6,"Error analysis, robustness, uncertainty and limitations",table,results/07_robustness_model_selection/robustness/robustness_summary.csv,Q5(b),,True
+6,"Error analysis, robustness, uncertainty and limitations",evidence,results/07_robustness_model_selection/bootstrap/paired_bootstrap_summary.json,Q5(c),,True
+6,"Error analysis, robustness, uncertainty and limitations",table,results/03_preprocessing_and_leakage/validity_threats.csv,"Q1(e), Q5(e)",11 threats,True
+6,"Error analysis, robustness, uncertainty and limitations",evidence,results/06_gym_regression/independent_audit/recommended_actions.md,Q3,,True
+6,"Error analysis, robustness, uncertainty and limitations",table,results/06_gym_regression/final_test/analysis/rf_errors_by_hour.csv,Q3,Phase 8 test residual subgroups (post hoc),True
+6,"Error analysis, robustness, uncertainty and limitations",table,results/06_gym_regression/final_test/analysis/target_distribution_comparison.csv,Q3,Train / Validation / Test shift (observations only),True
+6,"Error analysis, robustness, uncertainty and limitations",student_question,"Error patterns, robustness, uncertainty and limitations (incl. regression shift)","Q2, Q3, Q5",,
+7,Final model-selection rationale and test-set evaluation,evidence,results/07_robustness_model_selection/pretest_freeze/pretest_freeze_manifest.json,Q5(e),,True
+7,Final model-selection rationale and test-set evaluation,table,results/07_robustness_model_selection/final_test_phase7b/analysis/unified_cv_val_test_comparison.csv,Q5(e),official vs descriptive test ranking,True
+7,Final model-selection rationale and test-set evaluation,figure,results/07_robustness_model_selection/final_test_phase7b/analysis/figures/,Q5(e),"5 figures, PNG + PDF",True
+7,Final model-selection rationale and test-set evaluation,evidence,results/07_robustness_model_selection/final_test_phase7b/analysis/integrity_verification_report.md,Q5(e),,True
+7,Final model-selection rationale and test-set evaluation,evidence,results/06_gym_regression/final_test/pretest_freeze/final_regression_selection_manifest.json,Q3,,True
+7,Final model-selection rationale and test-set evaluation,table,results/06_gym_regression/final_test/analysis/unified_cv_val_test_comparison.csv,Q3,,True
+7,Final model-selection rationale and test-set evaluation,figure,results/06_gym_regression/final_test/analysis/figures/,Q3,"7 figures, PNG + PDF",True
+7,Final model-selection rationale and test-set evaluation,evidence,results/06_gym_regression/final_test/analysis/integrity_verification_report.md,Q3,,True
+7,Final model-selection rationale and test-set evaluation,student_question,Selection rationale; meaning of the final test results; GB vs RF 0.0001 difference; negative R2,"Q3, Q5(e)",,
+8,LLM Usage Disclosure,evidence,docs/llm_usage_log.md,all,Sessions 1-13,True
+8,LLM Usage Disclosure,evidence,docs/prompts/,all,"verbatim prompts, Phases 1-9",True
+8,LLM Usage Disclosure,evidence,results/09_project_readiness_audit/llm_disclosure_completeness.md,all,,True
+8,LLM Usage Disclosure,student_question,"Disclosure text: permitted assistance, tools and prompts (student-authored)",all,,
+9,References and reproducibility appendix,evidence,README.md,all,reproduction commands per phase,
+9,References and reproducibility appendix,evidence,results/09_project_readiness_audit/source_and_citation_audit.md,all,,True
+9,References and reproducibility appendix,evidence,results/09_project_readiness_audit/submission_package_dry_run.md,all,,True
+9,References and reproducibility appendix,citation_required,"scikit-learn, NumPy, pandas, SciPy, matplotlib (software citations)",all,student to add,
+9,References and reproducibility appendix,citation_required,GitHub / Colab repository link,all,MISSING: project not published; no git repository,
+9,References and reproducibility appendix,student_question,References and acknowledgments,all,,

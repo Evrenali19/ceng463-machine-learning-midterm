@@ -1,0 +1,5 @@
+partition,group_by,group,n,mae,rmse,mean_residual,median_residual,pct_overpredicted,mean_actual,mean_predicted
+validation,weekday_weekend,weekday (Mon-Fri),6753,17.65557726,22.87887696,-17.19598642,-16.81452848,90.27099067,25.43166,42.62764642
+validation,weekday_weekend,weekend (Sat-Sun),2572,14.95602711,19.96928949,-14.5955027,-15.35875414,87.94712286,17.58981337,32.18531608
+test,weekday_weekend,weekday (Mon-Fri),6841,13.2369245,18.88432434,-12.07604719,-8.515087376,86.2885543,17.49393364,29.56998082
+test,weekday_weekend,weekend (Sat-Sun),2463,9.988196409,14.30250345,-9.628629553,-6.238181702,89.03775883,11.63337393,21.26200349

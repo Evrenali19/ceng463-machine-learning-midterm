@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETED",
+  "started_utc": "2026-12-05T20:10:41+00:00",
+  "finished_utc": "2026-12-05T20:10:41+00:00",
+  "duration_s": 0.3146657501347363,
+  "generator": "python -m src.run_phase7b --confirm-one-time-test-evaluation",
+  "n_test_rows": 1664,
+  "candidates_evaluated_once": [
+    "logistic_regression",
+    "knn",
+    "decision_tree",
+    "random_forest",
+    "gradient_boosting"
+  ],
+  "manifest_sha256": "ed4de79a008b4e505a40c7018ff4afb33d60d8c3cca96bda052b69b72a95409d",
+  "pretest_selected_model": "random_forest",
+  "selection_frozen_utc": "2026-12-05T20:06:49+00:00",
+  "rule": "selected model fixed before test access; not changed by test results; no refit / retuning / threshold change",
+  "re_execution": "refused permanently (EXECUTION_STARTED.json exists; outputs read-only)",
+  "output_sha256": {
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/metric_configuration.json": "7dde9fb1e7a9a2a8e550a4abd9b1eab261ca311dcf6e4f784b692eae7f6b0fa7",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_class_metrics.csv": "8fea2534801d88e8d5ec21076ac255cc9237b51a376db759a1dab40320de90d4",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_confusion_matrices.csv": "016f80588361ae0dd065c2591a128e5ab49384637775384b6ec8233895751a13",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_inference_times.csv": "f8b53f648dfa3e5d2ae8432871514d7fab7504dd7febea76314c803bd6689712",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_model_metrics.csv": "693d6f56332dc17fe40251e859ac4e059416a8159776816a735e952d8add98e5",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_predictions.csv": "140a710266b02d389764051d0525f4fa970d583e5f4a864354a2429223dfefe2",
+    "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_rows.csv": "475c42a52d55a6312392d34320498ea4b40ebe736c99425ef7791cfb992108d9",
+    "results/07_robustness_model_selection/final_test_phase7b/final_approved_selection_manifest.json": "ed4de79a008b4e505a40c7018ff4afb33d60d8c3cca96bda052b69b72a95409d",
+    "results/07_robustness_model_selection/final_test_phase7b/phase7b_pretest_checks.json": "efa82dd7fd225561d0ea9ceb56e2858e040c7829bf5aa0ce12e379e95d87467f"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "linear_onehot": {
+    "ols": {
+      "alpha": null,
+      "intercept": 33.119894386409314,
+      "fit_time_s": 0.036124959122389555,
+      "n_convergence_warnings": 0
+    },
+    "design": {
+      "n_rows": 43555,
+      "n_columns": 49,
+      "rank_with_intercept": 45,
+      "n_columns_plus_intercept": 50,
+      "n_constant_columns": 1,
+      "rank_deficiency": 5
+    },
+    "ols_coefficients_unique": false,
+    "ridge": {
+      "alpha": 1000.0,
+      "intercept": 33.11989438640912,
+      "fit_time_s": 0.02662116615101695,
+      "n_convergence_warnings": 0
+    },
+    "lasso": {
+      "alpha": 0.1,
+      "intercept": 33.11989438640829,
+      "fit_time_s": 0.06634825002402067,
+      "n_convergence_warnings": 0,
+      "n_iter": 185
+    }
+  }
+}

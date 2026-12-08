@@ -1,0 +1,19 @@
+|--- SSLfinal_State_1 <= 0.50
+|   |--- URL_of_Anchor_-1 <= 0.50
+|   |   |--- Links_in_tags_-1 <= 0.50
+|   |   |   |--- weights: [288.00, 269.00] class: -1
+|   |   |--- Links_in_tags_-1 >  0.50
+|   |   |   |--- weights: [545.00, 64.00] class: -1
+|   |--- URL_of_Anchor_-1 >  0.50
+|   |   |--- weights: [2088.00, 0.00] class: -1
+|--- SSLfinal_State_1 >  0.50
+|   |--- URL_of_Anchor_-1 <= 0.50
+|   |   |--- web_traffic_0 <= 0.50
+|   |   |   |--- weights: [112.00, 3427.00] class: 1
+|   |   |--- web_traffic_0 >  0.50
+|   |   |   |--- weights: [233.00, 516.00] class: 1
+|   |--- URL_of_Anchor_-1 >  0.50
+|   |   |--- Prefix_Suffix_1 <= 0.50
+|   |   |   |--- weights: [159.00, 15.00] class: -1
+|   |   |--- Prefix_Suffix_1 >  0.50
+|   |   |   |--- weights: [0.00, 15.00] class: 1

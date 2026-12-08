@@ -1,0 +1,8 @@
+{
+  "family": "ols",
+  "config_id": "ols|linear_onehot",
+  "params": {},
+  "representation": "linear_onehot",
+  "fitted_on": "all training-partition rows (Phase 6)",
+  "sklearn_version": "1.9.1"
+}

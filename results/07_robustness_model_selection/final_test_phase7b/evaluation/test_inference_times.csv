@@ -1,0 +1,6 @@
+key,predict_time_s,predict_proba_time_s,n_rows,conditions
+logistic_regression,0.0032140000257641077,0.0028095419984310865,1664,"single measurement during the one-time run; default threading; not comparable to the Phase 7A benchmark (1 thread, median of 7)"
+knn,0.07091741706244648,0.06630062498152256,1664,"single measurement during the one-time run; default threading; not comparable to the Phase 7A benchmark (1 thread, median of 7)"
+decision_tree,0.0030273329466581345,0.0027607500087469816,1664,"single measurement during the one-time run; default threading; not comparable to the Phase 7A benchmark (1 thread, median of 7)"
+random_forest,0.012980333995074034,0.01269820798188448,1664,"single measurement during the one-time run; default threading; not comparable to the Phase 7A benchmark (1 thread, median of 7)"
+gradient_boosting,0.009170416975393891,0.00892337504774332,1664,"single measurement during the one-time run; default threading; not comparable to the Phase 7A benchmark (1 thread, median of 7)"

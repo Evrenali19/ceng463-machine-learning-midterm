@@ -1,0 +1,32 @@
+{
+  "purpose": "byte-identical copy of the Phase 7A selection outputs produced with the PROVISIONAL equal weights (1/6), taken before the approved weights were applied (selection review, D-047). Evidence files (cv_comparison, validation_comparison, robustness, bootstrap) are not copied because the selection review does not modify them.",
+  "archived_on": "2026-12-05",
+  "source_dir": "results/07_robustness_model_selection",
+  "files_sha256": {
+    "configurations/run_config.json": "6a2c4b5071d69503112b2d0be7dfc481d7ec2a7e2fe972a4489acdd338a0baee",
+    "figures/fig_q5_mcda_scores.pdf": "0aaa413106eae3a268954ad1c58d20011a8a2e8254ebff0be0ed2273ea340828",
+    "figures/fig_q5_mcda_scores.png": "825e81a9de2de3dc9996b4827a87961a997054dde315319260d67e8ccb75c0a4",
+    "figures/fig_q5_sensitivity_one_at_a_time.pdf": "030923ebf590831b8aa5b60d6441183902cb0ed44437e21c9a973cfd2871539b",
+    "figures/fig_q5_sensitivity_one_at_a_time.png": "86d1078f6f5415eb14d41a0c5314e284f69db00f338afff29d9272d67313c3d7",
+    "figures/fig_q5_sensitivity_rank_first_share.pdf": "1f5f9ce678094fd6b53d88fa1123d0b1c3a8e982479dc60c9d0160ad7e80d58b",
+    "figures/fig_q5_sensitivity_rank_first_share.png": "c3cc54b052d4a5447f079446b261d43a310b5d6f7d1ccb8a2b4ed9cc16a0c1a0",
+    "figures/figure_captions.json": "6e19c548be17f9586638a7de7f57cddadc355357c08b80dee7447d7bf422f6cb",
+    "model_selection/model_selection_config.json": "b7e4af85522b937f050aadfc2e9ab869a49371b338fe9576887edf2b81c8ee0e",
+    "model_selection/model_selection_evidence.csv": "ec6b8cce01d98c122d7a9c1d6805df12862584a9777cb626f93d42c129144d04",
+    "model_selection/model_selection_scores.csv": "0e687bbe80824a8c4609adf55e0b46387ba50d4db5ec854c096bf70e7908e5ef",
+    "model_selection/model_size_proxies.csv": "ac0b2792ef1fd5ed3b2fa160af8ec2fd41ae17797708913ad0011b271c00a541",
+    "model_selection/multi_criteria_rubric.md": "7a7b92a29ac8988fd0de9a0060f87fd1724f537a24eb27d42c546a8bd1e8cdc6",
+    "phase7a_technical_summary.md": "9fe709fc72c9dfb5b459f7f3ed49b50ffc0cdc3e6b4297d04dece3dfec932c5a",
+    "pretest_freeze/manifest_sha256.txt": "9fc7948013707fb6c400dd11eb2ffef0115ffeed1afc76ac8ba67c3827aa0cc8",
+    "pretest_freeze/pretest_freeze_manifest.json": "fe3d269428d4f4c9bb595234bee2e98c225327b1b53108b8203c62f080bcabc2",
+    "provenance/phase7a_provenance.json": "99db8d416dd7a719e702c53d77c4cdbffda70d1e5005416b625a13a874084cfc",
+    "q5_requirements_checklist.md": "a2baa840383bc35093cd9e0cf2e07c35db55dad8bc068778561f22dacd7b8d09",
+    "sensitivity/sensitivity_analysis.csv": "94ddbfa2218e3b4a579cc5b0fe55d8567f5110a6c94fea4d68f29b39ae395749",
+    "sensitivity/sensitivity_design.json": "108a2e9884adcd5d6c3c5af523e8d426f3c44129d36261f2aa25bf16ba29586e",
+    "sensitivity/sensitivity_dirichlet_conditional_weights.csv": "2afca70e4781eaf707893f653a310407f5586053cdcc7a8f88fdfc3cf15e55e5",
+    "sensitivity/sensitivity_dirichlet_first50_weights.csv": "b7adf21c30535bb1b9f382fd5791c4fdaea91c53b6130c40b02b14105546e3c2",
+    "sensitivity/sensitivity_dirichlet_summary.csv": "8fda9a1771c162177a499815197cab00eec56c28a7eda6f547acfdd41cda0de9",
+    "sensitivity/sensitivity_influence.csv": "9ab8d0dc16df4e366607c90699f245e980bbde25820c670a80c013303b3e51cf",
+    "sensitivity/sensitivity_qualitative_pm1_summary.csv": "603f793818f1d692407ee7269ae25dca4420371277d9697229ac211d9da49647"
+  }
+}

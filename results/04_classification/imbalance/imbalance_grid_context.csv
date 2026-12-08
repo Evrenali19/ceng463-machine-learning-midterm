@@ -1,0 +1,9 @@
+config_id,params,macro_f1_mean,macro_f1_sd,phishing_recall_mean,phishing_precision_mean,legitimate_recall_mean
+"logistic_regression|LogisticRegression|onehot_sparse|C=0.01,class_weight=None","{""C"": 0.01, ""class_weight"": null}",0.9311399973114455,0.00940550862786907,0.9021910840160334,0.9428646028387455,0.956342448021507
+"logistic_regression|LogisticRegression|onehot_sparse|C=0.01,class_weight=balanced","{""C"": 0.01, ""class_weight"": ""balanced""}",0.9326623917775436,0.009638250458354296,0.9170773910939196,0.9324726462304163,0.9468248257999242
+"logistic_regression|LogisticRegression|onehot_sparse|C=0.1,class_weight=None","{""C"": 0.1, ""class_weight"": null}",0.9368392283423741,0.0089361490494568,0.9194136017763054,0.9391446006262829,0.952400823488199
+"logistic_regression|LogisticRegression|onehot_sparse|C=0.1,class_weight=balanced","{""C"": 0.1, ""class_weight"": ""balanced""}",0.9380161487187078,0.00760836613796016,0.9302174063123516,0.9318811469021858,0.9456631123826439
+"logistic_regression|LogisticRegression|onehot_sparse|C=1.0,class_weight=None","{""C"": 1.0, ""class_weight"": null}",0.9376661141755822,0.008460707952159653,0.9232139276343514,0.9373492024809673,0.9507761508550306
+"logistic_regression|LogisticRegression|onehot_sparse|C=1.0,class_weight=balanced","{""C"": 1.0, ""class_weight"": ""balanced""}",0.9364623620042286,0.011016381147232048,0.9290589003341996,0.9296754754849834,0.9438110041589903
+"logistic_regression|LogisticRegression|onehot_sparse|C=10.0,class_weight=None","{""C"": 10.0, ""class_weight"": null}",0.9377732127562382,0.008099274677457089,0.9217578979452445,0.9388925386449893,0.9521666491169078
+"logistic_regression|LogisticRegression|onehot_sparse|C=10.0,class_weight=balanced","{""C"": 10.0, ""class_weight"": ""balanced""}",0.9367262623662638,0.009137690439294851,0.9299339602716443,0.9293447415483168,0.9435765578096245

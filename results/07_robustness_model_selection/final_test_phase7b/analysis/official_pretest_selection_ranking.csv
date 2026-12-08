@@ -1,0 +1,6 @@
+rank,key,model,score
+1,random_forest,Random Forest,0.7123131498
+2,gradient_boosting,Gradient Boosting,0.674142577
+3,logistic_regression,Logistic Regression,0.5900414799
+4,decision_tree,Decision Tree,0.4761332385
+5,knn,k-NN,0.2205657479

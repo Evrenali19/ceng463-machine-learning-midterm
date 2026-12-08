@@ -1,0 +1,5 @@
+condition,class_weight,scope,class_prevalence,class,class_name,precision,recall,f1,support,n_predicted,n_errors,error_rate
+A_class_weight_None,None,"pooled out-of-fold (7,731 training rows)",0.4430216013452335,-1,Phishing (-1),0.9371665678719621,0.9232116788321167,0.9301367848212972,3425,3374,263,0.07678832116788321
+A_class_weight_None,None,"pooled out-of-fold (7,731 training rows)",0.5569783986547665,1,Legitimate (1),0.9396373651595135,0.9507663725034835,0.9451691100080803,4306,4357,212,0.04923362749651649
+B_class_weight_balanced,balanced,"pooled out-of-fold (7,731 training rows)",0.4430216013452335,-1,Phishing (-1),0.929322429906542,0.929051094890511,0.9291867425901591,3425,3424,243,0.07094890510948905
+B_class_weight_balanced,balanced,"pooled out-of-fold (7,731 training rows)",0.5569783986547665,1,Legitimate (1),0.9435802182493616,0.9437993497445425,0.9436897712759782,4306,4307,242,0.0562006502554575

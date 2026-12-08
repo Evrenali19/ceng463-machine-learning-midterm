@@ -1,0 +1,7 @@
+family,model,test_mae,test_rank_by_mae_DESCRIPTIVE,val_mae,validation_rank_by_mae_DESCRIPTIVE
+random_forest,Random Forest,12.37690544,1,16.91099356,3
+decision_tree,Decision Tree,12.86103594,2,16.88197509,2
+ridge,Ridge,15.26155825,3,19.9592288,5
+ols,OLS,15.35665269,4,20.05881488,6
+lasso,Lasso,15.36461117,5,19.7642001,4
+dummy,Dummy (mean),18.6621012,6,14.91576293,1

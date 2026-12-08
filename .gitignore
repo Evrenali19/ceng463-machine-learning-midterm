@@ -1,0 +1,73 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches / build artefacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS / editor clutter
+.DS_Store
+# ...except this one: it is listed in the Phase 7A protected-input hash record and checked by
+# tests/test_phase7a_selection.py::test_previous_phase_artifacts_unchanged
+!results/06_gym_regression/.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Temporary files
+*.tmp
+*.log
+*.partial
+tmp/
+
+# Office lock files (e.g. when the DOCX is open in Word)
+~$*
+
+# Secrets and local configuration (Phase 9B)
+.env
+.env.*
+*.pem
+*.key
+.netrc
+submission.local.json
+*.local.json
+
+# Local-only material (Phase 9B)
+# - private/: unredacted originals used only for the submission ZIP (see docs/prompts/REDACTION_LOG.md, if present)
+# - dist/: built submission archives (CENG463_Midterm_<id>.zip) and their checksums
+# - docs/assignment/: the course PDF (no redistribution licence; the instructor already has it)
+private/
+dist/
+docs/assignment/
+
+# LaTeX auxiliary files (the report sources and the compiled PDF ARE tracked)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*-blx.bib
+*.bcf
+_minted*/
+
+# NOTE: raw data (phishing+websites/, data/raw/), data/processed/, data/splits/ and results/ are
+# intentionally tracked: they are small and needed for reproducibility and reporting.

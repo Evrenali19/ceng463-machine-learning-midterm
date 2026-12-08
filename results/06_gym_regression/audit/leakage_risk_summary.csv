@@ -1,0 +1,12 @@
+column,meaning,available_at_prediction_time,risk_and_handling
+number_people,target,-,target; never a predictor; no lagged / rolling / future occupancy features are built
+date,absolute observation time,yes,used ONLY to order and split (local date); not a predictor (identifier-like; an absolute-time trend would extrapolate beyond the training period)
+timestamp,seconds since local midnight,yes,predictor (time of day)
+hour,local hour,yes,predictor; deterministic function of timestamp
+day_of_week,weekday (Monday = 0),yes,predictor
+is_weekend,weekend flag,yes,predictor; deterministic function of day_of_week
+month,calendar month,yes,predictor
+is_holiday,holiday flag,"yes, if derived from a calendar",predictor; only 2 dates flagged (see federal_holiday_check.csv)
+is_start_of_semester,academic calendar flag,"yes, if derived from the academic calendar",predictor; meaning undocumented
+is_during_semester,academic calendar flag,"yes, if derived from the academic calendar",predictor; meaning undocumented
+temperature,temperature recorded with the observation,only as a contemporaneous measurement (or a forecast),predictor for the defined task (estimate occupancy at time t from information recorded at t); for forecasting ahead it would have to be replaced by a forecast

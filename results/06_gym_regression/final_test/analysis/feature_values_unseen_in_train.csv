@@ -1,0 +1,17 @@
+feature,partition,values_not_in_train,n_rows_with_unseen_value
+hour,validation,[],0
+hour,test,[],0
+day_of_week,validation,[],0
+day_of_week,test,[],0
+month,validation,[],0
+month,test,[],0
+is_holiday,validation,[],0
+is_holiday,test,[1],160
+is_start_of_semester,validation,[],0
+is_start_of_semester,test,[],0
+is_during_semester,validation,[],0
+is_during_semester,test,[],0
+is_weekend,validation,[],0
+is_weekend,test,[],0
+temperature,validation,"outside Train range [38.14, 87.17]",0
+temperature,test,"outside Train range [38.14, 87.17]",0

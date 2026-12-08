@@ -1,0 +1,31 @@
+column,docx_heading,n_docx_rule_outcomes,docx_rule_outcomes,arff_declared_codes,observed_codes,n_codes_equals_n_docx_outcomes
+having_IP_Address,Using the IP Address,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+URL_Length,Long URL to Hide the Suspicious Part,3,Legitimate / Suspicious / Phishing,"{-1, 0, 1}","{-1, 0, 1}",True
+Shortining_Service,Using URL Shortening Services “TinyURL”,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+having_At_Symbol,URL’s having “@” Symbol,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+double_slash_redirecting,Redirecting using “//”,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+Prefix_Suffix,Adding Prefix or Suffix Separated by (-) to the Domain,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+having_Sub_Domain,Sub Domain and Multi Sub Domains,3,Legitimate / Suspicious / Phishing,"{-1, 0, 1}","{-1, 0, 1}",True
+SSLfinal_State,HTTPS (Hyper Text Transfer Protocol with Secure Sockets Layer),3,Legitimate / Suspicious / Phishing,"{-1, 0, 1}","{-1, 0, 1}",True
+Domain_registeration_length,Domain Registration Length,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+Favicon,Favicon,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+port,Using Non-Standard Port,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+HTTPS_token,The Existence of “HTTPS” Token in the Domain Part of the URL,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+Request_URL,Request URL,3,Legitimate / Suspicious / Phishing,"{-1, 1}","{-1, 1}",False
+URL_of_Anchor,URL of Anchor,3,Legitimate / Suspicious / Phishing,"{-1, 0, 1}","{-1, 0, 1}",True
+Links_in_tags,"Links in <Meta>, <Script> and <Link> tags",3,Legitimate / Suspicious / Phishing,"{-1, 0, 1}","{-1, 0, 1}",True
+SFH,Server Form Handler (SFH),3,Phishing / Suspicious / Legitimate,"{-1, 0, 1}","{-1, 0, 1}",True
+Submitting_to_email,Submitting Information to Email,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+Abnormal_URL,Abnormal URL,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+Redirect,Website Forwarding,3,Legitimate / Suspicious / Phishing,"{0, 1}","{0, 1}",False
+on_mouseover,Status Bar Customization,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+RightClick,Disabling Right Click,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+popUpWidnow,Using Pop-up Window,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+Iframe,IFrame Redirection,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+age_of_domain,Age of Domain,2,Legitimate / Phishing,"{-1, 1}","{-1, 1}",True
+DNSRecord,DNS Record,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+web_traffic,Website Traffic,3,Legitimate / Suspicious / Phishing,"{-1, 0, 1}","{-1, 0, 1}",True
+Page_Rank,PageRank,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True
+Google_Index,Google Index,2,Legitimate / Phishing,"{-1, 1}","{-1, 1}",True
+Links_pointing_to_page,Number of Links Pointing to Page,3,Phishing / Suspicious / Legitimate,"{-1, 0, 1}","{-1, 0, 1}",True
+Statistical_report,Statistical-Reports Based Feature,2,Phishing / Legitimate,"{-1, 1}","{-1, 1}",True

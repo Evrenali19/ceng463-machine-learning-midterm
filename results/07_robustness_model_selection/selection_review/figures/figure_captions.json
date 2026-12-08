@@ -1,0 +1,34 @@
+[
+  {
+    "figure": "fig_review_rank_change",
+    "files": [
+      "fig_review_rank_change.png",
+      "fig_review_rank_change.pdf"
+    ],
+    "caption": "Composite multi-criteria score of each candidate under the provisional equal weights (left) and the student-approved weights (right); same evidence, normalization and (pending) qualitative scores. Values: selection_review/revised_model_ranking.csv."
+  },
+  {
+    "figure": "fig_review_score_change_decomposition",
+    "files": [
+      "fig_review_score_change_decomposition.png",
+      "fig_review_score_change_decomposition.pdf"
+    ],
+    "caption": "Score change decomposed by criterion: (w_approved \u2212 w_equal) \u00d7 n_(m,c); the normalized values n are identical in both runs. Blue = gain, red = loss. Values: selection_review/criterion_contributions.csv."
+  },
+  {
+    "figure": "fig_review_scenario_ranks",
+    "files": [
+      "fig_review_scenario_ranks.png",
+      "fig_review_scenario_ranks.pdf"
+    ],
+    "caption": "Ranks under the approved baseline weights (first row) and under hypothetical weight, normalization and performance-definition scenarios (all weight vectors sum to 1; qualitative scores PENDING approval). Values: selection_review/sensitivity_weight_scenarios.csv and sensitivity/sensitivity_analysis.csv."
+  },
+  {
+    "figure": "fig_review_rank_first_shares",
+    "files": [
+      "fig_review_rank_first_shares.png",
+      "fig_review_rank_first_shares.pdf"
+    ],
+    "caption": "Rank-first shares per sensitivity family (local = around the approved weights; global = uniform over all weight vectors; qualitative = rubric-score changes with approved weights). Labels below 7 % omitted. Values: selection_review/sensitivity_analysis_summary.csv."
+  }
+]

@@ -1,0 +1,6 @@
+comparison,mae_difference,ci_2.5,ci_97.5,share_resamples_selected_lower_mae,n_dates,n_resamples,seed
+Random Forest - Dummy (mean),-6.285195756,-8.909488823,-3.667135014,1,77,10000,42
+Random Forest - OLS,-2.979747241,-4.214351798,-1.783867124,1,77,10000,42
+Random Forest - Ridge,-2.884652808,-4.155324462,-1.645170007,1,77,10000,42
+Random Forest - Lasso,-2.987705728,-4.223868475,-1.795481194,1,77,10000,42
+Random Forest - Decision Tree,-0.4841304968,-1.116787637,0.09376050614,0.945,77,10000,42

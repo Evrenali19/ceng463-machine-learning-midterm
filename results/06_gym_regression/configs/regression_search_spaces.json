@@ -1,0 +1,145 @@
+{
+  "families": [
+    "dummy",
+    "ols",
+    "ridge",
+    "lasso",
+    "decision_tree",
+    "random_forest"
+  ],
+  "grids": {
+    "dummy": {
+      "representation": [
+        "none"
+      ],
+      "strategy": [
+        "mean"
+      ]
+    },
+    "ols": {
+      "representation": [
+        "linear_raw",
+        "linear_onehot",
+        "linear_cyclical"
+      ]
+    },
+    "ridge": {
+      "representation": [
+        "linear_raw",
+        "linear_onehot",
+        "linear_cyclical"
+      ],
+      "alpha": [
+        "0.001",
+        "0.01",
+        "0.1",
+        "1",
+        "10",
+        "100",
+        "1000"
+      ]
+    },
+    "lasso": {
+      "representation": [
+        "linear_raw",
+        "linear_onehot",
+        "linear_cyclical"
+      ],
+      "alpha": [
+        "0.0001",
+        "0.001",
+        "0.01",
+        "0.1",
+        "1",
+        "10",
+        "100"
+      ]
+    },
+    "decision_tree": {
+      "representation": [
+        "tree_raw"
+      ],
+      "max_depth": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "15",
+        "20",
+        "None"
+      ],
+      "min_samples_leaf": [
+        "1",
+        "5",
+        "10",
+        "20",
+        "50"
+      ],
+      "ccp_alpha": [
+        "0.0",
+        "0.01",
+        "0.1",
+        "1.0"
+      ]
+    },
+    "random_forest": {
+      "representation": [
+        "tree_raw"
+      ],
+      "n_estimators": [
+        "50",
+        "100",
+        "200"
+      ],
+      "max_depth": [
+        "10",
+        "20",
+        "None"
+      ],
+      "min_samples_leaf": [
+        "1",
+        "5",
+        "20"
+      ]
+    }
+  },
+  "n_configurations": {
+    "dummy": 1,
+    "ols": 3,
+    "ridge": 21,
+    "lasso": 21,
+    "decision_tree": 200,
+    "random_forest": 27
+  },
+  "total_configurations": 273,
+  "fixed": {
+    "lasso": {
+      "max_iter": 100000,
+      "tol": 0.0001,
+      "selection": "cyclic"
+    },
+    "random_forest": {
+      "max_features": 1.0,
+      "bootstrap": true,
+      "random_state": 42
+    },
+    "decision_tree": {
+      "random_state": 42,
+      "criterion": "squared_error"
+    },
+    "ridge": "sklearn defaults (solver='auto', fit_intercept=True)",
+    "ols": "sklearn LinearRegression (scipy lstsq; minimum-norm solution if rank-deficient)"
+  },
+  "selection": "lowest mean 5-fold CV MAE; ties (< 1e-9) -> lower SD -> earlier grid order (D-032)",
+  "secondary_metrics": [
+    "rmse",
+    "r2"
+  ],
+  "decisions": [
+    "D-031",
+    "D-032"
+  ]
+}

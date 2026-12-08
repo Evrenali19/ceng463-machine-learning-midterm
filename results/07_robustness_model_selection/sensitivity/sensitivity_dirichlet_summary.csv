@@ -1,0 +1,6 @@
+key,share_ranked_first,mean_rank,median_rank
+logistic_regression,0.8232,1.26115,1.0
+knn,0.00015,4.48725,5.0
+decision_tree,0.0,2.4584,2.0
+random_forest,0.11805,2.8784,3.0
+gradient_boosting,0.0586,3.9148,4.0

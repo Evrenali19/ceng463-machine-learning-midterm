@@ -1,0 +1,6 @@
+key,model,test_macro_f1,test_accuracy,test_rank_by_macro_f1_descriptive
+gradient_boosting,Gradient Boosting,0.9617257163,0.9621394231,1
+random_forest,Random Forest,0.9616231526,0.9621394231,2
+logistic_regression,Logistic Regression,0.9519682263,0.9525240385,3
+knn,k-NN,0.9458882549,0.9465144231,4
+decision_tree,Decision Tree,0.9380399166,0.9387019231,5

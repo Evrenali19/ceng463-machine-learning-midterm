@@ -1,0 +1,9 @@
+strategy,evaluated_partition,n_rows,n_min_hamming_0,n_min_hamming_1,n_min_hamming_2,n_min_hamming_3,n_min_hamming_ge4,pct_min_hamming_0,pct_min_hamming_1,pct_min_hamming_2,pct_min_hamming_3,pct_min_hamming_ge4
+A_random,val,1659,1013,431,161,34,20,61.0609,25.9795,9.7046,2.0494,1.2055
+A_random,test,1659,1028,436,138,33,24,61.965,26.2809,8.3183,1.9892,1.4467
+B_stratified,val,1659,1030,432,139,33,25,62.0856,26.0398,8.3785,1.9892,1.5069
+B_stratified,test,1659,1015,427,150,42,25,61.1814,25.7384,9.0416,2.5316,1.5069
+C_group_stratified,val,1660,0,1153,352,106,49,0.0,69.4578,21.2048,6.3855,2.9518
+C_group_stratified,test,1664,0,1154,306,154,50,0.0,69.351,18.3894,9.2548,3.0048
+D_group_shuffle,val,1651,0,1160,310,112,69,0.0,70.2604,18.7765,6.7838,4.1793
+D_group_shuffle,test,1750,0,1196,369,118,67,0.0,68.3429,21.0857,6.7429,3.8286

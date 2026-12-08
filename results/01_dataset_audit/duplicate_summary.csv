@@ -1,0 +1,14 @@
+metric,value,pct_of_rows,description
+n_rows,11055,,Total rows in the dataset.
+n_unique_rows_features_plus_target,5849,52.91,Distinct rows considering all 31 columns.
+n_exact_duplicate_rows_beyond_first,5206,47.09,Rows identical (all 31 columns) to an earlier row.
+n_rows_involved_in_exact_duplication,7843,70.95,Rows that have at least one identical twin (incl. first occurrence).
+n_exact_duplicate_groups,2637,,Distinct row patterns occurring more than once.
+max_exact_duplicate_group_size,25,,Largest number of identical copies of one row.
+n_unique_feature_vectors,5785,52.33,Distinct combinations of the 30 features (target ignored).
+n_feature_vector_duplicates_beyond_first,5270,47.67,Rows whose 30-feature vector equals an earlier row's.
+n_rows_with_repeated_feature_vector,7884,71.32,Rows whose feature vector occurs more than once.
+n_feature_vectors_with_conflicting_labels,64,0.58,Feature vectors that occur with BOTH Result codes.
+n_rows_in_conflicting_label_groups,357,,Rows belonging to those conflicting feature vectors.
+n_identical_feature_column_pairs,0,,none
+n_negated_feature_column_pairs,0,,none

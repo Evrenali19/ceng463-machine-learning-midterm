@@ -1,0 +1,23 @@
+{
+  "positive_label": -1,
+  "labels_order": [
+    -1,
+    1
+  ],
+  "metrics": "src/evaluation/metrics.py full_metrics + class_metrics",
+  "macro_f1": "f1_score(average='macro', labels=[-1, 1])",
+  "roc_auc_ap": "on P(Phishing) = predict_proba column of class -1",
+  "classification_rule": "unchanged scikit-learn predict() of each saved pipeline (default decision rule, equivalent to P(Phishing) >= 0.5 up to tie handling); the same rule produced every saved validation prediction; the D-020 threshold t* = 0.45 is not used",
+  "scikit_learn": "1.9.1",
+  "threads": [
+    {
+      "internal_api": "openmp",
+      "num_threads": 10
+    }
+  ],
+  "test_rows": 1664,
+  "test_row_id_min_max": [
+    19,
+    11044
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "selection_rule": "highest mean 5-fold CV Macro-F1; ties (<1e-9) -> lower SD -> earlier grid order (D-017)",
+  "selected": {
+    "dummy": {
+      "config_id": "dummy|DummyClassifier|onehot_sparse|strategy=most_frequent",
+      "estimator": "DummyClassifier",
+      "representation": "onehot_sparse",
+      "params": {
+        "strategy": "most_frequent"
+      },
+      "cv_macro_f1_mean": 0.3577304403547991,
+      "cv_macro_f1_sd": 9.33298068808419e-05,
+      "cv_accuracy_mean": 0.5569786888970037,
+      "selection_note": "unique maximum of mean CV Macro-F1"
+    },
+    "logistic_regression": {
+      "config_id": "logistic_regression|LogisticRegression|onehot_sparse|C=0.1,class_weight=balanced",
+      "estimator": "LogisticRegression",
+      "representation": "onehot_sparse",
+      "params": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "cv_macro_f1_mean": 0.9380161487187078,
+      "cv_macro_f1_sd": 0.00760836613796016,
+      "cv_accuracy_mean": 0.9388224727983052,
+      "selection_note": "unique maximum of mean CV Macro-F1"
+    },
+    "naive_bayes": {
+      "config_id": "naive_bayes|MultinomialNB|onehot_sparse|alpha=0.01",
+      "estimator": "MultinomialNB",
+      "representation": "onehot_sparse",
+      "params": {
+        "alpha": 0.01
+      },
+      "cv_macro_f1_mean": 0.927926002189292,
+      "cv_macro_f1_sd": 0.012392413516591093,
+      "cv_accuracy_mean": 0.9291245139934808,
+      "selection_note": "6 configs tied on mean Macro-F1; tie broken by lower SD, then grid order"
+    },
+    "knn": {
+      "config_id": "knn|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",
+      "estimator": "KNeighborsClassifier",
+      "representation": "onehot_dense",
+      "params": {
+        "metric": "manhattan",
+        "n_neighbors": 21,
+        "weights": "distance"
+      },
+      "cv_macro_f1_mean": 0.9398853793739759,
+      "cv_macro_f1_sd": 0.004585958266376754,
+      "cv_accuracy_mean": 0.9408843767897276,
+      "selection_note": "unique maximum of mean CV Macro-F1"
+    }
+  },
+  "best_non_tree_classifier": {
+    "family": "knn",
+    "config_id": "knn|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",
+    "cv_macro_f1_mean": 0.9398853793739759,
+    "note": "reference for Question 4 (all Q2 families are non-tree)"
+  },
+  "frozen": true,
+  "selected_using": "training-partition CV only (validation and test not used)"
+}

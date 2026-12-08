@@ -1,0 +1,520 @@
+{
+  "generated_utc": "2026-12-02T14:38:30+00:00",
+  "generator": "python -m src.data.audit",
+  "raw_files": {
+    "Training Dataset.arff": {
+      "path": "phishing+websites/Training Dataset.arff",
+      "sha256": "3bcf93b1612306537ee2737751f1bac185b2a77886ab376644c3bf0c7f7cb3e6",
+      "unchanged": true
+    },
+    "Phishing Websites Features.docx": {
+      "path": "phishing+websites/Phishing Websites Features.docx",
+      "sha256": "f6f9326f45659a7b5ef947fa744cec2c379dbea17de56d34436312407faca43c",
+      "unchanged": true
+    },
+    ".old.arff": {
+      "path": "phishing+websites/.old.arff",
+      "sha256": "18841a0b7f3bd1e63e2897dca7ae7e75c6ed9ebcc1d9925cbbb3964754c19b51",
+      "unchanged": true
+    }
+  },
+  "processed_csv": "data/processed/phishing_websites.csv",
+  "processed_csv_sha256": "685e9fbdbe08c8b23fdb82e06cf5e154a8516e93f7b07f8a67328f17f86d0d72",
+  "csv_equals_arff_loader": true,
+  "arff_relation": "phishing",
+  "shape": {
+    "rows": 11055,
+    "columns": 31,
+    "n_features": 30
+  },
+  "feature_names": [
+    "having_IP_Address",
+    "URL_Length",
+    "Shortining_Service",
+    "having_At_Symbol",
+    "double_slash_redirecting",
+    "Prefix_Suffix",
+    "having_Sub_Domain",
+    "SSLfinal_State",
+    "Domain_registeration_length",
+    "Favicon",
+    "port",
+    "HTTPS_token",
+    "Request_URL",
+    "URL_of_Anchor",
+    "Links_in_tags",
+    "SFH",
+    "Submitting_to_email",
+    "Abnormal_URL",
+    "Redirect",
+    "on_mouseover",
+    "RightClick",
+    "popUpWidnow",
+    "Iframe",
+    "age_of_domain",
+    "DNSRecord",
+    "web_traffic",
+    "Page_Rank",
+    "Google_Index",
+    "Links_pointing_to_page",
+    "Statistical_report"
+  ],
+  "target": {
+    "column": "Result",
+    "classes": [
+      -1,
+      1
+    ],
+    "counts": {
+      "-1": 4898,
+      "1": 6157
+    },
+    "percent": {
+      "-1": 44.31,
+      "1": 55.69
+    },
+    "documented_meaning": null,
+    "notes": [
+      "The DOCX does not describe the target attribute 'Result' at all (no section, no code meaning).",
+      "The UCI dataset page (checked 2026-12-02) also does not define 'Result' or the meaning of -1 / 1.",
+      "ARFF declares Result as nominal {-1, 1}; only these two codes occur (binary classification)."
+    ]
+  },
+  "code_set_counts": {
+    "{-1, 0, 1}": 8,
+    "{-1, 1}": 22,
+    "{0, 1}": 1
+  },
+  "code_sets": {
+    "{-1, 0, 1}": [
+      "URL_Length",
+      "having_Sub_Domain",
+      "SSLfinal_State",
+      "URL_of_Anchor",
+      "Links_in_tags",
+      "SFH",
+      "web_traffic",
+      "Links_pointing_to_page"
+    ],
+    "{-1, 1}": [
+      "having_IP_Address",
+      "Shortining_Service",
+      "having_At_Symbol",
+      "double_slash_redirecting",
+      "Prefix_Suffix",
+      "Domain_registeration_length",
+      "Favicon",
+      "port",
+      "HTTPS_token",
+      "Request_URL",
+      "Submitting_to_email",
+      "Abnormal_URL",
+      "on_mouseover",
+      "RightClick",
+      "popUpWidnow",
+      "Iframe",
+      "age_of_domain",
+      "DNSRecord",
+      "Page_Rank",
+      "Google_Index",
+      "Statistical_report",
+      "Result"
+    ],
+    "{0, 1}": [
+      "Redirect"
+    ]
+  },
+  "missing": {
+    "total_missing_cells": 0,
+    "raw_non_integer_tokens": 0
+  },
+  "domain_violations_total": 0,
+  "docx_arff_cardinality_mismatches": [
+    "Request_URL",
+    "Redirect"
+  ],
+  "near_constant_features": [
+    "RightClick"
+  ],
+  "features_with_rare_code": [
+    "URL_Length",
+    "RightClick",
+    "Links_pointing_to_page"
+  ],
+  "constant_features": [],
+  "duplicates": {
+    "n_rows": 11055,
+    "n_unique_rows_features_plus_target": 5849,
+    "n_exact_duplicate_rows_beyond_first": 5206,
+    "n_rows_involved_in_exact_duplication": 7843,
+    "n_exact_duplicate_groups": 2637,
+    "max_exact_duplicate_group_size": 25,
+    "n_unique_feature_vectors": 5785,
+    "n_feature_vector_duplicates_beyond_first": 5270,
+    "n_rows_with_repeated_feature_vector": 7884,
+    "n_feature_vectors_with_conflicting_labels": 64,
+    "n_rows_in_conflicting_label_groups": 357,
+    "n_identical_feature_column_pairs": 0,
+    "n_negated_feature_column_pairs": 0,
+    "exact_duplicate_group_size_histogram": {
+      "2": 1515,
+      "3": 419,
+      "4": 449,
+      "5": 99,
+      "6": 57,
+      "7": 23,
+      "8": 30,
+      "9": 17,
+      "10": 11,
+      "11": 5,
+      "12": 3,
+      "13": 2,
+      "15": 1,
+      "16": 2,
+      "22": 1,
+      "24": 2,
+      "25": 1
+    }
+  },
+  "association_flagged_for_review": [
+    "SSLfinal_State",
+    "URL_of_Anchor",
+    "Prefix_Suffix"
+  ],
+  "features_with_inverse_polarity": [
+    "Domain_registeration_length",
+    "Links_pointing_to_page",
+    "Shortining_Service",
+    "Abnormal_URL",
+    "HTTPS_token",
+    "double_slash_redirecting",
+    "Redirect"
+  ],
+  "features_with_no_marginal_difference": [
+    "Iframe",
+    "Favicon",
+    "popUpWidnow"
+  ],
+  "high_feature_pairs_cramers_v": [
+    {
+      "feature_a": "Favicon",
+      "feature_b": "popUpWidnow",
+      "cramers_v": 0.9396
+    },
+    {
+      "feature_a": "Shortining_Service",
+      "feature_b": "double_slash_redirecting",
+      "cramers_v": 0.8428
+    },
+    {
+      "feature_a": "Favicon",
+      "feature_b": "port",
+      "cramers_v": 0.8038
+    },
+    {
+      "feature_a": "port",
+      "feature_b": "Submitting_to_email",
+      "cramers_v": 0.7991
+    },
+    {
+      "feature_a": "double_slash_redirecting",
+      "feature_b": "HTTPS_token",
+      "cramers_v": 0.7608
+    },
+    {
+      "feature_a": "Shortining_Service",
+      "feature_b": "HTTPS_token",
+      "cramers_v": 0.7578
+    },
+    {
+      "feature_a": "port",
+      "feature_b": "popUpWidnow",
+      "cramers_v": 0.7485
+    },
+    {
+      "feature_a": "Shortining_Service",
+      "feature_b": "Abnormal_URL",
+      "cramers_v": 0.7393
+    },
+    {
+      "feature_a": "on_mouseover",
+      "feature_b": "popUpWidnow",
+      "cramers_v": 0.7336
+    },
+    {
+      "feature_a": "double_slash_redirecting",
+      "feature_b": "Abnormal_URL",
+      "cramers_v": 0.7237
+    },
+    {
+      "feature_a": "HTTPS_token",
+      "feature_b": "Abnormal_URL",
+      "cramers_v": 0.7163
+    },
+    {
+      "feature_a": "Favicon",
+      "feature_b": "on_mouseover",
+      "cramers_v": 0.7062
+    }
+  ],
+  "row_order": {
+    "longest_run_same_label": 31,
+    "n_label_runs": 5373,
+    "expected_runs_if_random_order": 5456.8
+  },
+  "old_arff_inventory": {
+    "present": true,
+    "path": "phishing+websites/.old.arff",
+    "sha256": "18841a0b7f3bd1e63e2897dca7ae7e75c6ed9ebcc1d9925cbbb3964754c19b51",
+    "relation": "test",
+    "n_rows": 2456,
+    "n_attributes": 31,
+    "same_attribute_names_and_order": true,
+    "target_value_counts": {
+      "-1": 1362,
+      "1": 1094
+    },
+    "n_exact_duplicate_rows_beyond_first": 740,
+    "attributes_with_different_declared_domain": {
+      "having_IP_Address": {
+        "old": [
+          "1",
+          "0"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      },
+      "Shortining_Service": {
+        "old": [
+          "0",
+          "1"
+        ],
+        "training": [
+          "1",
+          "-1"
+        ]
+      },
+      "having_At_Symbol": {
+        "old": [
+          "0",
+          "1"
+        ],
+        "training": [
+          "1",
+          "-1"
+        ]
+      },
+      "double_slash_redirecting": {
+        "old": [
+          "1",
+          "0"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      },
+      "Prefix_Suffix": {
+        "old": [
+          "-1",
+          "0",
+          "1"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      },
+      "Domain_registeration_length": {
+        "old": [
+          "0",
+          "1",
+          "-1"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      },
+      "Favicon": {
+        "old": [
+          "0",
+          "1"
+        ],
+        "training": [
+          "1",
+          "-1"
+        ]
+      },
+      "port": {
+        "old": [
+          "0",
+          "1"
+        ],
+        "training": [
+          "1",
+          "-1"
+        ]
+      },
+      "HTTPS_token": {
+        "old": [
+          "1",
+          "0"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      },
+      "SFH": {
+        "old": [
+          "-1",
+          "1"
+        ],
+        "training": [
+          "-1",
+          "1",
+          "0"
+        ]
+      },
+      "Submitting_to_email": {
+        "old": [
+          "1",
+          "0"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      },
+      "Abnormal_URL": {
+        "old": [
+          "1",
+          "0"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      },
+      "on_mouseover": {
+        "old": [
+          "0",
+          "1"
+        ],
+        "training": [
+          "1",
+          "-1"
+        ]
+      },
+      "RightClick": {
+        "old": [
+          "0",
+          "1"
+        ],
+        "training": [
+          "1",
+          "-1"
+        ]
+      },
+      "popUpWidnow": {
+        "old": [
+          "0",
+          "1"
+        ],
+        "training": [
+          "1",
+          "-1"
+        ]
+      },
+      "Iframe": {
+        "old": [
+          "0",
+          "1"
+        ],
+        "training": [
+          "1",
+          "-1"
+        ]
+      },
+      "age_of_domain": {
+        "old": [
+          "-1",
+          "0",
+          "1"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      },
+      "DNSRecord": {
+        "old": [
+          "1",
+          "0"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      },
+      "Page_Rank": {
+        "old": [
+          "-1",
+          "0",
+          "1"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      },
+      "Google_Index": {
+        "old": [
+          "0",
+          "1"
+        ],
+        "training": [
+          "1",
+          "-1"
+        ]
+      },
+      "Statistical_report": {
+        "old": [
+          "1",
+          "0"
+        ],
+        "training": [
+          "-1",
+          "1"
+        ]
+      }
+    }
+  },
+  "thresholds": {
+    "near_constant_share": 0.95,
+    "rare_level_share": 0.05,
+    "high_association_cramers_v": 0.5,
+    "pure_code_min_rows": 100,
+    "high_pair_cramers_v": 0.7
+  },
+  "artifacts": [
+    "results/01_dataset_audit/class_distribution.csv",
+    "results/01_dataset_audit/class_distribution.png",
+    "results/01_dataset_audit/conflicting_label_groups.csv",
+    "results/01_dataset_audit/dataset_audit.md",
+    "results/01_dataset_audit/dataset_summary.json",
+    "results/01_dataset_audit/documentation_consistency.csv",
+    "results/01_dataset_audit/domain_violations.csv",
+    "results/01_dataset_audit/duplicate_summary.csv",
+    "results/01_dataset_audit/feature_pairwise_cramers_v.csv",
+    "results/01_dataset_audit/feature_profile.csv",
+    "results/01_dataset_audit/feature_target_association.csv",
+    "results/01_dataset_audit/feature_target_crosstab.csv",
+    "results/01_dataset_audit/feature_value_distributions.png",
+    "results/01_dataset_audit/missing_values.csv",
+    "results/01_dataset_audit/row_order_class_balance.csv"
+  ]
+}

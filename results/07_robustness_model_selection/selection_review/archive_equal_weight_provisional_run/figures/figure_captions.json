@@ -1,0 +1,74 @@
+[
+  {
+    "figure": "fig_q5_cv_validation_comparison",
+    "files": [
+      "fig_q5_cv_validation_comparison.png",
+      "fig_q5_cv_validation_comparison.pdf"
+    ],
+    "caption": "CV mean \u00b1 SD (filled marker, 5 frozen group-aware folds, ddof=1) and validation value (open marker) of accuracy and Macro-F1 for the five frozen candidates. Values: cv_comparison/cv_model_comparison.csv, validation_comparison/validation_model_comparison.csv."
+  },
+  {
+    "figure": "fig_q5_timing",
+    "files": [
+      "fig_q5_timing.png",
+      "fig_q5_timing.pdf"
+    ],
+    "caption": "Standardized timing benchmark: clone of each saved pipeline, 1 warm-up + 7 sequential repeats, one thread. Wall times vary between runs. Values: validation_comparison/model_timing_comparison.csv."
+  },
+  {
+    "figure": "fig_q5_robustness_macro_f1",
+    "files": [
+      "fig_q5_robustness_macro_f1.png",
+      "fig_q5_robustness_macro_f1.pdf"
+    ],
+    "caption": "Macro-F1 of the five frozen pipelines on validation with 0/5/10/20 % of predictor cells replaced by NaN (MCAR; 10 masks per nonzero severity, identical for all models; NaN imputed by each pipeline's training-fitted mode imputer). Points = mean over masks, bars = SD (ddof=1); 0 % = clean validation. Values: robustness/robustness_summary.csv."
+  },
+  {
+    "figure": "fig_q5_robustness_accuracy",
+    "files": [
+      "fig_q5_robustness_accuracy.png",
+      "fig_q5_robustness_accuracy.pdf"
+    ],
+    "caption": "Accuracy of the five frozen pipelines on validation with 0/5/10/20 % of predictor cells replaced by NaN (MCAR; 10 masks per nonzero severity, identical for all models; NaN imputed by each pipeline's training-fitted mode imputer). Points = mean over masks, bars = SD (ddof=1); 0 % = clean validation. Values: robustness/robustness_summary.csv."
+  },
+  {
+    "figure": "fig_q5_robustness_phishing_recall",
+    "files": [
+      "fig_q5_robustness_phishing_recall.png",
+      "fig_q5_robustness_phishing_recall.pdf"
+    ],
+    "caption": "Phishing recall of the five frozen pipelines on validation with 0/5/10/20 % of predictor cells replaced by NaN (MCAR; 10 masks per nonzero severity, identical for all models; NaN imputed by each pipeline's training-fitted mode imputer). Points = mean over masks, bars = SD (ddof=1); 0 % = clean validation. Values: robustness/robustness_summary.csv."
+  },
+  {
+    "figure": "fig_q5_bootstrap_gb_vs_lr",
+    "files": [
+      "fig_q5_bootstrap_gb_vs_lr.png",
+      "fig_q5_bootstrap_gb_vs_lr.pdf"
+    ],
+    "caption": "Bootstrap distributions of the validation Macro-F1 difference (GB \u2212 LR) with the saved predictions of both models on the same 1,660 rows. Left (primary): 868 feature-vector groups resampled with replacement (seed 42). Right (secondary): rows resampled (seed 43). Both condition on the fixed trained models. Values: bootstrap/paired_bootstrap_summary.json."
+  },
+  {
+    "figure": "fig_q5_mcda_scores",
+    "files": [
+      "fig_q5_mcda_scores.png",
+      "fig_q5_mcda_scores.pdf"
+    ],
+    "caption": "Stacked contributions w_c \u00d7 n_(m,c) to the multi-criteria score (PROVISIONAL weights and qualitative scores (NOT approved)). Values: model_selection/model_selection_scores.csv."
+  },
+  {
+    "figure": "fig_q5_sensitivity_one_at_a_time",
+    "files": [
+      "fig_q5_sensitivity_one_at_a_time.png",
+      "fig_q5_sensitivity_one_at_a_time.pdf"
+    ],
+    "caption": "Score of each candidate when one criterion weight is set to 0\u20130.60 and the others are rescaled proportionally (PROVISIONAL configuration, NOT approved). Values: sensitivity/sensitivity_analysis.csv."
+  },
+  {
+    "figure": "fig_q5_sensitivity_rank_first_share",
+    "files": [
+      "fig_q5_sensitivity_rank_first_share.png",
+      "fig_q5_sensitivity_rank_first_share.pdf"
+    ],
+    "caption": "Share of sensitivity scenarios in which each candidate has the highest weighted score (PROVISIONAL configuration, NOT approved); labels below 7 % omitted (values in sensitivity/*.csv)."
+  }
+]

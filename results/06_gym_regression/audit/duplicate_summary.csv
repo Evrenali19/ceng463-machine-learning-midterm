@@ -1,0 +1,7 @@
+check,count
+"exact duplicate rows (all 11 columns, beyond first)",0
+duplicate 'date' strings (beyond first),0
+duplicate observation instants in UTC (beyond first),0
+duplicate local wall-clock times (beyond first),0
+rows whose 9-predictor vector occurs more than once,62
+repeated 9-predictor vectors with more than one target value,31

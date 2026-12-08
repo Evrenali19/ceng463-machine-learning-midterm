@@ -1,0 +1,21 @@
+{
+  "family": "dummy",
+  "config": {
+    "family": "dummy",
+    "config_id": "dummy|DummyClassifier|onehot_sparse|strategy=most_frequent",
+    "grid_order": 0,
+    "estimator": "DummyClassifier",
+    "representation": "onehot_sparse",
+    "params": {
+      "strategy": "most_frequent"
+    }
+  },
+  "fitted_on": "training partition (7,731 rows)",
+  "sklearn_version": "1.9.1",
+  "classes_": [
+    -1,
+    1
+  ],
+  "positive_label": -1,
+  "load": "joblib.load('dummy.joblib')"
+}

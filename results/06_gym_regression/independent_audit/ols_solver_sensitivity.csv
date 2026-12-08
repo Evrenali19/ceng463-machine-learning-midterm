@@ -1,0 +1,5 @@
+variant,n_null_directions,singular_values_at_or_below_tolerance,tolerance,max_abs_validation_component_in_null_space,max_abs_pred_diff_vs_saved,note,coef_l2_norm,mae
+null-space check,5,1.78e-11 9.98e-12 4.21e-12 5.58e-13 2.74e-14,3.0741189759591914e-09,1.0745657531959826e-13,,0 => validation predictions are unique in exact arithmetic despite non-unique coefficients,,
+numpy lstsq (default rcond),5,,,,0.0,,22.286123725585185,20.05881488246892
+"numpy pinv, rcond=1e-15 (numpy default)",5,,,,0.1555528045654242,,13697382812197.477,20.054575847065113
+"numpy pinv, rcond = eps * max(n, p)",5,,,,4.440892098500626e-13,,22.286123725585117,20.05881488246892

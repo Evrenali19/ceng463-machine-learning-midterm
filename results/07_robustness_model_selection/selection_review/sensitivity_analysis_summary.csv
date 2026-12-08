@@ -1,0 +1,15 @@
+family,kind,description,n_scenarios,share_logistic_regression,share_knn,share_decision_tree,share_random_forest,share_gradient_boosting,share_top_equals_approved_baseline_top,source
+approved baseline,1 approved baseline,approved weights (no change),1,0,0,0,1,0,1,selection_review/sensitivity_weight_scenarios.csv
+emphasis (review),3 hypothetical weights,"one criterion / group weight +-0.10 or +-0.20, others rescaled proportionally",11,0.181818181818,0,0,0.545454545455,0.272727272727,0.545454545455,selection_review/sensitivity_weight_scenarios.csv
+small change: transfer 0.05 (review),3 hypothetical weights,0.05 moved from one criterion to another (all feasible ordered pairs),30,0,0,0,1,0,1,selection_review/sensitivity_weight_scenarios.csv
+small change: transfer 0.10 (review),3 hypothetical weights,0.10 moved from one criterion to another (all feasible ordered pairs),20,0,0,0,0.8,0.2,0.8,selection_review/sensitivity_weight_scenarios.csv
+local Dirichlet kappa=100 (review),3 hypothetical weights,alpha = 100 x approved weights (mean = approved weights),20000,0.00255,0,0,0.91055,0.0869,0.91055,selection_review/local_dirichlet_summary.csv
+local Dirichlet kappa=25 (review),3 hypothetical weights,alpha = 25 x approved weights (mean = approved weights),20000,0.0773,0,0,0.67605,0.24665,0.67605,selection_review/local_dirichlet_summary.csv
+one_at_a_time (framework),3 hypothetical weights / definitions,"framework (D-044): one weight 0-0.60, others rescaled proportionally",78,0.410256410256,0,0,0.5,0.0897435897436,0.5,sensitivity/sensitivity_analysis.csv
+leave_one_out (framework),3 hypothetical weights / definitions,framework (D-044): one criterion weight set to 0,6,0.166666666667,0,0,0.666666666667,0.166666666667,0.666666666667,sensitivity/sensitivity_analysis.csv
+normalization (framework),3 hypothetical weights / definitions,framework (D-044): ratio normalization; min-max without log10 times,2,0.5,0,0,0.5,0,0.5,sensitivity/sensitivity_analysis.csv
+performance_definition (framework),3 hypothetical weights / definitions,framework (D-044): CV only / validation only / Macro-F1 only / incl. phishing recall,4,0,0,0,0.75,0.25,0.75,sensitivity/sensitivity_analysis.csv
+global Dirichlet uniform (framework),3 hypothetical weights,"framework (D-044): 20,000 weight vectors uniform on the simplex (not centred on the approved weights)",20000,0.8232,0.00015,0,0.11805,0.0586,0.11805,sensitivity/sensitivity_dirichlet_summary.csv
+qualitative: single score +/-1,2 provisional qualitative ratings,approved weights; qualitative scores changed,18,0,0,0,1,0,1,selection_review/qualitative_score_sensitivity.csv
+qualitative: rubric boundary alternatives,2 provisional qualitative ratings,approved weights; qualitative scores changed,15,0,0,0,1,0,1,selection_review/qualitative_score_sensitivity.csv
+qualitative: all -1/0/+1 combinations,2 provisional qualitative ratings,approved weights; all 3^10 combinations of the 10 scores (clipped to 1-5),59049,0,0,0,0.814814814815,0.185185185185,0.814814814815,selection_review/qualitative_pm1_summary.csv

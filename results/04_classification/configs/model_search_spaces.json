@@ -1,0 +1,375 @@
+{
+  "decision_log": "docs/experimental_decisions.md D-016, D-017",
+  "fixed_before_training": true,
+  "n_configurations": 37,
+  "families": {
+    "dummy": {
+      "display_name": "Dummy (most frequent)",
+      "n_configurations": 1,
+      "candidates": [
+        {
+          "estimator": "DummyClassifier",
+          "representation": "onehot_sparse",
+          "params": {
+            "strategy": "most_frequent"
+          }
+        }
+      ]
+    },
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "n_configurations": 8,
+      "candidates": [
+        {
+          "estimator": "LogisticRegression",
+          "representation": "onehot_sparse",
+          "params": {
+            "C": 0.01,
+            "class_weight": null
+          }
+        },
+        {
+          "estimator": "LogisticRegression",
+          "representation": "onehot_sparse",
+          "params": {
+            "C": 0.01,
+            "class_weight": "balanced"
+          }
+        },
+        {
+          "estimator": "LogisticRegression",
+          "representation": "onehot_sparse",
+          "params": {
+            "C": 0.1,
+            "class_weight": null
+          }
+        },
+        {
+          "estimator": "LogisticRegression",
+          "representation": "onehot_sparse",
+          "params": {
+            "C": 0.1,
+            "class_weight": "balanced"
+          }
+        },
+        {
+          "estimator": "LogisticRegression",
+          "representation": "onehot_sparse",
+          "params": {
+            "C": 1.0,
+            "class_weight": null
+          }
+        },
+        {
+          "estimator": "LogisticRegression",
+          "representation": "onehot_sparse",
+          "params": {
+            "C": 1.0,
+            "class_weight": "balanced"
+          }
+        },
+        {
+          "estimator": "LogisticRegression",
+          "representation": "onehot_sparse",
+          "params": {
+            "C": 10.0,
+            "class_weight": null
+          }
+        },
+        {
+          "estimator": "LogisticRegression",
+          "representation": "onehot_sparse",
+          "params": {
+            "C": 10.0,
+            "class_weight": "balanced"
+          }
+        }
+      ]
+    },
+    "naive_bayes": {
+      "display_name": "Naive Bayes",
+      "n_configurations": 12,
+      "candidates": [
+        {
+          "estimator": "BernoulliNB",
+          "representation": "onehot_sparse",
+          "params": {
+            "alpha": 0.01
+          }
+        },
+        {
+          "estimator": "BernoulliNB",
+          "representation": "onehot_sparse",
+          "params": {
+            "alpha": 0.1
+          }
+        },
+        {
+          "estimator": "BernoulliNB",
+          "representation": "onehot_sparse",
+          "params": {
+            "alpha": 1.0
+          }
+        },
+        {
+          "estimator": "BernoulliNB",
+          "representation": "onehot_sparse",
+          "params": {
+            "alpha": 10.0
+          }
+        },
+        {
+          "estimator": "MultinomialNB",
+          "representation": "onehot_sparse",
+          "params": {
+            "alpha": 0.01
+          }
+        },
+        {
+          "estimator": "MultinomialNB",
+          "representation": "onehot_sparse",
+          "params": {
+            "alpha": 0.1
+          }
+        },
+        {
+          "estimator": "MultinomialNB",
+          "representation": "onehot_sparse",
+          "params": {
+            "alpha": 1.0
+          }
+        },
+        {
+          "estimator": "MultinomialNB",
+          "representation": "onehot_sparse",
+          "params": {
+            "alpha": 10.0
+          }
+        },
+        {
+          "estimator": "CategoricalNB",
+          "representation": "ordinal",
+          "params": {
+            "alpha": 0.01
+          }
+        },
+        {
+          "estimator": "CategoricalNB",
+          "representation": "ordinal",
+          "params": {
+            "alpha": 0.1
+          }
+        },
+        {
+          "estimator": "CategoricalNB",
+          "representation": "ordinal",
+          "params": {
+            "alpha": 1.0
+          }
+        },
+        {
+          "estimator": "CategoricalNB",
+          "representation": "ordinal",
+          "params": {
+            "alpha": 10.0
+          }
+        }
+      ]
+    },
+    "knn": {
+      "display_name": "k-Nearest Neighbours",
+      "n_configurations": 16,
+      "candidates": [
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 3,
+            "weights": "uniform",
+            "metric": "euclidean"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 3,
+            "weights": "uniform",
+            "metric": "manhattan"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 3,
+            "weights": "distance",
+            "metric": "euclidean"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 3,
+            "weights": "distance",
+            "metric": "manhattan"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 5,
+            "weights": "uniform",
+            "metric": "euclidean"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 5,
+            "weights": "uniform",
+            "metric": "manhattan"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 5,
+            "weights": "distance",
+            "metric": "euclidean"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 5,
+            "weights": "distance",
+            "metric": "manhattan"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 11,
+            "weights": "uniform",
+            "metric": "euclidean"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 11,
+            "weights": "uniform",
+            "metric": "manhattan"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 11,
+            "weights": "distance",
+            "metric": "euclidean"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 11,
+            "weights": "distance",
+            "metric": "manhattan"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 21,
+            "weights": "uniform",
+            "metric": "euclidean"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 21,
+            "weights": "uniform",
+            "metric": "manhattan"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 21,
+            "weights": "distance",
+            "metric": "euclidean"
+          }
+        },
+        {
+          "estimator": "KNeighborsClassifier",
+          "representation": "onehot_dense",
+          "params": {
+            "n_neighbors": 21,
+            "weights": "distance",
+            "metric": "manhattan"
+          }
+        }
+      ]
+    }
+  },
+  "fixed_estimator_settings": {
+    "DummyClassifier": {},
+    "LogisticRegression": {
+      "l1_ratio": 0.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 42
+    },
+    "BernoulliNB": {
+      "binarize": null
+    },
+    "MultinomialNB": {},
+    "CategoricalNB": {
+      "min_categories": 4
+    },
+    "KNeighborsClassifier": {
+      "algorithm": "brute",
+      "n_jobs": 1
+    }
+  },
+  "representations": {
+    "onehot_sparse": {
+      "representation": "onehot",
+      "sparse": true
+    },
+    "onehot_dense": {
+      "representation": "onehot",
+      "sparse": false
+    },
+    "ordinal": {
+      "representation": "ordinal"
+    }
+  },
+  "representation_notes": {
+    "onehot": "68 indicator columns (Phase 3), OneHotEncoder(handle_unknown='ignore'), fitted per fit set",
+    "ordinal": "codes -> 0..k-1 per feature, unknown -> 3; CategoricalNB(min_categories=4)",
+    "knn_distance": "on 0/1 one-hot vectors: manhattan = 2 x (number of differing original features); euclidean = sqrt of that; both are monotone in the Hamming count of original features"
+  },
+  "selection": {
+    "primary_metric": "mean 5-fold CV Macro-F1",
+    "tie_break": [
+      "lower SD of fold Macro-F1 (if |diff| < 1e-9)",
+      "earlier grid order"
+    ]
+  }
+}

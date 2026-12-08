@@ -1,0 +1,25 @@
+{
+  "config": {
+    "family": "decision_tree_small",
+    "grid_order": 0,
+    "estimator": "DecisionTreeClassifier",
+    "representation": "onehot_dense",
+    "params": {
+      "criterion": "gini",
+      "max_depth": 3
+    },
+    "config_id": "decision_tree_small|DecisionTreeClassifier|onehot_dense|criterion=gini,max_depth=3"
+  },
+  "fitted_on": "training partition (7,731 rows)",
+  "cv_macro_f1_mean": 0.9130522919735006,
+  "cv_macro_f1_sd": 0.013585914380407451,
+  "cv_accuracy_mean": 0.9142486233185478,
+  "cv_accuracy_sd": 0.01342939993400758,
+  "n_leaves": 7,
+  "depth": 3,
+  "validation": "not evaluated (D-024)",
+  "selected_tree": {
+    "depth": 9,
+    "n_leaves": 24
+  }
+}

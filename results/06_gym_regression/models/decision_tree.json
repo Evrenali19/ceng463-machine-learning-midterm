@@ -1,0 +1,12 @@
+{
+  "family": "decision_tree",
+  "config_id": "decision_tree|tree_raw|max_depth=8,min_samples_leaf=10,ccp_alpha=0.0",
+  "params": {
+    "ccp_alpha": 0.0,
+    "max_depth": 8,
+    "min_samples_leaf": 10
+  },
+  "representation": "tree_raw",
+  "fitted_on": "all training-partition rows (Phase 6)",
+  "sklearn_version": "1.9.1"
+}

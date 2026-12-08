@@ -1,0 +1,67 @@
+{
+  "description": "Phase 2 frozen experimental protocol for the UCI Phishing Websites dataset",
+  "random_state": 42,
+  "requested_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "group_definition": "identical 30-feature vector (target excluded); group_id = 'fv_' + sha256(comma-joined codes)[:12]",
+  "strategies": {
+    "A_random": "Ordinary random split: two-stage sklearn train_test_split, shuffle=True, no stratification, no groups.",
+    "B_stratified": "Stratified random split: two-stage train_test_split with stratify=Result, no groups.",
+    "C_group_stratified": "PRIMARY. Group-aware, approximately stratified: StratifiedGroupKFold(n_splits=20, shuffle=True, random_state=42) over feature-vector groups; folds 0-2 -> test, 3-5 -> val, 6-19 -> train.",
+    "D_group_shuffle": "REFERENCE ONLY. Group-aware, not stratified: two-stage GroupShuffleSplit (test_size is a fraction of GROUPS, not rows)."
+  },
+  "primary_strategy": "C_group_stratified",
+  "primary_allocation": {
+    "n_allocation_folds": 20,
+    "test_folds": [
+      0,
+      1,
+      2
+    ],
+    "val_folds": [
+      3,
+      4,
+      5
+    ],
+    "train_folds": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "cross_validation": {
+    "method": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42) on the training partition",
+    "n_splits": 5,
+    "scope": "training partition only",
+    "stored_in": "data/splits/primary_split_manifest.csv column cv_fold"
+  },
+  "two_stage_val_fraction_of_remaining": 0.176471,
+  "target_labels": {
+    "-1": "Phishing",
+    "1": "Legitimate"
+  },
+  "target_labels_provenance": "Supplied by the student in the Phase 2 prompt (2026-12-02), 'after a separate documentation review'. NOT independently verified by the assistant: neither 'Phishing Websites Features.docx' nor the UCI dataset page states the meaning of Result = -1 / 1 (Phase 1 finding).",
+  "partition_use": {
+    "train": "fitting + 5-fold group-aware CV for tuning",
+    "val": "diagnostics, error analysis, robustness, model comparison",
+    "test": "final evaluation only (allow_test=True)"
+  },
+  "sensitivity_seeds": [
+    0,
+    49
+  ]
+}

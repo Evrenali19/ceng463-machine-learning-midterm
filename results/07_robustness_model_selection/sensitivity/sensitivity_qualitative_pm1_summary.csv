@@ -1,0 +1,6 @@
+key,share_ranked_first
+logistic_regression,0.0
+knn,0.0
+decision_tree,0.0
+random_forest,0.8148148148148148
+gradient_boosting,0.18518518518518517

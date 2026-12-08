@@ -1,0 +1,8 @@
+series,lag,autocorrelation
+"daily mean 08-22h minus weekday mean (calendar-day lags, missing days skipped pairwise)",1 day(s),0.9234279886613173
+"daily mean 08-22h minus weekday mean (calendar-day lags, missing days skipped pairwise)",2 day(s),0.8937221734724421
+"daily mean 08-22h minus weekday mean (calendar-day lags, missing days skipped pairwise)",3 day(s),0.859404026135553
+"daily mean 08-22h minus weekday mean (calendar-day lags, missing days skipped pairwise)",7 day(s),0.7420459050748983
+"daily mean 08-22h minus weekday mean (calendar-day lags, missing days skipped pairwise)",14 day(s),0.5751716864745929
+"daily mean 08-22h minus weekday mean (calendar-day lags, missing days skipped pairwise)",28 day(s),0.4124893090081042
+consecutive observations in time order,1 observation,0.9595069283281065

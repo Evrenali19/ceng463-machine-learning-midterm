@@ -1,0 +1,526 @@
+{
+  "manifest_type": "REVIEW DRAFT (pre-test selection review, D-047) - NOT the frozen manifest read by Phase 7B",
+  "status": "NOT APPROVED FOR PHASE 7B - qualitative scores and normalization/rule approval pending; no model selected",
+  "test_partition_accessed": false,
+  "frozen_manifest": {
+    "path": "results/07_robustness_model_selection/pretest_freeze/pretest_freeze_manifest.json",
+    "sha256": "f1be3b8f152b3e877f9d80311ddcd583cd0db2e8e25f61c6ae40e0911ce4303c",
+    "sha256_file_matches": true,
+    "status": "NOT APPROVED - Phase 7B must not run (approval missing; no model selected)",
+    "approval_status": {
+      "label": "PARTIALLY APPROVED - approved: criterion weights; NOT approved: qualitative scores, normalization / sub-weights / tie-break rule (ranking is not a selection)",
+      "tag": "approved weights; qualitative scores PENDING approval",
+      "approved_parts": [
+        "criterion weights"
+      ],
+      "missing": [
+        "qualitative scores",
+        "normalization / sub-weights / tie-break rule"
+      ]
+    },
+    "pretest_selected_model": null
+  },
+  "candidates": [
+    {
+      "key": "logistic_regression",
+      "name": "Logistic Regression",
+      "question": "Q2",
+      "config_id": "logistic_regression|LogisticRegression|onehot_sparse|C=0.1,class_weight=balanced",
+      "estimator": "LogisticRegression",
+      "artifact": "results/04_classification/models/logistic_regression.joblib"
+    },
+    {
+      "key": "knn",
+      "name": "k-NN",
+      "question": "Q2",
+      "config_id": "knn|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",
+      "estimator": "KNeighborsClassifier",
+      "artifact": "results/04_classification/models/knn.joblib"
+    },
+    {
+      "key": "decision_tree",
+      "name": "Decision Tree",
+      "question": "Q4",
+      "config_id": "decision_tree|DecisionTreeClassifier|onehot_dense|criterion=gini,max_depth=10,min_samples_leaf=1,ccp_alpha=0.001",
+      "estimator": "DecisionTreeClassifier",
+      "artifact": "results/05_trees_and_ensembles/models/decision_tree.joblib"
+    },
+    {
+      "key": "random_forest",
+      "name": "Random Forest",
+      "question": "Q4",
+      "config_id": "random_forest|RandomForestClassifier|onehot_dense|n_estimators=100,max_depth=15,max_features=log2",
+      "estimator": "RandomForestClassifier",
+      "artifact": "results/05_trees_and_ensembles/models/random_forest.joblib"
+    },
+    {
+      "key": "gradient_boosting",
+      "name": "Gradient Boosting",
+      "question": "Q4",
+      "config_id": "gradient_boosting|GradientBoostingClassifier|onehot_dense|n_estimators=400,learning_rate=0.1",
+      "estimator": "GradientBoostingClassifier",
+      "artifact": "results/05_trees_and_ensembles/models/gradient_boosting.joblib"
+    }
+  ],
+  "frozen_hyperparameters": {
+    "logistic_regression": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "knn": {
+      "metric": "manhattan",
+      "n_neighbors": 21,
+      "weights": "distance"
+    },
+    "decision_tree": {
+      "ccp_alpha": 0.001,
+      "criterion": "gini",
+      "max_depth": 10,
+      "min_samples_leaf": 1
+    },
+    "random_forest": {
+      "max_depth": 15,
+      "max_features": "log2",
+      "n_estimators": 100
+    },
+    "gradient_boosting": {
+      "learning_rate": 0.1,
+      "n_estimators": 400
+    }
+  },
+  "model_artifact_sha256": {
+    "logistic_regression": "a4f0a96ade63bbf28be78021ebd0698f6d9f43e7dffa4018acbef6cd31060a5d",
+    "knn": "34c359344d5c4f8688c0aeb65204891f7806ae24fa3a5eb88bc9ab19aef3669c",
+    "decision_tree": "e21503beb4005b6a30301f22990d747dda08ef1eac9fbcc2919fc23c9989a864",
+    "random_forest": "a26f9251585ce7efa83446201137894386067d8075e0663fb207b19d38bd3d68",
+    "gradient_boosting": "a06859f2b8a1834aba6665ebc403cf13c6c9239ade0dd13cbc9ed91b863705db"
+  },
+  "data_and_split_hashes": {
+    "data/processed/phishing_websites.csv": "685e9fbdbe08c8b23fdb82e06cf5e154a8516e93f7b07f8a67328f17f86d0d72",
+    "data/splits/primary_split_manifest.csv": "1bb1c1a7bd6517a9755c1c8039b5deed718c455e0c5ccc86fb2ae278d01a26f5",
+    "data/splits/split_config.json": "a8f6aac65ef81c90186300c7f35e6112bd241604f30afa565e018ee1b00b705a",
+    "data/splits/split_provenance.json": "d7a7b650b99085ba7c1b9943a7b485dfef9677f7847cd26ce555f1c86a5a8fe5"
+  },
+  "approved_fields": {
+    "criterion_weights": {
+      "values": {
+        "performance": 0.4,
+        "robustness": 0.25,
+        "interpretability": 0.15,
+        "training_cost": 0.05,
+        "inference_cost": 0.1,
+        "implementation_complexity": 0.05
+      },
+      "sum": 1.0,
+      "status": "APPROVED",
+      "approved_by": "student",
+      "approved_date": "2026-12-05",
+      "source": "docs/prompts/phase7a_pretest_selection_review_prompt.md",
+      "decision_record": "D-047"
+    }
+  },
+  "unapproved_fields": {
+    "qualitative_scores": {
+      "values": {
+        "interpretability": {
+          "logistic_regression": 4,
+          "knn": 3,
+          "decision_tree": 4,
+          "random_forest": 2,
+          "gradient_boosting": 2
+        },
+        "implementation_complexity": {
+          "logistic_regression": 5,
+          "knn": 4,
+          "decision_tree": 5,
+          "random_forest": 3,
+          "gradient_boosting": 3
+        }
+      },
+      "status": "PENDING STUDENT APPROVAL",
+      "review": "results/07_robustness_model_selection/selection_review/qualitative_scoring_justifications.md",
+      "rubric_wording_issues": [
+        "Implementation complexity, level 3 vs 4: the level-3 descriptor combines 'ensemble' and 'large artifact'. Gradient Boosting is an ensemble with a 0.54 MB artifact, smaller than k-NN's 4.27 MB (level 4). The score was kept at 3 by the structural element; the student should state which element takes precedence.",
+        "Interpretability, level 4 vs 5: the level-5 example says 'at most ~15 leaves'. The Decision Tree has 24 leaves, so it was kept at 4; the threshold is approximate.",
+        "Interpretability, level 3: the descriptor assumes the per-prediction explanation is exact. For k-NN, equal-distance ties can make the neighbour set depend on the threading environment (D-046)."
+      ]
+    },
+    "performance_sub_weights": {
+      "values": {
+        "cv_macro_f1_mean": 0.25,
+        "cv_accuracy_mean": 0.25,
+        "val_macro_f1": 0.25,
+        "val_accuracy": 0.25,
+        "val_phishing_recall": 0.0
+      },
+      "status": "documented (D-043), kept as instructed; approval flag not set"
+    },
+    "normalization": {
+      "method": "minmax",
+      "time_transform": {
+        "training_cost": "log10",
+        "inference_cost": "log10"
+      },
+      "status": "documented (D-043), kept; approval flag not set"
+    },
+    "robustness_score": {
+      "metric": "RS_macro_f1",
+      "protocol": {
+        "scenario": "feature-extraction failure: predictor values replaced by NaN (missing completely at random over cells)",
+        "partition": "validation (1,660 rows, frozen Phase 2 assignment, original row order)",
+        "columns_corrupted": "the 30 original predictors only; target, row_id, group_id and split metadata are never in X",
+        "severities_fraction_of_predictor_cells": [
+          0.0,
+          0.05,
+          0.1,
+          0.2
+        ],
+        "repetitions_per_nonzero_severity": 10,
+        "cells_per_mask": "exactly round(severity * n_rows * 30), chosen uniformly without replacement",
+        "seed_rule": "numpy.random.default_rng(7000 + 100 * severity_percent + repetition); repetition = 0..9",
+        "same_masks_for_all_models": true,
+        "category_0": "valid code; never treated as missing (imputer missing_values = NaN only)",
+        "missing_value_handling": "saved pipelines unchanged: training-fitted SimpleImputer(strategy='most_frequent') replaces NaN with the Train mode of that feature, then the training-fitted one-hot encoder",
+        "refitting": "none (verified: joblib.hash of each pipeline identical before and after; imputer statistics unchanged)",
+        "metrics": [
+          "macro_f1",
+          "accuracy",
+          "phishing_precision",
+          "phishing_recall",
+          "phishing_f1",
+          "legitimate_f1",
+          "roc_auc",
+          "average_precision"
+        ],
+        "summary": "mean and sample SD (ddof=1) over repetitions; change relative to clean validation",
+        "robustness_summary_formula": "RS_macro_f1 = (1/3) * sum over s in {0.05, 0.10, 0.20} of [mean_r MacroF1(s, r) - MacroF1(clean)]",
+        "auxiliary_summaries": [
+          "RS_accuracy (same formula with accuracy)",
+          "mean Macro-F1 over the three nonzero severities",
+          "retention = mean corrupted Macro-F1 / clean Macro-F1"
+        ],
+        "formula_fixed_before_computation": "D-041 (docs/experimental_decisions.md)"
+      },
+      "status": "documented (D-041), kept; approval flag not set"
+    },
+    "tie_breaking_rule": {
+      "rule": [
+        "|score difference| < 1e-9",
+        "higher CV Macro-F1",
+        "lower median inference time",
+        "candidate order (LR, k-NN, DT, RF, GB)"
+      ],
+      "status": "documented (D-043), kept; approval flag not set"
+    }
+  },
+  "supplementary_metric_not_weighted": {
+    "val_phishing_recall": {
+      "logistic_regression": 0.930707,
+      "knn": 0.903533,
+      "decision_tree": 0.92663,
+      "random_forest": 0.930707,
+      "gradient_boosting": 0.944293
+    },
+    "sub_weight": 0.0
+  },
+  "normalization_formulas": {
+    "score": "Score_m = sum over criteria c of w_c * n_{m,c}; w_c >= 0, sum_c w_c = 1",
+    "performance": "n_{m,performance} = sum_k v_k * n_{m,k} over k in performance sub-metrics; v_k >= 0, sum_k v_k = 1",
+    "minmax_benefit": "n = (x - min) / (max - min) over the candidates; if max == min: n = 1 for all",
+    "minmax_cost": "n = (max - x) / (max - min) over the candidates; if max == min: n = 1 for all",
+    "ratio_benefit": "n = x / max (all performance values are > 0)",
+    "ratio_robustness": "RS is a Macro-F1 change (usually <= 0), so ratio uses n = (1 + RS) / (1 + max RS)",
+    "ratio_cost": "n = min / x",
+    "time_transform": "log10 applied to times before minmax when transform = 'log10' (ratio uses raw times)",
+    "qualitative": "n = (score - 1) / 4 for rubric scores 1..5 (fixed scale, not data-dependent)",
+    "tie_break": "|score difference| < 1e-9 -> higher CV Macro-F1 -> lower median inference time -> candidate order"
+  },
+  "composite_score_table": [
+    {
+      "key": "random_forest",
+      "model": "Random Forest",
+      "rank": 1,
+      "composite_score": 0.712313,
+      "n_performance": 0.777945,
+      "n_robustness": 1.0,
+      "n_interpretability": 0.25,
+      "n_training_cost": 0.489223,
+      "n_inference_cost": 0.641741,
+      "n_implementation_complexity": 0.5,
+      "contribution_performance": 0.311178,
+      "contribution_robustness": 0.25,
+      "contribution_interpretability": 0.0375,
+      "contribution_training_cost": 0.024461,
+      "contribution_inference_cost": 0.064174,
+      "contribution_implementation_complexity": 0.025
+    },
+    {
+      "key": "gradient_boosting",
+      "model": "Gradient Boosting",
+      "rank": 2,
+      "composite_score": 0.674143,
+      "n_performance": 1.0,
+      "n_robustness": 0.559739,
+      "n_interpretability": 0.25,
+      "n_training_cost": 0.0,
+      "n_inference_cost": 0.717079,
+      "n_implementation_complexity": 0.5,
+      "contribution_performance": 0.4,
+      "contribution_robustness": 0.139935,
+      "contribution_interpretability": 0.0375,
+      "contribution_training_cost": 0.0,
+      "contribution_inference_cost": 0.071708,
+      "contribution_implementation_complexity": 0.025
+    },
+    {
+      "key": "logistic_regression",
+      "model": "Logistic Regression",
+      "rank": 3,
+      "composite_score": 0.590041,
+      "n_performance": 0.286997,
+      "n_robustness": 0.66476,
+      "n_interpretability": 0.75,
+      "n_training_cost": 0.931048,
+      "n_inference_cost": 1.0,
+      "n_implementation_complexity": 1.0,
+      "contribution_performance": 0.114799,
+      "contribution_robustness": 0.16619,
+      "contribution_interpretability": 0.1125,
+      "contribution_training_cost": 0.046552,
+      "contribution_inference_cost": 0.1,
+      "contribution_implementation_complexity": 0.05
+    },
+    {
+      "key": "decision_tree",
+      "model": "Decision Tree",
+      "rank": 4,
+      "composite_score": 0.476133,
+      "n_performance": 0.075839,
+      "n_robustness": 0.560115,
+      "n_interpretability": 0.75,
+      "n_training_cost": 0.883284,
+      "n_inference_cost": 0.991045,
+      "n_implementation_complexity": 1.0,
+      "contribution_performance": 0.030336,
+      "contribution_robustness": 0.140029,
+      "contribution_interpretability": 0.1125,
+      "contribution_training_cost": 0.044164,
+      "contribution_inference_cost": 0.099105,
+      "contribution_implementation_complexity": 0.05
+    },
+    {
+      "key": "knn",
+      "model": "k-NN",
+      "rank": 5,
+      "composite_score": 0.220566,
+      "n_performance": 0.145164,
+      "n_robustness": 0.0,
+      "n_interpretability": 0.5,
+      "n_training_cost": 1.0,
+      "n_inference_cost": 0.0,
+      "n_implementation_complexity": 0.75,
+      "contribution_performance": 0.058066,
+      "contribution_robustness": 0.0,
+      "contribution_interpretability": 0.075,
+      "contribution_training_cost": 0.05,
+      "contribution_inference_cost": 0.0,
+      "contribution_implementation_complexity": 0.0375
+    }
+  ],
+  "sensitivity_results": {
+    "rank_first_shares": [
+      {
+        "family": "approved baseline",
+        "kind": "1 approved baseline",
+        "n": 1,
+        "logistic_regression": 0.0,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 1.0,
+        "gradient_boosting": 0.0
+      },
+      {
+        "family": "emphasis (review)",
+        "kind": "3 hypothetical weights",
+        "n": 11,
+        "logistic_regression": 0.1818,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 0.5455,
+        "gradient_boosting": 0.2727
+      },
+      {
+        "family": "small change: transfer 0.05 (review)",
+        "kind": "3 hypothetical weights",
+        "n": 30,
+        "logistic_regression": 0.0,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 1.0,
+        "gradient_boosting": 0.0
+      },
+      {
+        "family": "small change: transfer 0.10 (review)",
+        "kind": "3 hypothetical weights",
+        "n": 20,
+        "logistic_regression": 0.0,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 0.8,
+        "gradient_boosting": 0.2
+      },
+      {
+        "family": "local Dirichlet kappa=100 (review)",
+        "kind": "3 hypothetical weights",
+        "n": 20000,
+        "logistic_regression": 0.0026,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 0.9105,
+        "gradient_boosting": 0.0869
+      },
+      {
+        "family": "local Dirichlet kappa=25 (review)",
+        "kind": "3 hypothetical weights",
+        "n": 20000,
+        "logistic_regression": 0.0773,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 0.6761,
+        "gradient_boosting": 0.2467
+      },
+      {
+        "family": "one_at_a_time (framework)",
+        "kind": "3 hypothetical weights / definitions",
+        "n": 78,
+        "logistic_regression": 0.4103,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 0.5,
+        "gradient_boosting": 0.0897
+      },
+      {
+        "family": "leave_one_out (framework)",
+        "kind": "3 hypothetical weights / definitions",
+        "n": 6,
+        "logistic_regression": 0.1667,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 0.6667,
+        "gradient_boosting": 0.1667
+      },
+      {
+        "family": "normalization (framework)",
+        "kind": "3 hypothetical weights / definitions",
+        "n": 2,
+        "logistic_regression": 0.5,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 0.5,
+        "gradient_boosting": 0.0
+      },
+      {
+        "family": "performance_definition (framework)",
+        "kind": "3 hypothetical weights / definitions",
+        "n": 4,
+        "logistic_regression": 0.0,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 0.75,
+        "gradient_boosting": 0.25
+      },
+      {
+        "family": "global Dirichlet uniform (framework)",
+        "kind": "3 hypothetical weights",
+        "n": 20000,
+        "logistic_regression": 0.8232,
+        "knn": 0.0001,
+        "decision_tree": 0.0,
+        "random_forest": 0.1181,
+        "gradient_boosting": 0.0586
+      },
+      {
+        "family": "qualitative: single score +/-1",
+        "kind": "2 provisional qualitative ratings",
+        "n": 18,
+        "logistic_regression": 0.0,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 1.0,
+        "gradient_boosting": 0.0
+      },
+      {
+        "family": "qualitative: rubric boundary alternatives",
+        "kind": "2 provisional qualitative ratings",
+        "n": 15,
+        "logistic_regression": 0.0,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 1.0,
+        "gradient_boosting": 0.0
+      },
+      {
+        "family": "qualitative: all -1/0/+1 combinations",
+        "kind": "2 provisional qualitative ratings",
+        "n": 59049,
+        "logistic_regression": 0.0,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 0.8148,
+        "gradient_boosting": 0.1852
+      }
+    ],
+    "min_weight_change_to_tie": [
+      {
+        "challenger": "Gradient Boosting",
+        "min_L1": 0.1079
+      },
+      {
+        "challenger": "Logistic Regression",
+        "min_L1": 0.2468
+      },
+      {
+        "challenger": "Decision Tree",
+        "min_L1": 0.3929
+      },
+      {
+        "challenger": "k-NN",
+        "min_L1": 0.6979
+      }
+    ],
+    "qualitative_min_one_level_changes_to_change_top": 2
+  },
+  "proposed_highest_ranked_candidate": {
+    "key": "random_forest",
+    "name": "Random Forest",
+    "composite_score": 0.712313,
+    "status": "PROPOSED - highest composite score under the approved weights and PENDING qualitative scores; NOT student-approved"
+  },
+  "most_relevant_alternative": {
+    "key": "gradient_boosting",
+    "name": "Gradient Boosting",
+    "composite_score": 0.674143,
+    "basis": "rank 2 under the approved weights; smallest weight change to tie the leader"
+  },
+  "pretest_selected_model": null,
+  "tie_breaking_rule": [
+    "|score difference| < 1e-9",
+    "higher CV Macro-F1",
+    "lower median inference time",
+    "candidate order (LR, k-NN, DT, RF, GB)"
+  ],
+  "remaining_approval_requirements": [
+    "Approve (or change, then approve) the 10 qualitative scores, including how the 3 rubric-wording issues are resolved (`qualitative_scoring_justifications.md` \u00a75) \u2192 `approval.qualitative_scores_approved = true`.",
+    "Approve the kept rules: min-max normalization with log10 times, equal performance sub-weights (phishing recall 0, supplementary), RS_macro_f1 as the robustness input, and the tie-break \u2192 `approval.normalization_and_rule_approved = true`.",
+    "Fill `approval.approved_by` and `approval.approved_date` in `model_selection/model_selection_config.json`.",
+    "Re-run `python -m src.run_phase7a --stage selection`. With all flags set, the frozen manifest records the top-ranked candidate as `pretest_selected_model`. Check that this is the model you select, before any test access.",
+    "Confirm the Phase 7A protocol records (open questions 22\u201326: D-039 \u2013 D-047), as far as not covered above.",
+    "Authorize Phase 7B explicitly (one-time run: `python -m src.run_phase7b --confirm-one-time-test-evaluation`)."
+  ],
+  "phase7b_gate_check": {
+    "phase7b_refuses": true,
+    "message": "student approval missing: ['qualitative_scores_approved', 'normalization_and_rule_approved']",
+    "data_read": false
+  },
+  "how_to_finalize": "Set the remaining approval flags and approved_by/approved_date in model_selection_config.json, then run `python -m src.run_phase7a --stage selection`; the frozen manifest (pretest_freeze/pretest_freeze_manifest.json) is then rewritten with pretest_selected_model."
+}

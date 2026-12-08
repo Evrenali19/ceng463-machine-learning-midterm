@@ -1,0 +1,12 @@
+{
+  "family": "random_forest",
+  "config_id": "random_forest|tree_raw|n_estimators=50,max_depth=10,min_samples_leaf=20",
+  "params": {
+    "max_depth": 10,
+    "min_samples_leaf": 20,
+    "n_estimators": 50
+  },
+  "representation": "tree_raw",
+  "fitted_on": "all training-partition rows (Phase 6)",
+  "sklearn_version": "1.9.1"
+}

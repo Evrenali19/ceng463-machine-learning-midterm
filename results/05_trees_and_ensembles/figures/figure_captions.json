@@ -1,0 +1,114 @@
+[
+  {
+    "figure": "fig_model_comparison",
+    "files": [
+      "fig_model_comparison.png",
+      "fig_model_comparison.pdf"
+    ],
+    "caption": "Macro-F1 (left) and accuracy (right) of the selected configuration of each Q4 model and the k-NN reference: mean \u00b1 SD over the 5 frozen training CV folds (filled marker), validation after refitting on the full training partition (open marker) and training resubstitution of the same refit (grey bar). x-axes start near the lowest plotted value. Values printed on the right."
+  },
+  {
+    "figure": "fig_confusion_matrices",
+    "files": [
+      "fig_confusion_matrices.png",
+      "fig_confusion_matrices.pdf"
+    ],
+    "caption": "Validation confusion matrices (rows = true class, columns = predicted class; count and row percentage) of the selected Q4 models and the k-NN reference, each refitted on the full training partition. Phishing (-1) is the positive class."
+  },
+  {
+    "figure": "fig_roc_pr_curves",
+    "files": [
+      "fig_roc_pr_curves.png",
+      "fig_roc_pr_curves.pdf"
+    ],
+    "caption": "ROC (left) and precision\u2013recall (right, step curve) on the validation partition from P(Phishing) of the selected models refitted on the full training partition; legend values from model_comparison.csv. Dotted: chance diagonal / Phishing prevalence. Full axis ranges except the PR y-axis (starts at 0.4)."
+  },
+  {
+    "figure": "fig_timing",
+    "files": [
+      "fig_timing.png",
+      "fig_timing.pdf"
+    ],
+    "caption": "Wall-clock cost of the selected pipelines (incl. one-hot preprocessing): 5 sequential single-threaded repeats (dots) and median (bar, value printed). Log-scaled x-axes. Same machine; timings vary between runs."
+  },
+  {
+    "figure": "fig_dt_depth_curves",
+    "files": [
+      "fig_dt_depth_curves.png",
+      "fig_dt_depth_curves.pdf"
+    ],
+    "caption": "Decision tree: training-fold vs held-out CV Macro-F1 (top) and accuracy (bottom) against max_depth for gini (left) and entropy (right), with min_samples_leaf=1 and ccp_alpha=0.001 fixed at the selected values. Band = \u00b11 SD over the 5 folds; star = selected configuration. The vertical distance between the lines is the generalization gap (dt_depth_slice_at_selected.csv)."
+  },
+  {
+    "figure": "fig_dt_hyperparameters",
+    "files": [
+      "fig_dt_hyperparameters.png",
+      "fig_dt_hyperparameters.pdf"
+    ],
+    "caption": "Decision tree hyperparameters. Left/centre: mean CV Macro-F1 and accuracy over min_samples_leaf x ccp_alpha at criterion=gini, max_depth=10 (selected values; outlined cell = selected configuration). Right: CV Macro-F1 of gini vs entropy for every matched (max_depth, min_samples_leaf, ccp_alpha) setting; dotted line = equality. Full grid: dt_hyperparameter_comparison.csv."
+  },
+  {
+    "figure": "fig_dt_small_tree",
+    "files": [
+      "fig_dt_small_tree.png",
+      "fig_dt_small_tree.pdf"
+    ],
+    "caption": "Small decision tree (criterion=gini, max_depth=3, other parameters default) fitted on the full training partition; 7 leaves. Each internal node asks whether a feature equals a code (one-hot split): right branch = yes, left = no. n = training rows reaching the node; P(Phishing) = training share of Result -1 in the node. Training CV Macro-F1 0.9131, accuracy 0.9142. Code meanings are UNDOCUMENTED."
+  },
+  {
+    "figure": "fig_rf_n_estimators",
+    "files": [
+      "fig_rf_n_estimators.png",
+      "fig_rf_n_estimators.pdf"
+    ],
+    "caption": "Random forest: performance against the number of trees at max_depth=15, max_features=log2 (selected values). Lines: sub-forests of the first n trees of the 400-tree forest in each CV fold (n = 1..400; held-out mean \u00b1 SD and training-fold mean). Squares: independently fitted grid configurations (mean \u00b1 SD); star = selected. Log-scaled x-axis."
+  },
+  {
+    "figure": "fig_rf_depth",
+    "files": [
+      "fig_rf_depth.png",
+      "fig_rf_depth.pdf"
+    ],
+    "caption": "Random forest with n_estimators=100 (selected): mean held-out CV Macro-F1 (left), accuracy (centre) and generalization gap in Macro-F1 (right) against max_depth, one line per max_features value; star = selected configuration. Values in rf_depth_by_max_features_at_selected_n.csv."
+  },
+  {
+    "figure": "fig_rf_max_features_diversity",
+    "files": [
+      "fig_rf_max_features_diversity.png",
+      "fig_rf_max_features_diversity.pdf"
+    ],
+    "caption": "Random forest and max_features. Left: held-out CV Macro-F1 and accuracy (mean \u00b1 SD) and training-fold means at n_estimators=100, max_depth=15. Centre: mean pairwise Pearson correlation of the trees' P(Phishing) and of their error indicators, and mean pairwise disagreement of hard predictions, on held-out CV rows (400-tree forests, max_depth=15, mean over 5 folds). Right: mean single-tree vs forest held-out Macro-F1. Training partition only (rf_diversity_summary.csv)."
+  },
+  {
+    "figure": "fig_boosting_complexity",
+    "files": [
+      "fig_boosting_complexity.png",
+      "fig_boosting_complexity.pdf"
+    ],
+    "caption": "AdaBoost (top) and Gradient Boosting (bottom): mean Macro-F1 (left) and accuracy (right) against the number of boosting stages, one colour per learning rate. Lines: staged predictions (stages 1..400) of the 400-stage fit in each CV fold, held-out (solid) and training fold (dotted). Dots: independently fitted grid configurations; star = selected. Log-scaled x-axis; y-axis from 0.84 \u2014 held-out stages below it are listed inside each panel. Values: cv_complexity_curves_summary.csv."
+  },
+  {
+    "figure": "fig_boosting_cost",
+    "files": [
+      "fig_boosting_cost.png",
+      "fig_boosting_cost.pdf"
+    ],
+    "caption": "Mean fit time (left) and predict() time (right) per CV fold against n_estimators for the random forest and the two boosting methods (single-threaded, incl. one-hot preprocessing). Line = median over the other grid parameters, band = their range. Log-log axes. Values: cv_model_summary.csv."
+  },
+  {
+    "figure": "fig_feature_importance",
+    "files": [
+      "fig_feature_importance.png",
+      "fig_feature_importance.pdf"
+    ],
+    "caption": "Feature importance of the four selected tree-based models at the original 30-feature level. For each model: built-in impurity importance (left; computed from the training data during fit, summed over the one-hot columns of each feature, sums to 1) and permutation importance on the validation partition (right; mean drop in Macro-F1 over 30 repeats \u00b1 SD, seed 42). Features ordered by permutation importance within each model. Not used for tuning."
+  },
+  {
+    "figure": "fig_importance_rank_comparison",
+    "files": [
+      "fig_importance_rank_comparison.png",
+      "fig_importance_rank_comparison.pdf"
+    ],
+    "caption": "Rank of each of the 30 original features under built-in impurity importance (x) vs validation permutation importance in Macro-F1 (y); dotted line = equal rank, ranks with ties share the minimum rank. The three features with the largest absolute rank difference are numbered (key in the top-left corner). Spearman \u03c1 between the two importance values in each title (importance_rank_agreement.csv)."
+  }
+]

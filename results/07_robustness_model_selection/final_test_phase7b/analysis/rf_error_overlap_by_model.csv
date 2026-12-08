@@ -1,0 +1,6 @@
+other_model,other_model_errors,shared_errors_with_selected,selected_errors_not_made_by_other,other_errors_not_made_by_selected
+Logistic Regression,79,47,16,32
+k-NN,89,49,14,40
+Decision Tree,102,55,8,47
+Gradient Boosting,63,44,19,19
+all five wrong,35,35,,

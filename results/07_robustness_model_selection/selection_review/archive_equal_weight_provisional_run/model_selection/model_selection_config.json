@@ -1,0 +1,117 @@
+{
+  "status": "PROVISIONAL - assistant placeholder values; NOT approved by the student. Do not treat as a decision.",
+  "how_to_approve": "Edit the weights / scores below, set the three approval flags to true, fill approved_by and approved_date, then run `python -m src.run_phase7a --stage selection` (re-scores from the saved evidence, re-runs the sensitivity analysis and rewrites the pre-test freeze manifest).",
+  "approval": {
+    "criteria_weights_approved": false,
+    "qualitative_scores_approved": false,
+    "normalization_and_rule_approved": false,
+    "approved_by": null,
+    "approved_date": null,
+    "notes": ""
+  },
+  "criteria": {
+    "performance": {
+      "weight": 0.166666666667,
+      "direction": "higher is better",
+      "sub_weights": {
+        "cv_macro_f1_mean": 0.25,
+        "cv_accuracy_mean": 0.25,
+        "val_macro_f1": 0.25,
+        "val_accuracy": 0.25,
+        "val_phishing_recall": 0.0
+      },
+      "note": "val_phishing_recall is supplementary (sub-weight 0 by default)"
+    },
+    "robustness": {
+      "weight": 0.166666666667,
+      "direction": "higher is better",
+      "metric": "RS_macro_f1",
+      "note": "mean Macro-F1 change over 5/10/20 % missingness (D-041); closer to 0 = smaller drop"
+    },
+    "interpretability": {
+      "weight": 0.166666666667,
+      "direction": "higher is better",
+      "type": "qualitative rubric 1-5"
+    },
+    "training_cost": {
+      "weight": 0.166666666667,
+      "direction": "lower is better",
+      "metric": "fit_time_s_median",
+      "transform": "log10"
+    },
+    "inference_cost": {
+      "weight": 0.166666666667,
+      "direction": "lower is better",
+      "metric": "predict_time_s_median",
+      "transform": "log10"
+    },
+    "implementation_complexity": {
+      "weight": 0.166666666665,
+      "direction": "higher rubric score is better (5 = simplest)",
+      "type": "qualitative rubric 1-5"
+    }
+  },
+  "normalization": "minmax",
+  "qualitative_scores": {
+    "interpretability": {
+      "logistic_regression": {
+        "score": 4,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "68 one-hot coefficients + intercept (all non-zero); rubric level 4 descriptor"
+      },
+      "knn": {
+        "score": 3,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "stores the 7,731 x 68 training matrix; a prediction = distance-weighted vote of 21 neighbours; level 3"
+      },
+      "decision_tree": {
+        "score": 4,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "one tree, depth 9, 24 leaves; level 4 descriptor"
+      },
+      "random_forest": {
+        "score": 2,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "100 trees, 43,393 leaves in total; level 2 descriptor"
+      },
+      "gradient_boosting": {
+        "score": 2,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "400 trees of depth <= 3, 3,198 leaves in total; level 2 descriptor"
+      }
+    },
+    "implementation_complexity": {
+      "logistic_regression": {
+        "score": 5,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "7 kB artifact; dot product at inference; level 5 descriptor"
+      },
+      "knn": {
+        "score": 4,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "4.3 MB artifact containing the training matrix; brute-force distance search at inference; level 4"
+      },
+      "decision_tree": {
+        "score": 5,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "11 kB artifact; one tree traversal at inference; level 5 descriptor"
+      },
+      "random_forest": {
+        "score": 3,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "7.0 MB artifact, 100 trees; level 3 descriptor"
+      },
+      "gradient_boosting": {
+        "score": 3,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "0.5 MB artifact, 400 sequential trees; level 3 descriptor"
+      }
+    }
+  },
+  "tie_break": [
+    "|score difference| < 1e-9",
+    "higher CV Macro-F1",
+    "lower median inference time",
+    "candidate order (LR, k-NN, DT, RF, GB)"
+  ]
+}

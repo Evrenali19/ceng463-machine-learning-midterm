@@ -1,0 +1,627 @@
+{
+  "generated_utc": "2026-12-08T12:48:12+00:00",
+  "generator": "python -m src.run_phase9_audit --pre",
+  "n_files_excluding_venv": 822,
+  "bytes_excluding_venv": 140328132,
+  "venv": {
+    "files": 14068,
+    "bytes": 383040222
+  },
+  "by_top_level": {
+    "(root files)": [
+      5,
+      53427
+    ],
+    ".pytest_cache": [
+      5,
+      34657
+    ],
+    "data": [
+      8,
+      5052645
+    ],
+    "docs": [
+      19,
+      628950
+    ],
+    "experiments": [
+      1,
+      0
+    ],
+    "notebooks": [
+      1,
+      0
+    ],
+    "phishing+websites": [
+      3,
+      1010812
+    ],
+    "report": [
+      1,
+      0
+    ],
+    "results": [
+      568,
+      129676439
+    ],
+    "src": [
+      174,
+      2477367
+    ],
+    "tests": [
+      37,
+      1393835
+    ],
+    ".venv": [
+      14068,
+      383040222
+    ]
+  },
+  "by_results_phase": {
+    "results/.DS_Store": [
+      1,
+      6148
+    ],
+    "results/01_dataset_audit": [
+      15,
+      447027
+    ],
+    "results/02_experimental_protocol": [
+      14,
+      707072
+    ],
+    "results/03_preprocessing_and_leakage": [
+      26,
+      2219251
+    ],
+    "results/04_classification": [
+      56,
+      9846256
+    ],
+    "results/05_trees_and_ensembles": [
+      89,
+      49162996
+    ],
+    "results/06_gym_regression": [
+      203,
+      56526145
+    ],
+    "results/07_robustness_model_selection": [
+      164,
+      10761544
+    ]
+  },
+  "by_category": {
+    "D": [
+      112,
+      2668791
+    ],
+    "B": [
+      116,
+      1463651
+    ],
+    "A": [
+      592,
+      136195690
+    ],
+    "C": [
+      2,
+      0
+    ]
+  },
+  "by_extension": {
+    ".DS_Store": [
+      5,
+      32788
+    ],
+    ".gitignore": [
+      2,
+      530
+    ],
+    "TAG": [
+      1,
+      191
+    ],
+    "md": [
+      52,
+      636134
+    ],
+    "lastfailed": [
+      1,
+      2
+    ],
+    "nodeids": [
+      1,
+      34125
+    ],
+    "csv": [
+      284,
+      92123387
+    ],
+    "json": [
+      92,
+      617826
+    ],
+    "pdf": [
+      69,
+      2058442
+    ],
+    ".gitkeep": [
+      3,
+      0
+    ],
+    "arff": [
+      2,
+      971817
+    ],
+    "docx": [
+      1,
+      38995
+    ],
+    "ini": [
+      1,
+      56
+    ],
+    "txt": [
+      5,
+      1359
+    ],
+    "png": [
+      76,
+      18908522
+    ],
+    "joblib": [
+      15,
+      19245165
+    ],
+    "npz": [
+      1,
+      158112
+    ],
+    "gz": [
+      1,
+      1635627
+    ],
+    "py": [
+      108,
+      1263708
+    ],
+    "pyc": [
+      102,
+      2601346
+    ]
+  },
+  "duplicate_groups": [
+    [
+      "results/04_classification/models/knn.joblib",
+      "results/05_trees_and_ensembles/models/knn_reference.joblib"
+    ],
+    [
+      "results/06_gym_regression/final_test/final_regression_selection_manifest.json",
+      "results/06_gym_regression/final_test/pretest_freeze/final_regression_selection_manifest.json"
+    ],
+    [
+      "results/06_gym_regression/final_test/phase8_pretest_checks.json",
+      "results/06_gym_regression/final_test/pretest_freeze/phase8_pretest_checks.json"
+    ],
+    [
+      "results/07_robustness_model_selection/final_test_phase7b/analysis/confusion_matrices_test.csv",
+      "results/07_robustness_model_selection/final_test_phase7b/evaluation/test_confusion_matrices.csv"
+    ],
+    [
+      "results/07_robustness_model_selection/final_test_phase7b/final_approved_selection_manifest.json",
+      "results/07_robustness_model_selection/pretest_freeze/pretest_freeze_manifest.json"
+    ],
+    [
+      "results/07_robustness_model_selection/final_test_phase7b/phase7b_pretest_checks.json",
+      "results/07_robustness_model_selection/pretest_freeze/phase7b_pretest_checks.json"
+    ],
+    [
+      "results/07_robustness_model_selection/model_selection/model_size_proxies.csv",
+      "results/07_robustness_model_selection/selection_review/archive_equal_weight_provisional_run/model_selection/model_size_proxies.csv"
+    ],
+    [
+      "results/07_robustness_model_selection/selection_review/archive_equal_weight_provisional_run/sensitivity/sensitivity_dirichlet_conditional_weights.csv",
+      "results/07_robustness_model_selection/sensitivity/sensitivity_dirichlet_conditional_weights.csv"
+    ],
+    [
+      "results/07_robustness_model_selection/selection_review/archive_equal_weight_provisional_run/sensitivity/sensitivity_dirichlet_first50_weights.csv",
+      "results/07_robustness_model_selection/sensitivity/sensitivity_dirichlet_first50_weights.csv"
+    ],
+    [
+      "results/07_robustness_model_selection/selection_review/archive_equal_weight_provisional_run/sensitivity/sensitivity_dirichlet_summary.csv",
+      "results/07_robustness_model_selection/sensitivity/sensitivity_dirichlet_summary.csv"
+    ]
+  ],
+  "hash_records": {
+    "pairs": 1701,
+    "BARE-NAME KEY (same hash also recorded under the full path: MATCH)": 6,
+    "DIFFERENT (no record matches the current file)": 3,
+    "MATCH": 1685,
+    "SUPERSEDED (another record of this path matches)": 7
+  },
+  "integrity_checks": [
+    {
+      "check": "UCI raw files (ARFF, DOCX, .old.arff) equal data/processed/provenance.json",
+      "passed": true,
+      "detail": "{\"phishing+websites/Training Dataset.arff\": true, \"phishing+websites/Phishing Websites Features.docx\": true, \"phishing+websites/.old.arff\": true}"
+    },
+    {
+      "check": "processed phishing CSV equals provenance",
+      "passed": true,
+      "detail": "{\"data/processed/phishing_websites.csv\": true}"
+    },
+    {
+      "check": "Gym raw CSV equals GYM_SHA256 in src/regression/data.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "classification partition sizes 7,731 / 1,660 / 1,664",
+      "passed": true,
+      "detail": "{\"train\": 7731, \"test\": 1664, \"val\": 1660}"
+    },
+    {
+      "check": "regression split manifest equals regression_split_provenance.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "regression partition sizes 43,555 / 9,325 / 9,304",
+      "passed": true,
+      "detail": "{\"train\": 43555, \"validation\": 9325, \"test\": 9304}"
+    },
+    {
+      "check": "Phase 7B: execution record COMPLETED, no failure record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: one-time outputs equal execution-record SHA-256 (9 files)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 7B: one-time outputs and records are read-only",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 7B: guard file EXECUTION_STARTED.json present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: manifest copy SHA-256 equals execution record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: selection frozen before test access",
+      "passed": true,
+      "detail": "{\"frozen\": \"2026-12-05T20:06:49+00:00\", \"started\": \"2026-12-05T20:10:41+00:00\"}"
+    },
+    {
+      "check": "Phase 7B: saved integrity report has no failed check",
+      "passed": true,
+      "detail": "17 checks"
+    },
+    {
+      "check": "Phase 8: execution record COMPLETED, no failure record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: one-time outputs equal execution-record SHA-256 (11 files)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 8: one-time outputs and records are read-only",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 8: guard file EXECUTION_STARTED.json present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: manifest copy SHA-256 equals execution record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: selection frozen before test access",
+      "passed": true,
+      "detail": "{\"frozen\": \"2026-12-06T07:16:58+00:00\", \"started\": \"2026-12-06T07:19:17+00:00\"}"
+    },
+    {
+      "check": "Phase 8: saved integrity report has no failed check",
+      "passed": true,
+      "detail": "18 checks"
+    },
+    {
+      "check": "Phase 7B: pretest_freeze manifest hash file equals manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: pretest_freeze manifest hash file equals manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: model artifacts equal frozen-manifest SHA-256 (5)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 8: model artifacts equal frozen-manifest SHA-256 (6)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 7B: saved metrics recompute from saved predictions (Accuracy, Macro-F1, confusion)",
+      "passed": true,
+      "detail": "{\"decision_tree\": {\"acc\": 0.938702, \"macro_f1\": 0.93804, \"cm\": [695, 42, 60, 867]}, \"gradient_boosting\": {\"acc\": 0.962139, \"macro_f1\": 0.961726, \"cm\": [714, 23, 40, 887]}, \"knn\": {\"acc\": 0.946514, \"macro_f1\": 0.945888, \"cm\": [698, 39, 50, 877]}, \"logistic_regression\": {\"acc\": 0.952524, \"macro_f1\": 0.951968, \"cm\": [703, 34, 45, 882]}, \"random_forest\": {\"acc\": 0.962139, \"macro_f1\": 0.961623, \"cm\": [704, 33, 30, 897]}}"
+    },
+    {
+      "check": "Phase 7B: RF Accuracy ~0.9621, Macro-F1 ~0.9616, TP/FN/FP/TN = 704/33/30/897",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: GB Macro-F1 ~0.9617",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: official selection Random Forest in metrics table",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: saved metrics recompute from saved predictions (MAE, RMSE, R2)",
+      "passed": true,
+      "detail": "{\"decision_tree\": {\"mae\": 12.861, \"rmse\": 18.6781, \"r2\": -0.711}, \"dummy\": {\"mae\": 18.6621, \"rmse\": 22.3375, \"r2\": -1.4471}, \"lasso\": {\"mae\": 15.3646, \"rmse\": 18.2329, \"r2\": -0.6304}, \"ols\": {\"mae\": 15.3567, \"rmse\": 18.2791, \"r2\": -0.6387}, \"random_forest\": {\"mae\": 12.3769, \"rmse\": 17.7866, \"r2\": -0.5515}, \"ridge\": {\"mae\": 15.2616, \"rmse\": 18.1894, \"r2\": -0.6226}}"
+    },
+    {
+      "check": "Phase 8: RF MAE ~12.38, RMSE ~17.79, R2 ~-0.552; Dummy MAE ~18.66",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: official selection Random Forest in metrics table",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "integrity_failed": [],
+  "allow_test_true_outside_entry_points": [],
+  "risky_module_level_calls": [],
+  "submission_estimate": {
+    "files": 710,
+    "raw_bytes": 137659341,
+    "zip_deflate6_estimate_bytes": 37068328,
+    "assignment_pdf_bytes": 208667
+  },
+  "cleanup_dry_run": [
+    {
+      "path": ".DS_Store",
+      "kind": ".DS_Store",
+      "file_count": 1,
+      "bytes": 8196,
+      "referenced_by_code_or_tests": "tests/test_raw_integrity.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "macOS Finder metadata; no project content",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": ".pytest_cache",
+      "kind": ".pytest_cache",
+      "file_count": 5,
+      "bytes": 34657,
+      "referenced_by_code_or_tests": "none",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "pytest cache (last-failed / node ids); regenerated by pytest",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "data/.DS_Store",
+      "kind": ".DS_Store",
+      "file_count": 1,
+      "bytes": 6148,
+      "referenced_by_code_or_tests": "tests/test_raw_integrity.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "macOS Finder metadata; no project content",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "results/.DS_Store",
+      "kind": ".DS_Store",
+      "file_count": 1,
+      "bytes": 6148,
+      "referenced_by_code_or_tests": "tests/test_raw_integrity.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "macOS Finder metadata; no project content",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "results/06_gym_regression/.DS_Store",
+      "kind": ".DS_Store",
+      "file_count": 1,
+      "bytes": 6148,
+      "referenced_by_code_or_tests": "tests/test_raw_integrity.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": true,
+      "ignored_by_gitignore": true,
+      "reason": "macOS Finder metadata; no project content",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "KEEP (in hash record)"
+    },
+    {
+      "path": "src/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 12,
+      "bytes": 494711,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "src/classification/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 8,
+      "bytes": 64535,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "src/data/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 5,
+      "bytes": 40922,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "src/evaluation/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 2,
+      "bytes": 6280,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "src/experiments/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 4,
+      "bytes": 43379,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "src/preprocessing/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 4,
+      "bytes": 24036,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "src/protocol/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 7,
+      "bytes": 86101,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "src/regression/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 19,
+      "bytes": 306381,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "src/reporting/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 2,
+      "bytes": 18279,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "src/selection/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 12,
+      "bytes": 195718,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "src/trees/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 9,
+      "bytes": 120591,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "tests/.DS_Store",
+      "kind": ".DS_Store",
+      "file_count": 1,
+      "bytes": 6148,
+      "referenced_by_code_or_tests": "tests/test_raw_integrity.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "macOS Finder metadata; no project content",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    },
+    {
+      "path": "tests/__pycache__",
+      "kind": "__pycache__",
+      "file_count": 18,
+      "bytes": 1200413,
+      "referenced_by_code_or_tests": "src/selection/data.py (exclusion filter only, not a dependency)",
+      "in_hash_record_or_manifest": false,
+      "ignored_by_gitignore": true,
+      "reason": "Python bytecode cache; regenerated automatically on import",
+      "recovery": "regenerated automatically (Python / pytest / Finder)",
+      "action": "REMOVE"
+    }
+  ]
+}

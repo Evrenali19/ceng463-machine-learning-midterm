@@ -1,0 +1,22 @@
+{
+  "family": "adaboost",
+  "config": {
+    "family": "adaboost",
+    "config_id": "adaboost|AdaBoostClassifier|onehot_dense|n_estimators=400,learning_rate=1.0",
+    "grid_order": 19,
+    "estimator": "AdaBoostClassifier",
+    "representation": "onehot_dense",
+    "params": {
+      "learning_rate": 1.0,
+      "n_estimators": 400
+    }
+  },
+  "fitted_on": "training partition (7,731 rows)",
+  "sklearn_version": "1.9.1",
+  "classes_": [
+    -1,
+    1
+  ],
+  "positive_label": -1,
+  "load": "joblib.load('adaboost.joblib')"
+}

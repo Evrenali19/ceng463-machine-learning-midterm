@@ -1,0 +1,367 @@
+{
+  "manifest_version": 1,
+  "phase": "8 (Q3 final regression test evaluation)",
+  "created_utc": "2026-12-06T07:16:58+00:00",
+  "selection_frozen_utc": "2026-12-06T07:16:58+00:00",
+  "status": "FROZEN - the Phase 8 test evaluation may run once",
+  "prompt": "docs/prompts/phase8_gym_final_test_prompt.md",
+  "decision_records": [
+    "D-029",
+    "D-030",
+    "D-031",
+    "D-032",
+    "D-035",
+    "D-037",
+    "D-038",
+    "D-050"
+  ],
+  "selection_rule": "lowest mean expanding-window CV MAE (people) on the training partition: the primary metric fixed in D-032 before any model was fitted. D-032 applies it to select each model's configuration; the Phase 8 prompt (student instruction, 2026-12-06) applies the same rule across the six models. Ties (< 1e-9) -> lower CV MAE SD -> family order (none occurred). RMSE and R2 are secondary, not used. Validation and test results are not used.",
+  "selection_ranking": [
+    {
+      "selection_rank": 1,
+      "family": "random_forest",
+      "model": "Random Forest",
+      "config_id": "random_forest|tree_raw|n_estimators=50,max_depth=10,min_samples_leaf=20",
+      "cv_mae_mean": 10.975322962630461,
+      "cv_mae_sd": 2.937176554326549,
+      "val_mae": 16.910993564205498,
+      "family_order": 5
+    },
+    {
+      "selection_rank": 2,
+      "family": "decision_tree",
+      "model": "Decision Tree",
+      "config_id": "decision_tree|tree_raw|max_depth=8,min_samples_leaf=10,ccp_alpha=0.0",
+      "cv_mae_mean": 11.225162062520528,
+      "cv_mae_sd": 3.032923472155889,
+      "val_mae": 16.881975094044734,
+      "family_order": 4
+    },
+    {
+      "selection_rank": 3,
+      "family": "lasso",
+      "model": "Lasso",
+      "config_id": "lasso|linear_onehot|alpha=0.1",
+      "cv_mae_mean": 11.280650871918922,
+      "cv_mae_sd": 2.588615819843776,
+      "val_mae": 19.76420010458362,
+      "family_order": 3
+    },
+    {
+      "selection_rank": 4,
+      "family": "ridge",
+      "model": "Ridge",
+      "config_id": "ridge|linear_onehot|alpha=1000",
+      "cv_mae_mean": 11.601892049187285,
+      "cv_mae_sd": 2.685205741018976,
+      "val_mae": 19.95922879719725,
+      "family_order": 2
+    },
+    {
+      "selection_rank": 5,
+      "family": "ols",
+      "model": "OLS",
+      "config_id": "ols|linear_onehot",
+      "cv_mae_mean": 12.049246702046734,
+      "cv_mae_sd": 2.9568877452000133,
+      "val_mae": 20.05881488246892,
+      "family_order": 1
+    },
+    {
+      "selection_rank": 6,
+      "family": "dummy",
+      "model": "Dummy (mean)",
+      "config_id": "dummy|none|strategy=mean",
+      "cv_mae_mean": 20.09464279186567,
+      "cv_mae_sd": 2.422503553182492,
+      "val_mae": 14.915762931401947,
+      "family_order": 0
+    }
+  ],
+  "best_model_by_train_cv_mae": "random_forest",
+  "best_model_by_validation_mae": "dummy",
+  "official_pretest_selected_model": "random_forest",
+  "official_pretest_selected_model_name": "Random Forest",
+  "selection_distinction": "Best by Train CV MAE: Random Forest. Best by Validation MAE: Dummy (mean) (not a selection criterion; reported only). Official pre-test selection: Random Forest, unchanged by any test result.",
+  "training_protocol": "the six saved Phase 6 pipelines, each refitted once on all 43,555 Train rows (D-032), are evaluated unchanged. No refit, no Train+Validation combination, no retuning, no change of features, preprocessing, scaling or hyperparameters. Preprocessing statistics come from Train only.",
+  "postprocessing": "none: predictions are used unrounded and unclipped. Clipping at 0 was only a separately labelled Validation intervention in Phase 6 (D-035) and is not frozen; negative test predictions are counted and reported.",
+  "metrics": {
+    "residual": "actual - predicted (people)",
+    "mae": "people",
+    "rmse": "people",
+    "r2": "1 - SSE/SST with SST around the mean of the evaluated test targets (sklearn r2_score)",
+    "mean_error": "mean(actual - predicted); negative = overprediction on average",
+    "median_absolute_error": "people",
+    "pct_within_5_people / pct_within_10_people": "share of rows with |residual| <= 5 / 10 people; supplementary descriptive measures, not accuracy"
+  },
+  "expected_test_rows": 9304,
+  "expected_partitions": {
+    "train": 43555,
+    "validation": 9325,
+    "test": 9304
+  },
+  "expected_date_ranges": {
+    "train": [
+      "2015-08-14",
+      "2016-09-10"
+    ],
+    "validation": [
+      "2016-09-11",
+      "2016-11-17"
+    ],
+    "test": [
+      "2016-11-18",
+      "2017-03-18"
+    ]
+  },
+  "candidates": [
+    {
+      "family": "dummy",
+      "model": "Dummy (mean)",
+      "config_id": "dummy|none|strategy=mean",
+      "representation": "none",
+      "selected_hyperparameters_D032": {
+        "strategy": "mean"
+      },
+      "estimator_class": "DummyRegressor",
+      "all_estimator_parameters": {
+        "constant": null,
+        "quantile": null,
+        "strategy": "mean"
+      },
+      "pipeline_steps": [
+        [
+          "model",
+          "DummyRegressor"
+        ]
+      ],
+      "artifact": "results/06_gym_regression/models/dummy.joblib",
+      "artifact_sha256": "499d17a0ac09f25f379ed5724daa95e8a64eecc38720189e2d01bf9c28a8f9f3",
+      "artifact_sha256_recorded_phase7a": "499d17a0ac09f25f379ed5724daa95e8a64eecc38720189e2d01bf9c28a8f9f3",
+      "model_record": "results/06_gym_regression/models/dummy.json",
+      "model_record_sha256": "9168cefcba673077603cac1affaf62df2df60905e501b845e6a28b0fb4478c72",
+      "cv_mae_mean": 20.09464279186567,
+      "cv_mae_sd": 2.422503553182492,
+      "role": "predefined descriptive comparison (not a candidate for post-test reselection)"
+    },
+    {
+      "family": "ols",
+      "model": "OLS",
+      "config_id": "ols|linear_onehot",
+      "representation": "linear_onehot",
+      "selected_hyperparameters_D032": {},
+      "estimator_class": "LinearRegression",
+      "all_estimator_parameters": {
+        "copy_X": true,
+        "fit_intercept": true,
+        "n_jobs": null,
+        "positive": false,
+        "tol": 1e-06
+      },
+      "pipeline_steps": [
+        [
+          "pre",
+          "Pipeline"
+        ],
+        [
+          "model",
+          "LinearRegression"
+        ]
+      ],
+      "artifact": "results/06_gym_regression/models/ols.joblib",
+      "artifact_sha256": "b8c568cb81e0c4392ed53e4c3f03fc6f3adbdf3aa824f64fd74204f68a28d501",
+      "artifact_sha256_recorded_phase7a": "b8c568cb81e0c4392ed53e4c3f03fc6f3adbdf3aa824f64fd74204f68a28d501",
+      "model_record": "results/06_gym_regression/models/ols.json",
+      "model_record_sha256": "3837b5777cc2c840e8ac755195e8d83f104b94010863fc19fd49042dadb0dbc2",
+      "cv_mae_mean": 12.049246702046734,
+      "cv_mae_sd": 2.9568877452000133,
+      "role": "predefined descriptive comparison (not a candidate for post-test reselection)"
+    },
+    {
+      "family": "ridge",
+      "model": "Ridge",
+      "config_id": "ridge|linear_onehot|alpha=1000",
+      "representation": "linear_onehot",
+      "selected_hyperparameters_D032": {
+        "alpha": 1000
+      },
+      "estimator_class": "Ridge",
+      "all_estimator_parameters": {
+        "alpha": 1000,
+        "copy_X": true,
+        "fit_intercept": true,
+        "max_iter": null,
+        "positive": false,
+        "random_state": null,
+        "solver": "auto",
+        "tol": 0.0001
+      },
+      "pipeline_steps": [
+        [
+          "pre",
+          "Pipeline"
+        ],
+        [
+          "model",
+          "Ridge"
+        ]
+      ],
+      "artifact": "results/06_gym_regression/models/ridge.joblib",
+      "artifact_sha256": "daca21beb7e37eec4dbbfc361368c285494c3b85273483ae0a498200672b4fb8",
+      "artifact_sha256_recorded_phase7a": "daca21beb7e37eec4dbbfc361368c285494c3b85273483ae0a498200672b4fb8",
+      "model_record": "results/06_gym_regression/models/ridge.json",
+      "model_record_sha256": "f16f9ec50b4a7bb5cc27bacff97c63b629f5261bb74f86237f878af7aed2cefb",
+      "cv_mae_mean": 11.601892049187285,
+      "cv_mae_sd": 2.685205741018976,
+      "role": "predefined descriptive comparison (not a candidate for post-test reselection)"
+    },
+    {
+      "family": "lasso",
+      "model": "Lasso",
+      "config_id": "lasso|linear_onehot|alpha=0.1",
+      "representation": "linear_onehot",
+      "selected_hyperparameters_D032": {
+        "alpha": 0.1
+      },
+      "estimator_class": "Lasso",
+      "all_estimator_parameters": {
+        "alpha": 0.1,
+        "copy_X": true,
+        "fit_intercept": true,
+        "max_iter": 100000,
+        "positive": false,
+        "precompute": false,
+        "random_state": null,
+        "selection": "cyclic",
+        "tol": 0.0001,
+        "warm_start": false
+      },
+      "pipeline_steps": [
+        [
+          "pre",
+          "Pipeline"
+        ],
+        [
+          "model",
+          "Lasso"
+        ]
+      ],
+      "artifact": "results/06_gym_regression/models/lasso.joblib",
+      "artifact_sha256": "9335d127948942c5eed741fe9dad3c590aebe2b8f3cc2354745344556b69d2de",
+      "artifact_sha256_recorded_phase7a": "9335d127948942c5eed741fe9dad3c590aebe2b8f3cc2354745344556b69d2de",
+      "model_record": "results/06_gym_regression/models/lasso.json",
+      "model_record_sha256": "5b8583f3a0c5a1b4f79b25ef2d944c60385c0ed75277c5448370329d827433e6",
+      "cv_mae_mean": 11.280650871918922,
+      "cv_mae_sd": 2.588615819843776,
+      "role": "predefined descriptive comparison (not a candidate for post-test reselection)"
+    },
+    {
+      "family": "decision_tree",
+      "model": "Decision Tree",
+      "config_id": "decision_tree|tree_raw|max_depth=8,min_samples_leaf=10,ccp_alpha=0.0",
+      "representation": "tree_raw",
+      "selected_hyperparameters_D032": {
+        "ccp_alpha": 0.0,
+        "max_depth": 8,
+        "min_samples_leaf": 10
+      },
+      "estimator_class": "DecisionTreeRegressor",
+      "all_estimator_parameters": {
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": 8,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "pipeline_steps": [
+        [
+          "pre",
+          "ColumnTransformer"
+        ],
+        [
+          "model",
+          "DecisionTreeRegressor"
+        ]
+      ],
+      "artifact": "results/06_gym_regression/models/decision_tree.joblib",
+      "artifact_sha256": "de6cd80218a0e46fbda8098664225df61db64b50f0bbe2c01720b96ee01b4ced",
+      "artifact_sha256_recorded_phase7a": "de6cd80218a0e46fbda8098664225df61db64b50f0bbe2c01720b96ee01b4ced",
+      "model_record": "results/06_gym_regression/models/decision_tree.json",
+      "model_record_sha256": "4ad3e9b7ceb75aa52e85db3da52f683eef4f60ff133d64df6e1556ef8815a979",
+      "cv_mae_mean": 11.225162062520528,
+      "cv_mae_sd": 3.032923472155889,
+      "role": "predefined descriptive comparison (not a candidate for post-test reselection)"
+    },
+    {
+      "family": "random_forest",
+      "model": "Random Forest",
+      "config_id": "random_forest|tree_raw|n_estimators=50,max_depth=10,min_samples_leaf=20",
+      "representation": "tree_raw",
+      "selected_hyperparameters_D032": {
+        "max_depth": 10,
+        "min_samples_leaf": 20,
+        "n_estimators": 50
+      },
+      "estimator_class": "RandomForestRegressor",
+      "all_estimator_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": 10,
+        "max_features": 1.0,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 20,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 50,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "pipeline_steps": [
+        [
+          "pre",
+          "ColumnTransformer"
+        ],
+        [
+          "model",
+          "RandomForestRegressor"
+        ]
+      ],
+      "artifact": "results/06_gym_regression/models/random_forest.joblib",
+      "artifact_sha256": "d0b4e5cbbf561a71bb0df5e0884e74fa080b4f8d9bad2a22f83bc00119322987",
+      "artifact_sha256_recorded_phase7a": "d0b4e5cbbf561a71bb0df5e0884e74fa080b4f8d9bad2a22f83bc00119322987",
+      "model_record": "results/06_gym_regression/models/random_forest.json",
+      "model_record_sha256": "e648e7593409ad0bd2642ad356c2afb2f698a062cc48fc54c9af7f514055d89b",
+      "cv_mae_mean": 10.975322962630461,
+      "cv_mae_sd": 2.937176554326549,
+      "role": "OFFICIAL PRE-TEST SELECTED MODEL"
+    }
+  ],
+  "file_hashes": {
+    "data/raw/gym_crowdedness/data.csv": "490412204d0d90c58036788adaaba1a16968dfab525fad3fefe78a18bc998ff4",
+    "results/06_gym_regression/splits/regression_split_manifest.csv": "1617b6fa40772277e025e4c0a226dbf74e113813d98109bffe8e913f82e56a19",
+    "results/06_gym_regression/splits/regression_split_config.json": "34f6543028b884bfcd02ce78fde3f2e7c94566f86642bddf7341aea9c05345f6",
+    "results/06_gym_regression/splits/regression_split_provenance.json": "873f9d5046c5080ce8d1bbc6f6b565eea7b38dbe685a4012a324cff3aee46737",
+    "results/06_gym_regression/configs/selected_regression_hyperparameters.json": "cff960990e33663d737bdb966854ee82ae60addde4b0535cb156308bfe4617c7",
+    "results/06_gym_regression/preprocessing/preprocessing_config.json": "d87a76d7fda1a8a3c0b92ff931d3762fbb4641bbdbab4863730504357432e7d0",
+    "results/06_gym_regression/regression_model_comparison.csv": "5141cddd8361e200faf8fa62bcd74ce1282ff9148e4bf21465eba591274df3f1",
+    "results/06_gym_regression/validation/validation_predictions.csv": "edf144ae730a2d2790763a391fe82e41b957a3ab7c7f97b2114b48fecc2364a2",
+    "results/06_gym_regression/validation/regression_validation_metrics.csv": "bc5e7ad0e03fd4e080eae20c1ba9984e8527577ac61e57c44727229a212deb95",
+    "results/06_gym_regression/tuning/cv_selected_oof_predictions.csv": "b8ae9251173b697ae162b91c2bdd3400568f7dd865bdecea39d77c3fd11d1893",
+    "results/06_gym_regression/tuning/cv_selected_summary.csv": "8c04d503bccdd96ae9a49db9fed74b34d396ef1d8f387c8609ddb7e52f32f2ab"
+  },
+  "gym_csv_sha256_recorded": "490412204d0d90c58036788adaaba1a16968dfab525fad3fefe78a18bc998ff4"
+}

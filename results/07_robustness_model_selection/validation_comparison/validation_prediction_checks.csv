@@ -1,0 +1,6 @@
+key,row_order_equal,y_true_equal,y_pred_equal_saved,p_phishing_max_abs_diff
+logistic_regression,True,True,True,0.0
+knn,True,True,True,0.0
+decision_tree,True,True,True,0.0
+random_forest,True,True,True,0.0
+gradient_boosting,True,True,True,0.0

@@ -1,0 +1,26 @@
+# Files that are read-only (chmod a-w) in the original project. Git does not store write permissions, so
+# after a clone run: python scripts/restore_read_only_permissions.py   (tests check this state).
+data/raw/gym_crowdedness/data.csv
+results/06_gym_regression/final_test/evaluation/metric_configuration.json
+results/06_gym_regression/final_test/evaluation/test_inference_times.csv
+results/06_gym_regression/final_test/evaluation/test_metrics.csv
+results/06_gym_regression/final_test/evaluation/test_predictions.csv
+results/06_gym_regression/final_test/evaluation/test_rows.csv
+results/06_gym_regression/final_test/EXECUTION_STARTED.json
+results/06_gym_regression/final_test/final_regression_selection_manifest.json
+results/06_gym_regression/final_test/phase8_execution_record.json
+results/06_gym_regression/final_test/phase8_pretest_checks.json
+results/06_gym_regression/final_test/pretest_freeze/final_regression_selection_manifest.json
+results/06_gym_regression/final_test/pretest_freeze/manifest_sha256.txt
+results/06_gym_regression/final_test/pretest_freeze/phase8_pretest_checks.json
+results/07_robustness_model_selection/final_test_phase7b/evaluation/metric_configuration.json
+results/07_robustness_model_selection/final_test_phase7b/evaluation/test_class_metrics.csv
+results/07_robustness_model_selection/final_test_phase7b/evaluation/test_confusion_matrices.csv
+results/07_robustness_model_selection/final_test_phase7b/evaluation/test_inference_times.csv
+results/07_robustness_model_selection/final_test_phase7b/evaluation/test_model_metrics.csv
+results/07_robustness_model_selection/final_test_phase7b/evaluation/test_predictions.csv
+results/07_robustness_model_selection/final_test_phase7b/evaluation/test_rows.csv
+results/07_robustness_model_selection/final_test_phase7b/EXECUTION_STARTED.json
+results/07_robustness_model_selection/final_test_phase7b/final_approved_selection_manifest.json
+results/07_robustness_model_selection/final_test_phase7b/phase7b_execution_record.json
+results/07_robustness_model_selection/final_test_phase7b/phase7b_pretest_checks.json

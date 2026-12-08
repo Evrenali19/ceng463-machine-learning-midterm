@@ -1,0 +1,38 @@
+{
+  "weights": {
+    "performance": 0.4,
+    "robustness": 0.25,
+    "interpretability": 0.15,
+    "training_cost": 0.05,
+    "inference_cost": 0.1,
+    "implementation_complexity": 0.05
+  },
+  "sum": 1.0,
+  "status": "APPROVED by the student",
+  "approved_by": "student",
+  "approved_date": "2026-12-05",
+  "source": "docs/prompts/phase7a_pretest_selection_review_prompt.md",
+  "decision_record": "D-047",
+  "performance_sub_weights": {
+    "cv_macro_f1_mean": 0.25,
+    "cv_accuracy_mean": 0.25,
+    "val_macro_f1": 0.25,
+    "val_accuracy": 0.25,
+    "val_phishing_recall": 0.0
+  },
+  "performance_sub_weights_status": "documented (D-043), kept as instructed; approval flag not set",
+  "supplementary_metric": "val_phishing_recall shown, sub-weight 0 (unchanged)",
+  "previous_provisional_weights": {
+    "performance": 0.166666666667,
+    "robustness": 0.166666666667,
+    "interpretability": 0.166666666667,
+    "training_cost": 0.166666666667,
+    "inference_cost": 0.166666666667,
+    "implementation_complexity": 0.166666666665
+  },
+  "not_approved": [
+    "qualitative scores (PENDING STUDENT APPROVAL)",
+    "normalization / sub-weights / tie-break flag",
+    "final model"
+  ]
+}

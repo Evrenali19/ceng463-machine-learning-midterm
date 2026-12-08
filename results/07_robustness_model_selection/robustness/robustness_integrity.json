@@ -1,0 +1,40 @@
+{
+  "pipelines_unchanged_joblib_hash": {
+    "logistic_regression": true,
+    "knn": true,
+    "decision_tree": true,
+    "random_forest": true,
+    "gradient_boosting": true
+  },
+  "clean_baseline_equals_validation_macro_f1": {
+    "logistic_regression": true,
+    "knn": true,
+    "decision_tree": true,
+    "random_forest": true,
+    "gradient_boosting": true
+  },
+  "target_in_X": false,
+  "metadata_in_X": [],
+  "realized_rates": [
+    {
+      "severity": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    {
+      "severity": 0.05,
+      "min": 0.05,
+      "max": 0.05
+    },
+    {
+      "severity": 0.1,
+      "min": 0.1,
+      "max": 0.1
+    },
+    {
+      "severity": 0.2,
+      "min": 0.2,
+      "max": 0.2
+    }
+  ]
+}

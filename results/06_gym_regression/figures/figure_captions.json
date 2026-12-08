@@ -1,0 +1,122 @@
+[
+  {
+    "figure": "fig_target_distribution",
+    "files": [
+      "fig_target_distribution.png",
+      "fig_target_distribution.pdf"
+    ],
+    "caption": "Left: distribution of the target number_people over all rows (integer counts; dashed = mean, dotted = median). Right: mean, median and interquartile range of number_people by local hour of day. Descriptive audit before the split (audit/target_by_hour.csv)."
+  },
+  {
+    "figure": "fig_correlation_heatmap",
+    "files": [
+      "fig_correlation_heatmap.png",
+      "fig_correlation_heatmap.pdf"
+    ],
+    "caption": "Pearson correlation matrix of number_people and the 9 predictors over all rows (descriptive audit; Spearman values in audit/correlation_matrix_spearman.csv). Diverging scale: blue negative, grey 0, red positive."
+  },
+  {
+    "figure": "fig_temporal_coverage",
+    "files": [
+      "fig_temporal_coverage.png",
+      "fig_temporal_coverage.pdf"
+    ],
+    "caption": "Top: number of observations per local date, coloured by the frozen chronological partition (D-030); grey bands = gaps longer than 24 h. Bottom: number of distinct hours of day with at least one observation per date. Row counts only (no target values). Values: audit/daily_coverage.csv."
+  },
+  {
+    "figure": "fig_cv_scheme",
+    "files": [
+      "fig_cv_scheme.png",
+      "fig_cv_scheme.pdf"
+    ],
+    "caption": "Day-aligned expanding-window cross-validation in the training partition (D-030): fold k fits on blocks 0..k (blue) and is evaluated on block k+1 (orange); later Train dates are unused in that fold. Validation and Test are never used for tuning. Values: splits/cv_fold_summary.csv."
+  },
+  {
+    "figure": "fig_model_comparison",
+    "files": [
+      "fig_model_comparison.png",
+      "fig_model_comparison.pdf"
+    ],
+    "caption": "MAE and RMSE (people) and R\u00b2 of the selected configuration of each model: mean \u00b1 SD over the 5 expanding-window training CV folds (filled), validation after refitting on all training rows (open), training resubstitution of that refit (grey bar). Lower MAE / RMSE and higher R\u00b2 are better. Values printed at the right (regression_model_comparison.csv)."
+  },
+  {
+    "figure": "fig_ridge_lasso_cv",
+    "files": [
+      "fig_ridge_lasso_cv.png",
+      "fig_ridge_lasso_cv.pdf"
+    ],
+    "caption": "Ridge (top) and Lasso (bottom): mean \u00b1 SD over the 5 training CV folds of held-out MAE, RMSE and R\u00b2 (solid) and mean training-fold value (dashed) against alpha, one colour per representation. Star = configuration selected by mean CV MAE (D-032). Values: tuning/regression_cv_summary.csv."
+  },
+  {
+    "figure": "fig_coefficient_paths",
+    "files": [
+      "fig_coefficient_paths.png",
+      "fig_coefficient_paths.pdf"
+    ],
+    "caption": "Ridge and Lasso coefficients of every encoded column (linear_onehot, standardized columns) against alpha, each fitted on all training rows; colour = original predictor group; dashed line = alpha selected by CV MAE. Right: number of non-zero Lasso coefficients. Values: regularization/ridge_lasso_coefficient_paths.csv, regularization/coefficient_path_summary.csv."
+  },
+  {
+    "figure": "fig_coefficient_comparison",
+    "files": [
+      "fig_coefficient_comparison.png",
+      "fig_coefficient_comparison.pdf"
+    ],
+    "caption": "Coefficients of OLS, Ridge and Lasso (CV-selected alpha) on the same standardized encoded columns, each fitted on all training rows. Design rank with intercept 45 of 50 columns: OLS coefficients are the minimum-norm least-squares solution when the rank is deficient. Values: regularization/ridge_lasso_coefficient_analysis.csv."
+  },
+  {
+    "figure": "fig_complexity_dt_depth",
+    "files": [
+      "fig_complexity_dt_depth.png",
+      "fig_complexity_dt_depth.pdf"
+    ],
+    "caption": "Decision tree regressor (tree_raw), max_depth 1\u201325 and None: held-out CV error (mean \u00b1 SD; 5 expanding-window folds) and mean training-fold error. The vertical distance is the train\u2013CV gap (complexity/complexity_curve_data.csv). Descriptive (D-033); not used for selection."
+  },
+  {
+    "figure": "fig_complexity_polynomial",
+    "files": [
+      "fig_complexity_polynomial.png",
+      "fig_complexity_polynomial.pdf"
+    ],
+    "caption": "OLS on polynomial features (degree 1\u20134) of the 9 raw predictors, expanded and scaled inside each fit set: held-out CV error (mean and individual folds; log y-axis for MAE / RMSE, symlog for R\u00b2; 5 expanding-window folds) and mean training-fold error. The vertical distance is the train\u2013CV gap (complexity/complexity_curve_data.csv). Descriptive (D-033); not used for selection."
+  },
+  {
+    "figure": "fig_actual_vs_predicted",
+    "files": [
+      "fig_actual_vs_predicted.png",
+      "fig_actual_vs_predicted.pdf"
+    ],
+    "caption": "Validation: predicted vs actual number of people for each selected model refitted on all training rows (hexagonal bins, grey scale = log count of rows; line = perfect prediction). Negative predictions are shown unclipped. Values: validation/validation_predictions.csv."
+  },
+  {
+    "figure": "fig_residuals_vs_predicted",
+    "files": [
+      "fig_residuals_vs_predicted.png",
+      "fig_residuals_vs_predicted.pdf"
+    ],
+    "caption": "Validation residuals (actual \u2212 predicted, people) against predictions for each selected model (hexagonal bins, log count); line = zero residual. Values: validation/validation_predictions.csv."
+  },
+  {
+    "figure": "fig_residual_distribution",
+    "files": [
+      "fig_residual_distribution.png",
+      "fig_residual_distribution.pdf"
+    ],
+    "caption": "Distribution of validation residuals (actual \u2212 predicted, 2-people bins) per selected model; solid = 0, dashed = mean residual."
+  },
+  {
+    "figure": "fig_residual_patterns",
+    "files": [
+      "fig_residual_patterns.png",
+      "fig_residual_patterns.pdf"
+    ],
+    "caption": "Validation mean absolute residual (people) by local hour of day (left) and by bin of the actual number of people (right) for each selected model. Group sizes and mean residuals: residual_analysis/residual_patterns.csv."
+  },
+  {
+    "figure": "fig_timing",
+    "files": [
+      "fig_timing.png",
+      "fig_timing.pdf"
+    ],
+    "caption": "Wall-clock cost of the selected pipelines (incl. preprocessing): 5 sequential single-threaded repeats (dots) and median (bar, value printed). Log-scaled x-axis. Timings vary between runs."
+  }
+]

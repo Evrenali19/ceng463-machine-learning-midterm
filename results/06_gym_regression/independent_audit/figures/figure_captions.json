@@ -1,0 +1,14 @@
+[
+  {
+    "figure": "fig_audit_monthly_occupancy",
+    "caption": "Monthly mean of number_people (row-weighted; hour-balanced over hours 6\u201322; weekdays hours 6\u201322) and rows per local date, Train and Validation months only (Test months excluded). Shaded = Validation; dashed line = 2016-05-01. The 2016-09 point combines Train (1\u201310 Sep) and Validation rows. Values: monthly_occupancy_comparison.csv."
+  },
+  {
+    "figure": "fig_audit_hourly_profiles",
+    "caption": "Mean number_people by local hour on weekdays for four periods: the Validation window (2016-09-11..11-17), the same calendar window one year earlier (Train), Train before and from 2016-05-01. Hours absent in a period are left blank (no interpolation). Values: hourly_occupancy_comparison.csv."
+  },
+  {
+    "figure": "fig_audit_daily_actual_vs_predicted",
+    "caption": "Daily mean of the actual target (Train from 2016-07-01, Validation) and of the saved Phase 6 validation predictions of Dummy, Ridge and Random Forest (unchanged Phase 6 models). Daily means of rows (rows per day vary)."
+  }
+]

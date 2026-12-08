@@ -1,0 +1,21 @@
+family,model,config_id,true_label,true_name,predicted_label,predicted_name,count
+decision_tree,Decision Tree,"decision_tree|DecisionTreeClassifier|onehot_dense|criterion=gini,max_depth=10,min_samples_leaf=1,ccp_alpha=0.001",-1,Phishing (-1),-1,Phishing (-1),682
+decision_tree,Decision Tree,"decision_tree|DecisionTreeClassifier|onehot_dense|criterion=gini,max_depth=10,min_samples_leaf=1,ccp_alpha=0.001",-1,Phishing (-1),1,Legitimate (1),54
+decision_tree,Decision Tree,"decision_tree|DecisionTreeClassifier|onehot_dense|criterion=gini,max_depth=10,min_samples_leaf=1,ccp_alpha=0.001",1,Legitimate (1),-1,Phishing (-1),71
+decision_tree,Decision Tree,"decision_tree|DecisionTreeClassifier|onehot_dense|criterion=gini,max_depth=10,min_samples_leaf=1,ccp_alpha=0.001",1,Legitimate (1),1,Legitimate (1),853
+random_forest,Random Forest,"random_forest|RandomForestClassifier|onehot_dense|n_estimators=100,max_depth=15,max_features=log2",-1,Phishing (-1),-1,Phishing (-1),685
+random_forest,Random Forest,"random_forest|RandomForestClassifier|onehot_dense|n_estimators=100,max_depth=15,max_features=log2",-1,Phishing (-1),1,Legitimate (1),51
+random_forest,Random Forest,"random_forest|RandomForestClassifier|onehot_dense|n_estimators=100,max_depth=15,max_features=log2",1,Legitimate (1),-1,Phishing (-1),53
+random_forest,Random Forest,"random_forest|RandomForestClassifier|onehot_dense|n_estimators=100,max_depth=15,max_features=log2",1,Legitimate (1),1,Legitimate (1),871
+adaboost,AdaBoost,"adaboost|AdaBoostClassifier|onehot_dense|n_estimators=400,learning_rate=1.0",-1,Phishing (-1),-1,Phishing (-1),675
+adaboost,AdaBoost,"adaboost|AdaBoostClassifier|onehot_dense|n_estimators=400,learning_rate=1.0",-1,Phishing (-1),1,Legitimate (1),61
+adaboost,AdaBoost,"adaboost|AdaBoostClassifier|onehot_dense|n_estimators=400,learning_rate=1.0",1,Legitimate (1),-1,Phishing (-1),64
+adaboost,AdaBoost,"adaboost|AdaBoostClassifier|onehot_dense|n_estimators=400,learning_rate=1.0",1,Legitimate (1),1,Legitimate (1),860
+gradient_boosting,Gradient Boosting,"gradient_boosting|GradientBoostingClassifier|onehot_dense|n_estimators=400,learning_rate=0.1",-1,Phishing (-1),-1,Phishing (-1),695
+gradient_boosting,Gradient Boosting,"gradient_boosting|GradientBoostingClassifier|onehot_dense|n_estimators=400,learning_rate=0.1",-1,Phishing (-1),1,Legitimate (1),41
+gradient_boosting,Gradient Boosting,"gradient_boosting|GradientBoostingClassifier|onehot_dense|n_estimators=400,learning_rate=0.1",1,Legitimate (1),-1,Phishing (-1),49
+gradient_boosting,Gradient Boosting,"gradient_boosting|GradientBoostingClassifier|onehot_dense|n_estimators=400,learning_rate=0.1",1,Legitimate (1),1,Legitimate (1),875
+knn_reference,k-NN (Q2 reference),"knn_reference|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",-1,Phishing (-1),-1,Phishing (-1),665
+knn_reference,k-NN (Q2 reference),"knn_reference|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",-1,Phishing (-1),1,Legitimate (1),71
+knn_reference,k-NN (Q2 reference),"knn_reference|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",1,Legitimate (1),-1,Phishing (-1),60
+knn_reference,k-NN (Q2 reference),"knn_reference|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",1,Legitimate (1),1,Legitimate (1),864

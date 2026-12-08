@@ -1,0 +1,6 @@
+key,model,artifact_bytes,n_trees,total_leaves,max_tree_depth,n_coefficients,stored_training_matrix,n_selected_hyperparameters
+logistic_regression,Logistic Regression,7002,,,,68.0,,2
+knn,k-NN,4273903,,,,,7731x68,3
+decision_tree,Decision Tree,10708,1.0,24.0,9.0,,,4
+random_forest,Random Forest,6990043,100.0,43393.0,15.0,,,3
+gradient_boosting,Gradient Boosting,538335,400.0,3198.0,3.0,,,2

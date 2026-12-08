@@ -1,0 +1,273 @@
+family,model,level,feature,code,column,importance,rank_within_model
+decision_tree,Decision Tree,transformed one-hot column,having_IP_Address,-1,having_IP_Address_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,having_IP_Address,1,having_IP_Address_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,URL_Length,-1,URL_Length_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,URL_Length,0,URL_Length_0,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,URL_Length,1,URL_Length_1,0.004215560305686745,12
+decision_tree,Decision Tree,transformed one-hot column,Shortining_Service,-1,Shortining_Service_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Shortining_Service,1,Shortining_Service_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,having_At_Symbol,-1,having_At_Symbol_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,having_At_Symbol,1,having_At_Symbol_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,double_slash_redirecting,-1,double_slash_redirecting_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,double_slash_redirecting,1,double_slash_redirecting_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Prefix_Suffix,-1,Prefix_Suffix_-1,0.023002285099473677,5
+decision_tree,Decision Tree,transformed one-hot column,Prefix_Suffix,1,Prefix_Suffix_1,0.004674975509395491,10
+decision_tree,Decision Tree,transformed one-hot column,having_Sub_Domain,-1,having_Sub_Domain_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,having_Sub_Domain,0,having_Sub_Domain_0,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,having_Sub_Domain,1,having_Sub_Domain_1,0.015466523086644412,6
+decision_tree,Decision Tree,transformed one-hot column,SSLfinal_State,-1,SSLfinal_State_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,SSLfinal_State,0,SSLfinal_State_0,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,SSLfinal_State,1,SSLfinal_State_1,0.7421969313108714,1
+decision_tree,Decision Tree,transformed one-hot column,Domain_registeration_length,-1,Domain_registeration_length_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Domain_registeration_length,1,Domain_registeration_length_1,0.005089464081799414,9
+decision_tree,Decision Tree,transformed one-hot column,Favicon,-1,Favicon_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Favicon,1,Favicon_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,port,-1,port_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,port,1,port_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,HTTPS_token,-1,HTTPS_token_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,HTTPS_token,1,HTTPS_token_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Request_URL,-1,Request_URL_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Request_URL,1,Request_URL_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,URL_of_Anchor,-1,URL_of_Anchor_-1,0.10595278748985301,2
+decision_tree,Decision Tree,transformed one-hot column,URL_of_Anchor,0,URL_of_Anchor_0,0.014059278835611281,7
+decision_tree,Decision Tree,transformed one-hot column,URL_of_Anchor,1,URL_of_Anchor_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Links_in_tags,-1,Links_in_tags_-1,0.02915803065295101,4
+decision_tree,Decision Tree,transformed one-hot column,Links_in_tags,0,Links_in_tags_0,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Links_in_tags,1,Links_in_tags_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,SFH,-1,SFH_-1,0.004036658408503143,13
+decision_tree,Decision Tree,transformed one-hot column,SFH,0,SFH_0,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,SFH,1,SFH_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Submitting_to_email,-1,Submitting_to_email_-1,0.002958411744887693,14
+decision_tree,Decision Tree,transformed one-hot column,Submitting_to_email,1,Submitting_to_email_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Abnormal_URL,-1,Abnormal_URL_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Abnormal_URL,1,Abnormal_URL_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Redirect,0,Redirect_0,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Redirect,1,Redirect_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,on_mouseover,-1,on_mouseover_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,on_mouseover,1,on_mouseover_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,RightClick,-1,RightClick_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,RightClick,1,RightClick_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,popUpWidnow,-1,popUpWidnow_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,popUpWidnow,1,popUpWidnow_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Iframe,-1,Iframe_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Iframe,1,Iframe_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,age_of_domain,-1,age_of_domain_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,age_of_domain,1,age_of_domain_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,DNSRecord,-1,DNSRecord_-1,0.002569663852623302,16
+decision_tree,Decision Tree,transformed one-hot column,DNSRecord,1,DNSRecord_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,web_traffic,-1,web_traffic_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,web_traffic,0,web_traffic_0,0.030844570607763428,3
+decision_tree,Decision Tree,transformed one-hot column,web_traffic,1,web_traffic_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Page_Rank,-1,Page_Rank_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Page_Rank,1,Page_Rank_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Google_Index,-1,Google_Index_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Google_Index,1,Google_Index_1,0.004501113585981814,11
+decision_tree,Decision Tree,transformed one-hot column,Links_pointing_to_page,-1,Links_pointing_to_page_-1,0.002900638322298497,15
+decision_tree,Decision Tree,transformed one-hot column,Links_pointing_to_page,0,Links_pointing_to_page_0,0.008373107105655647,8
+decision_tree,Decision Tree,transformed one-hot column,Links_pointing_to_page,1,Links_pointing_to_page_1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Statistical_report,-1,Statistical_report_-1,0.0,17
+decision_tree,Decision Tree,transformed one-hot column,Statistical_report,1,Statistical_report_1,0.0,17
+random_forest,Random Forest,transformed one-hot column,having_IP_Address,-1,having_IP_Address_-1,0.005689388153153671,30
+random_forest,Random Forest,transformed one-hot column,having_IP_Address,1,having_IP_Address_1,0.005639317506153918,31
+random_forest,Random Forest,transformed one-hot column,URL_Length,-1,URL_Length_-1,0.0035354453924372163,37
+random_forest,Random Forest,transformed one-hot column,URL_Length,0,URL_Length_0,0.0004665855341621431,68
+random_forest,Random Forest,transformed one-hot column,URL_Length,1,URL_Length_1,0.0037278915502906196,36
+random_forest,Random Forest,transformed one-hot column,Shortining_Service,-1,Shortining_Service_-1,0.0025820292929644383,43
+random_forest,Random Forest,transformed one-hot column,Shortining_Service,1,Shortining_Service_1,0.002329401050232971,50
+random_forest,Random Forest,transformed one-hot column,having_At_Symbol,-1,having_At_Symbol_-1,0.00232106859147069,51
+random_forest,Random Forest,transformed one-hot column,having_At_Symbol,1,having_At_Symbol_1,0.0026083183243910658,42
+random_forest,Random Forest,transformed one-hot column,double_slash_redirecting,-1,double_slash_redirecting_-1,0.0018274319112935946,61
+random_forest,Random Forest,transformed one-hot column,double_slash_redirecting,1,double_slash_redirecting_1,0.0020680687886681787,58
+random_forest,Random Forest,transformed one-hot column,Prefix_Suffix,-1,Prefix_Suffix_-1,0.022951236106742042,11
+random_forest,Random Forest,transformed one-hot column,Prefix_Suffix,1,Prefix_Suffix_1,0.02360182402258473,9
+random_forest,Random Forest,transformed one-hot column,having_Sub_Domain,-1,having_Sub_Domain_-1,0.007722304817732876,19
+random_forest,Random Forest,transformed one-hot column,having_Sub_Domain,0,having_Sub_Domain_0,0.014142580659985806,13
+random_forest,Random Forest,transformed one-hot column,having_Sub_Domain,1,having_Sub_Domain_1,0.023911355720013707,7
+random_forest,Random Forest,transformed one-hot column,SSLfinal_State,-1,SSLfinal_State_-1,0.1125331756554319,3
+random_forest,Random Forest,transformed one-hot column,SSLfinal_State,0,SSLfinal_State_0,0.040325032691161354,5
+random_forest,Random Forest,transformed one-hot column,SSLfinal_State,1,SSLfinal_State_1,0.2038588226084234,1
+random_forest,Random Forest,transformed one-hot column,Domain_registeration_length,-1,Domain_registeration_length_-1,0.009600689777880906,16
+random_forest,Random Forest,transformed one-hot column,Domain_registeration_length,1,Domain_registeration_length_1,0.006886090901183576,23
+random_forest,Random Forest,transformed one-hot column,Favicon,-1,Favicon_-1,0.002645488917062644,41
+random_forest,Random Forest,transformed one-hot column,Favicon,1,Favicon_1,0.002292127312452238,54
+random_forest,Random Forest,transformed one-hot column,port,-1,port_-1,0.0015237141700943876,64
+random_forest,Random Forest,transformed one-hot column,port,1,port_1,0.0015447747834779584,63
+random_forest,Random Forest,transformed one-hot column,HTTPS_token,-1,HTTPS_token_-1,0.0026698069975477374,40
+random_forest,Random Forest,transformed one-hot column,HTTPS_token,1,HTTPS_token_1,0.0029732063824944566,38
+random_forest,Random Forest,transformed one-hot column,Request_URL,-1,Request_URL_-1,0.010250059983536968,15
+random_forest,Random Forest,transformed one-hot column,Request_URL,1,Request_URL_1,0.008735048549151707,17
+random_forest,Random Forest,transformed one-hot column,URL_of_Anchor,-1,URL_of_Anchor_-1,0.18731253517839086,2
+random_forest,Random Forest,transformed one-hot column,URL_of_Anchor,0,URL_of_Anchor_0,0.023380252333213628,10
+random_forest,Random Forest,transformed one-hot column,URL_of_Anchor,1,URL_of_Anchor_1,0.04426222375278813,4
+random_forest,Random Forest,transformed one-hot column,Links_in_tags,-1,Links_in_tags_-1,0.021955050863375614,12
+random_forest,Random Forest,transformed one-hot column,Links_in_tags,0,Links_in_tags_0,0.00764296134519217,20
+random_forest,Random Forest,transformed one-hot column,Links_in_tags,1,Links_in_tags_1,0.007347211776801328,21
+random_forest,Random Forest,transformed one-hot column,SFH,-1,SFH_-1,0.012261594121070663,14
+random_forest,Random Forest,transformed one-hot column,SFH,0,SFH_0,0.002407235200461958,47
+random_forest,Random Forest,transformed one-hot column,SFH,1,SFH_1,0.006496548284302589,26
+random_forest,Random Forest,transformed one-hot column,Submitting_to_email,-1,Submitting_to_email_-1,0.002688910844955854,39
+random_forest,Random Forest,transformed one-hot column,Submitting_to_email,1,Submitting_to_email_1,0.002293317543511939,53
+random_forest,Random Forest,transformed one-hot column,Abnormal_URL,-1,Abnormal_URL_-1,0.0019939796304384192,59
+random_forest,Random Forest,transformed one-hot column,Abnormal_URL,1,Abnormal_URL_1,0.0019406144895264584,60
+random_forest,Random Forest,transformed one-hot column,Redirect,0,Redirect_0,0.0022795418169144492,55
+random_forest,Random Forest,transformed one-hot column,Redirect,1,Redirect_1,0.0023208627239330927,52
+random_forest,Random Forest,transformed one-hot column,on_mouseover,-1,on_mouseover_-1,0.0021656244909591237,56
+random_forest,Random Forest,transformed one-hot column,on_mouseover,1,on_mouseover_1,0.0021097886181935008,57
+random_forest,Random Forest,transformed one-hot column,RightClick,-1,RightClick_-1,0.0007131023728081745,66
+random_forest,Random Forest,transformed one-hot column,RightClick,1,RightClick_1,0.0006786247645867376,67
+random_forest,Random Forest,transformed one-hot column,popUpWidnow,-1,popUpWidnow_-1,0.002341071124651928,49
+random_forest,Random Forest,transformed one-hot column,popUpWidnow,1,popUpWidnow_1,0.0025041128820502035,45
+random_forest,Random Forest,transformed one-hot column,Iframe,-1,Iframe_-1,0.0012935852187960892,65
+random_forest,Random Forest,transformed one-hot column,Iframe,1,Iframe_1,0.0016291637383609532,62
+random_forest,Random Forest,transformed one-hot column,age_of_domain,-1,age_of_domain_-1,0.006421790700958205,27
+random_forest,Random Forest,transformed one-hot column,age_of_domain,1,age_of_domain_1,0.006820296214382361,25
+random_forest,Random Forest,transformed one-hot column,DNSRecord,-1,DNSRecord_-1,0.0054212016078598125,33
+random_forest,Random Forest,transformed one-hot column,DNSRecord,1,DNSRecord_1,0.005262128139373701,34
+random_forest,Random Forest,transformed one-hot column,web_traffic,-1,web_traffic_-1,0.00801002434417725,18
+random_forest,Random Forest,transformed one-hot column,web_traffic,0,web_traffic_0,0.023676578163203663,8
+random_forest,Random Forest,transformed one-hot column,web_traffic,1,web_traffic_1,0.030174460131283932,6
+random_forest,Random Forest,transformed one-hot column,Page_Rank,-1,Page_Rank_-1,0.005570777423635425,32
+random_forest,Random Forest,transformed one-hot column,Page_Rank,1,Page_Rank_1,0.004679891518768526,35
+random_forest,Random Forest,transformed one-hot column,Google_Index,-1,Google_Index_-1,0.005975378375188558,28
+random_forest,Random Forest,transformed one-hot column,Google_Index,1,Google_Index_1,0.005791916975690848,29
+random_forest,Random Forest,transformed one-hot column,Links_pointing_to_page,-1,Links_pointing_to_page_-1,0.002522056509570284,44
+random_forest,Random Forest,transformed one-hot column,Links_pointing_to_page,0,Links_pointing_to_page_0,0.006831500392381059,24
+random_forest,Random Forest,transformed one-hot column,Links_pointing_to_page,1,Links_pointing_to_page_1,0.007029143120285891,22
+random_forest,Random Forest,transformed one-hot column,Statistical_report,-1,Statistical_report_-1,0.002353534058623436,48
+random_forest,Random Forest,transformed one-hot column,Statistical_report,1,Statistical_report_1,0.0024791230571563853,46
+adaboost,AdaBoost,transformed one-hot column,having_IP_Address,-1,having_IP_Address_-1,0.005927725674148155,28
+adaboost,AdaBoost,transformed one-hot column,having_IP_Address,1,having_IP_Address_1,0.022458556087365168,11
+adaboost,AdaBoost,transformed one-hot column,URL_Length,-1,URL_Length_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,URL_Length,0,URL_Length_0,0.0,41
+adaboost,AdaBoost,transformed one-hot column,URL_Length,1,URL_Length_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Shortining_Service,-1,Shortining_Service_-1,0.010597088906446025,22
+adaboost,AdaBoost,transformed one-hot column,Shortining_Service,1,Shortining_Service_1,0.008343703407555268,24
+adaboost,AdaBoost,transformed one-hot column,having_At_Symbol,-1,having_At_Symbol_-1,0.006251281786225755,26
+adaboost,AdaBoost,transformed one-hot column,having_At_Symbol,1,having_At_Symbol_1,0.004256154804810423,32
+adaboost,AdaBoost,transformed one-hot column,double_slash_redirecting,-1,double_slash_redirecting_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,double_slash_redirecting,1,double_slash_redirecting_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Prefix_Suffix,-1,Prefix_Suffix_-1,0.11697764263445602,2
+adaboost,AdaBoost,transformed one-hot column,Prefix_Suffix,1,Prefix_Suffix_1,0.21160149263258096,1
+adaboost,AdaBoost,transformed one-hot column,having_Sub_Domain,-1,having_Sub_Domain_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,having_Sub_Domain,0,having_Sub_Domain_0,0.0,41
+adaboost,AdaBoost,transformed one-hot column,having_Sub_Domain,1,having_Sub_Domain_1,0.028167831536345483,9
+adaboost,AdaBoost,transformed one-hot column,SSLfinal_State,-1,SSLfinal_State_-1,0.01267191920189576,19
+adaboost,AdaBoost,transformed one-hot column,SSLfinal_State,0,SSLfinal_State_0,0.020629817959176653,14
+adaboost,AdaBoost,transformed one-hot column,SSLfinal_State,1,SSLfinal_State_1,0.08675614286469494,4
+adaboost,AdaBoost,transformed one-hot column,Domain_registeration_length,-1,Domain_registeration_length_-1,0.004915864952275471,30
+adaboost,AdaBoost,transformed one-hot column,Domain_registeration_length,1,Domain_registeration_length_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Favicon,-1,Favicon_-1,0.0035532353929788817,34
+adaboost,AdaBoost,transformed one-hot column,Favicon,1,Favicon_1,0.00492742452810589,29
+adaboost,AdaBoost,transformed one-hot column,port,-1,port_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,port,1,port_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,HTTPS_token,-1,HTTPS_token_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,HTTPS_token,1,HTTPS_token_1,0.014166243825026858,18
+adaboost,AdaBoost,transformed one-hot column,Request_URL,-1,Request_URL_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Request_URL,1,Request_URL_1,0.014229540402135483,17
+adaboost,AdaBoost,transformed one-hot column,URL_of_Anchor,-1,URL_of_Anchor_-1,0.11423662969919395,3
+adaboost,AdaBoost,transformed one-hot column,URL_of_Anchor,0,URL_of_Anchor_0,0.011786692336405677,21
+adaboost,AdaBoost,transformed one-hot column,URL_of_Anchor,1,URL_of_Anchor_1,0.045881344414498454,5
+adaboost,AdaBoost,transformed one-hot column,Links_in_tags,-1,Links_in_tags_-1,0.029306787922856858,7
+adaboost,AdaBoost,transformed one-hot column,Links_in_tags,0,Links_in_tags_0,0.00461764048120709,31
+adaboost,AdaBoost,transformed one-hot column,Links_in_tags,1,Links_in_tags_1,0.002381076255722394,39
+adaboost,AdaBoost,transformed one-hot column,SFH,-1,SFH_-1,0.02894009696103539,8
+adaboost,AdaBoost,transformed one-hot column,SFH,0,SFH_0,0.010202237253195067,23
+adaboost,AdaBoost,transformed one-hot column,SFH,1,SFH_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Submitting_to_email,-1,Submitting_to_email_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Submitting_to_email,1,Submitting_to_email_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Abnormal_URL,-1,Abnormal_URL_-1,0.0027100562764188403,36
+adaboost,AdaBoost,transformed one-hot column,Abnormal_URL,1,Abnormal_URL_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Redirect,0,Redirect_0,0.0036156635663507266,33
+adaboost,AdaBoost,transformed one-hot column,Redirect,1,Redirect_1,0.00716102577321548,25
+adaboost,AdaBoost,transformed one-hot column,on_mouseover,-1,on_mouseover_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,on_mouseover,1,on_mouseover_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,RightClick,-1,RightClick_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,RightClick,1,RightClick_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,popUpWidnow,-1,popUpWidnow_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,popUpWidnow,1,popUpWidnow_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Iframe,-1,Iframe_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Iframe,1,Iframe_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,age_of_domain,-1,age_of_domain_-1,0.002873304595406836,35
+adaboost,AdaBoost,transformed one-hot column,age_of_domain,1,age_of_domain_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,DNSRecord,-1,DNSRecord_-1,0.006168675304286813,27
+adaboost,AdaBoost,transformed one-hot column,DNSRecord,1,DNSRecord_1,0.02367635315621249,10
+adaboost,AdaBoost,transformed one-hot column,web_traffic,-1,web_traffic_-1,0.01982648992879404,15
+adaboost,AdaBoost,transformed one-hot column,web_traffic,0,web_traffic_0,0.020769494589270063,13
+adaboost,AdaBoost,transformed one-hot column,web_traffic,1,web_traffic_1,0.029673295209069146,6
+adaboost,AdaBoost,transformed one-hot column,Page_Rank,-1,Page_Rank_-1,0.002381485953023072,38
+adaboost,AdaBoost,transformed one-hot column,Page_Rank,1,Page_Rank_1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Google_Index,-1,Google_Index_-1,0.02206876594107495,12
+adaboost,AdaBoost,transformed one-hot column,Google_Index,1,Google_Index_1,0.0024644855726358005,37
+adaboost,AdaBoost,transformed one-hot column,Links_pointing_to_page,-1,Links_pointing_to_page_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Links_pointing_to_page,0,Links_pointing_to_page_0,0.012240760408657752,20
+adaboost,AdaBoost,transformed one-hot column,Links_pointing_to_page,1,Links_pointing_to_page_1,0.018283329356918187,16
+adaboost,AdaBoost,transformed one-hot column,Statistical_report,-1,Statistical_report_-1,0.0,41
+adaboost,AdaBoost,transformed one-hot column,Statistical_report,1,Statistical_report_1,0.0023026424483277965,40
+gradient_boosting,Gradient Boosting,transformed one-hot column,having_IP_Address,-1,having_IP_Address_-1,0.0007398228224482633,30
+gradient_boosting,Gradient Boosting,transformed one-hot column,having_IP_Address,1,having_IP_Address_1,0.0006884924024177219,31
+gradient_boosting,Gradient Boosting,transformed one-hot column,URL_Length,-1,URL_Length_-1,0.0001509276703566694,53
+gradient_boosting,Gradient Boosting,transformed one-hot column,URL_Length,0,URL_Length_0,0.00013113909618981366,55
+gradient_boosting,Gradient Boosting,transformed one-hot column,URL_Length,1,URL_Length_1,0.0011941569888606178,23
+gradient_boosting,Gradient Boosting,transformed one-hot column,Shortining_Service,-1,Shortining_Service_-1,0.00024180087753144844,48
+gradient_boosting,Gradient Boosting,transformed one-hot column,Shortining_Service,1,Shortining_Service_1,0.00030500723651118324,46
+gradient_boosting,Gradient Boosting,transformed one-hot column,having_At_Symbol,-1,having_At_Symbol_-1,2.46913217844487e-05,67
+gradient_boosting,Gradient Boosting,transformed one-hot column,having_At_Symbol,1,having_At_Symbol_1,6.581717732921125e-05,63
+gradient_boosting,Gradient Boosting,transformed one-hot column,double_slash_redirecting,-1,double_slash_redirecting_-1,0.000333154694407791,43
+gradient_boosting,Gradient Boosting,transformed one-hot column,double_slash_redirecting,1,double_slash_redirecting_1,0.00045175773608960556,37
+gradient_boosting,Gradient Boosting,transformed one-hot column,Prefix_Suffix,-1,Prefix_Suffix_-1,0.023855988350803534,5
+gradient_boosting,Gradient Boosting,transformed one-hot column,Prefix_Suffix,1,Prefix_Suffix_1,0.017235618634038132,6
+gradient_boosting,Gradient Boosting,transformed one-hot column,having_Sub_Domain,-1,having_Sub_Domain_-1,0.0008222895856163482,28
+gradient_boosting,Gradient Boosting,transformed one-hot column,having_Sub_Domain,0,having_Sub_Domain_0,0.0010195614279204133,24
+gradient_boosting,Gradient Boosting,transformed one-hot column,having_Sub_Domain,1,having_Sub_Domain_1,0.012534028785092993,8
+gradient_boosting,Gradient Boosting,transformed one-hot column,SSLfinal_State,-1,SSLfinal_State_-1,0.0002977915557346442,47
+gradient_boosting,Gradient Boosting,transformed one-hot column,SSLfinal_State,0,SSLfinal_State_0,0.0024717325863261256,13
+gradient_boosting,Gradient Boosting,transformed one-hot column,SSLfinal_State,1,SSLfinal_State_1,0.7070334816134707,1
+gradient_boosting,Gradient Boosting,transformed one-hot column,Domain_registeration_length,-1,Domain_registeration_length_-1,0.00019272281204013787,50
+gradient_boosting,Gradient Boosting,transformed one-hot column,Domain_registeration_length,1,Domain_registeration_length_1,0.0004920642225807947,35
+gradient_boosting,Gradient Boosting,transformed one-hot column,Favicon,-1,Favicon_-1,0.0003107066640148292,45
+gradient_boosting,Gradient Boosting,transformed one-hot column,Favicon,1,Favicon_1,0.00034940134416580593,41
+gradient_boosting,Gradient Boosting,transformed one-hot column,port,-1,port_-1,0.00010311989579554304,59
+gradient_boosting,Gradient Boosting,transformed one-hot column,port,1,port_1,0.00014079039831442386,54
+gradient_boosting,Gradient Boosting,transformed one-hot column,HTTPS_token,-1,HTTPS_token_-1,0.0006306532508894417,32
+gradient_boosting,Gradient Boosting,transformed one-hot column,HTTPS_token,1,HTTPS_token_1,0.0009816511968582225,25
+gradient_boosting,Gradient Boosting,transformed one-hot column,Request_URL,-1,Request_URL_-1,0.0015826300430045414,18
+gradient_boosting,Gradient Boosting,transformed one-hot column,Request_URL,1,Request_URL_1,0.0025128519213260102,12
+gradient_boosting,Gradient Boosting,transformed one-hot column,URL_of_Anchor,-1,URL_of_Anchor_-1,0.10948805767982163,2
+gradient_boosting,Gradient Boosting,transformed one-hot column,URL_of_Anchor,0,URL_of_Anchor_0,0.0036920377384099543,10
+gradient_boosting,Gradient Boosting,transformed one-hot column,URL_of_Anchor,1,URL_of_Anchor_1,0.013646564840484581,7
+gradient_boosting,Gradient Boosting,transformed one-hot column,Links_in_tags,-1,Links_in_tags_-1,0.026920268503625673,4
+gradient_boosting,Gradient Boosting,transformed one-hot column,Links_in_tags,0,Links_in_tags_0,0.0009623733713138415,27
+gradient_boosting,Gradient Boosting,transformed one-hot column,Links_in_tags,1,Links_in_tags_1,0.00045413817124708035,36
+gradient_boosting,Gradient Boosting,transformed one-hot column,SFH,-1,SFH_-1,0.004971823231736323,9
+gradient_boosting,Gradient Boosting,transformed one-hot column,SFH,0,SFH_0,5.742478007917607e-05,64
+gradient_boosting,Gradient Boosting,transformed one-hot column,SFH,1,SFH_1,0.00010914390181911158,57
+gradient_boosting,Gradient Boosting,transformed one-hot column,Submitting_to_email,-1,Submitting_to_email_-1,0.00021679668218862742,49
+gradient_boosting,Gradient Boosting,transformed one-hot column,Submitting_to_email,1,Submitting_to_email_1,0.0003243884454155069,44
+gradient_boosting,Gradient Boosting,transformed one-hot column,Abnormal_URL,-1,Abnormal_URL_-1,7.905434562481964e-05,62
+gradient_boosting,Gradient Boosting,transformed one-hot column,Abnormal_URL,1,Abnormal_URL_1,0.00018482234582905044,52
+gradient_boosting,Gradient Boosting,transformed one-hot column,Redirect,0,Redirect_0,0.00041730527400255543,38
+gradient_boosting,Gradient Boosting,transformed one-hot column,Redirect,1,Redirect_1,0.00018714451194144462,51
+gradient_boosting,Gradient Boosting,transformed one-hot column,on_mouseover,-1,on_mouseover_-1,2.3276161992417976e-05,68
+gradient_boosting,Gradient Boosting,transformed one-hot column,on_mouseover,1,on_mouseover_1,9.751921672256946e-05,60
+gradient_boosting,Gradient Boosting,transformed one-hot column,RightClick,-1,RightClick_-1,0.00040632263403174624,39
+gradient_boosting,Gradient Boosting,transformed one-hot column,RightClick,1,RightClick_1,8.27563543668719e-05,61
+gradient_boosting,Gradient Boosting,transformed one-hot column,popUpWidnow,-1,popUpWidnow_-1,0.00012069302636877543,56
+gradient_boosting,Gradient Boosting,transformed one-hot column,popUpWidnow,1,popUpWidnow_1,0.00010889245116242807,58
+gradient_boosting,Gradient Boosting,transformed one-hot column,Iframe,-1,Iframe_-1,0.00050724621979313,34
+gradient_boosting,Gradient Boosting,transformed one-hot column,Iframe,1,Iframe_1,0.00035608892359804837,40
+gradient_boosting,Gradient Boosting,transformed one-hot column,age_of_domain,-1,age_of_domain_-1,0.0008155710101212253,29
+gradient_boosting,Gradient Boosting,transformed one-hot column,age_of_domain,1,age_of_domain_1,0.0005193130390271524,33
+gradient_boosting,Gradient Boosting,transformed one-hot column,DNSRecord,-1,DNSRecord_-1,0.002162219041457918,17
+gradient_boosting,Gradient Boosting,transformed one-hot column,DNSRecord,1,DNSRecord_1,0.001354414483542313,21
+gradient_boosting,Gradient Boosting,transformed one-hot column,web_traffic,-1,web_traffic_-1,0.000344586724667817,42
+gradient_boosting,Gradient Boosting,transformed one-hot column,web_traffic,0,web_traffic_0,0.039253047676143495,3
+gradient_boosting,Gradient Boosting,transformed one-hot column,web_traffic,1,web_traffic_1,0.003001314643291985,11
+gradient_boosting,Gradient Boosting,transformed one-hot column,Page_Rank,-1,Page_Rank_-1,0.0009732482390556708,26
+gradient_boosting,Gradient Boosting,transformed one-hot column,Page_Rank,1,Page_Rank_1,0.0012361907224571532,22
+gradient_boosting,Gradient Boosting,transformed one-hot column,Google_Index,-1,Google_Index_-1,0.0014697614672657096,19
+gradient_boosting,Gradient Boosting,transformed one-hot column,Google_Index,1,Google_Index_1,0.0022253003126612475,16
+gradient_boosting,Gradient Boosting,transformed one-hot column,Links_pointing_to_page,-1,Links_pointing_to_page_-1,0.001459228378988607,20
+gradient_boosting,Gradient Boosting,transformed one-hot column,Links_pointing_to_page,0,Links_pointing_to_page_0,0.0023469157852198928,15
+gradient_boosting,Gradient Boosting,transformed one-hot column,Links_pointing_to_page,1,Links_pointing_to_page_1,0.0024578460610036085,14
+gradient_boosting,Gradient Boosting,transformed one-hot column,Statistical_report,-1,Statistical_report_-1,3.093682565038162e-05,66
+gradient_boosting,Gradient Boosting,transformed one-hot column,Statistical_report,1,Statistical_report_1,4.211446595091262e-05,65

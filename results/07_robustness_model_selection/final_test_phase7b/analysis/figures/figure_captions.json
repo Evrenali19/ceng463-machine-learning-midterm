@@ -1,0 +1,42 @@
+[
+  {
+    "figure": "fig_7b_confusion_matrices",
+    "files": [
+      "fig_7b_confusion_matrices.png",
+      "fig_7b_confusion_matrices.pdf"
+    ],
+    "caption": "Confusion matrices of the five frozen candidates on the test partition (one-time evaluation). Rows = true class, columns = predicted class. Values: evaluation/test_confusion_matrices.csv."
+  },
+  {
+    "figure": "fig_7b_roc_pr_curves",
+    "files": [
+      "fig_7b_roc_pr_curves.png",
+      "fig_7b_roc_pr_curves.pdf"
+    ],
+    "caption": "ROC and precision\u2013recall curves on P(Phishing) for the five frozen candidates (test partition). AP = average precision (step-wise). Values: evaluation/test_predictions.csv."
+  },
+  {
+    "figure": "fig_7b_cv_val_test_comparison",
+    "files": [
+      "fig_7b_cv_val_test_comparison.png",
+      "fig_7b_cv_val_test_comparison.pdf"
+    ],
+    "caption": "CV (mean \u00b1 SD over 5 folds of the training partition), validation and one-time test accuracy / Macro-F1 per candidate. Values: analysis/unified_cv_val_test_comparison.csv."
+  },
+  {
+    "figure": "fig_7b_rf_error_analysis",
+    "files": [
+      "fig_7b_rf_error_analysis.png",
+      "fig_7b_rf_error_analysis.pdf"
+    ],
+    "caption": "Random Forest (pre-test selected) error analysis. Left: test rows by predicted P(Phishing) and outcome (TP/FN/FP/TN; dotted line = 0.5). Right: error rate by minimum Hamming distance to the training rows, validation and test. Values: analysis/rf_errors_by_*.csv."
+  },
+  {
+    "figure": "fig_7b_rf_feature_error_rates",
+    "files": [
+      "fig_7b_rf_feature_error_rates.png",
+      "fig_7b_rf_feature_error_rates.pdf"
+    ],
+    "caption": "Random Forest: feature codes with the highest test FN rate (left) and FP rate (right), restricted to codes with at least 20 test rows of the true class; counts errors/rows and the phishing share of the code in the training partition. Observational, not causal. Values: analysis/rf_feature_value_error_rates.csv."
+  }
+]

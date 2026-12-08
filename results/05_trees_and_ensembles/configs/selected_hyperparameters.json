@@ -1,0 +1,101 @@
+{
+  "selection_rule": "highest mean 5-fold CV Macro-F1; ties (<1e-9) -> lower SD -> earlier grid order (D-017)",
+  "selected": {
+    "decision_tree": {
+      "config_id": "decision_tree|DecisionTreeClassifier|onehot_dense|criterion=gini,max_depth=10,min_samples_leaf=1,ccp_alpha=0.001",
+      "estimator": "DecisionTreeClassifier",
+      "params": {
+        "ccp_alpha": 0.001,
+        "criterion": "gini",
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      "cv_macro_f1_mean": 0.933322410495468,
+      "cv_macro_f1_sd": 0.007684069467311087,
+      "cv_accuracy_mean": 0.9341651089718337,
+      "cv_accuracy_sd": 0.007556575145855262,
+      "n_tied_on_mean": 2,
+      "selection_note": "2 configs tied on mean Macro-F1; tie broken by lower SD, then grid order"
+    },
+    "random_forest": {
+      "config_id": "random_forest|RandomForestClassifier|onehot_dense|n_estimators=100,max_depth=15,max_features=log2",
+      "estimator": "RandomForestClassifier",
+      "params": {
+        "max_depth": 15,
+        "max_features": "log2",
+        "n_estimators": 100
+      },
+      "cv_macro_f1_mean": 0.9539250912395545,
+      "cv_macro_f1_sd": 0.008042391112974822,
+      "cv_accuracy_mean": 0.9545994108440983,
+      "cv_accuracy_sd": 0.007902815879141852,
+      "n_tied_on_mean": 1,
+      "selection_note": "unique maximum of mean CV Macro-F1"
+    },
+    "adaboost": {
+      "config_id": "adaboost|AdaBoostClassifier|onehot_dense|n_estimators=400,learning_rate=1.0",
+      "estimator": "AdaBoostClassifier",
+      "params": {
+        "learning_rate": 1.0,
+        "n_estimators": 400
+      },
+      "cv_macro_f1_mean": 0.9358767022032926,
+      "cv_macro_f1_sd": 0.0069418635663662355,
+      "cv_accuracy_mean": 0.9368824786210233,
+      "cv_accuracy_sd": 0.006938413149255761,
+      "n_tied_on_mean": 1,
+      "selection_note": "unique maximum of mean CV Macro-F1"
+    },
+    "gradient_boosting": {
+      "config_id": "gradient_boosting|GradientBoostingClassifier|onehot_dense|n_estimators=400,learning_rate=0.1",
+      "estimator": "GradientBoostingClassifier",
+      "params": {
+        "learning_rate": 0.1,
+        "n_estimators": 400
+      },
+      "cv_macro_f1_mean": 0.956311483083196,
+      "cv_macro_f1_sd": 0.004644333807609164,
+      "cv_accuracy_mean": 0.9569287554222828,
+      "cv_accuracy_sd": 0.004610392878389538,
+      "n_tied_on_mean": 1,
+      "selection_note": "unique maximum of mean CV Macro-F1"
+    },
+    "knn_reference": {
+      "config_id": "knn_reference|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",
+      "estimator": "KNeighborsClassifier",
+      "params": {
+        "metric": "manhattan",
+        "n_neighbors": 21,
+        "weights": "distance"
+      },
+      "cv_macro_f1_mean": 0.9398853793739759,
+      "cv_macro_f1_sd": 0.004585958266376754,
+      "cv_accuracy_mean": 0.9408843767897276,
+      "cv_accuracy_sd": 0.004498679312602301,
+      "n_tied_on_mean": 1,
+      "selection_note": "unique maximum of mean CV Macro-F1"
+    }
+  },
+  "best_tree_based_by_cv": {
+    "family": "gradient_boosting",
+    "config_id": "gradient_boosting|GradientBoostingClassifier|onehot_dense|n_estimators=400,learning_rate=0.1",
+    "cv_macro_f1_mean": 0.956311483083196
+  },
+  "knn_reference": {
+    "family": "knn_reference",
+    "grid_order": 0,
+    "params": {
+      "n_neighbors": 21,
+      "weights": "distance",
+      "metric": "manhattan"
+    },
+    "estimator": "KNeighborsClassifier",
+    "representation": "onehot_dense",
+    "config_id": "knn_reference|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",
+    "phase4_config_id": "knn|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",
+    "retuned": false,
+    "cv_fold_metrics_equal_phase4": true
+  },
+  "frozen": true,
+  "selected_using": "training-partition CV only (validation and test not used)"
+}

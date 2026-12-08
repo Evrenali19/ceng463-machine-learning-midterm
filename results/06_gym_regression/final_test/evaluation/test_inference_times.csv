@@ -1,0 +1,7 @@
+family,predict_time_s,n_rows
+dummy,6.1166e-05,9304
+ols,0.00373004,9304
+ridge,0.00321058,9304
+lasso,0.0031625,9304
+decision_tree,0.000959917,9304
+random_forest,0.00806125,9304

@@ -1,0 +1,17 @@
+strategy,reference_partition,evaluated_partition,n_shared_groups,n_rows_reference_in_shared_groups,n_rows_evaluated_in_shared_groups,pct_rows_evaluated_with_vector_in_reference,n_rows_evaluated_exact_row_match_in_reference,n_rows_evaluated_label_conflict_only
+A_random,train,val,831,1838,1013,61.0609,1008,5
+A_random,train,test,857,1879,1028,61.965,1016,12
+A_random,val,test,320,406,413,24.8945,399,14
+A_random,ANY,ANY,1510,,5217,47.1913,,
+B_stratified,train,val,864,1949,1030,62.0856,1019,11
+B_stratified,train,test,853,1920,1015,61.1814,1006,9
+B_stratified,val,test,331,425,425,25.6178,409,16
+B_stratified,ANY,ANY,1542,,5291,47.8607,,
+C_group_stratified,train,val,0,0,0,0.0,0,0
+C_group_stratified,train,test,0,0,0,0.0,0,0
+C_group_stratified,val,test,0,0,0,0.0,0,0
+C_group_stratified,ANY,ANY,0,,0,0.0,,
+D_group_shuffle,train,val,0,0,0,0.0,0,0
+D_group_shuffle,train,test,0,0,0,0.0,0,0
+D_group_shuffle,val,test,0,0,0,0.0,0,0
+D_group_shuffle,ANY,ANY,0,,0,0.0,,

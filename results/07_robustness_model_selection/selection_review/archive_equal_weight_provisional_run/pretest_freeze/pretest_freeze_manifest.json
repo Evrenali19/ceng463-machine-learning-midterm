@@ -1,0 +1,523 @@
+{
+  "manifest_version": 1,
+  "generated_utc": "2026-12-03T16:57:41+00:00",
+  "generator": "python -m src.run_phase7a",
+  "status": "NOT APPROVED - Phase 7B must not run (approval missing; no model selected)",
+  "test_partition_accessed_in_phase7a": false,
+  "candidates": [
+    {
+      "key": "logistic_regression",
+      "name": "Logistic Regression",
+      "question": "Q2",
+      "config_id": "logistic_regression|LogisticRegression|onehot_sparse|C=0.1,class_weight=balanced",
+      "estimator": "LogisticRegression",
+      "selected_params": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "representation": "onehot_sparse",
+      "artifact": "results/04_classification/models/logistic_regression.joblib",
+      "artifact_sha256": "a4f0a96ade63bbf28be78021ebd0698f6d9f43e7dffa4018acbef6cd31060a5d",
+      "artifact_json_sha256": "ec344f485ccb16957cb01a7f522d6e6d606b2f0e20da48470b912a8897a4221d",
+      "preprocessing": {
+        "imputer": "SimpleImputer(strategy='most_frequent')",
+        "imputer_strategy": "most_frequent",
+        "imputer_missing_values": "NaN only (code 0 is a valid category)",
+        "imputer_statistics_train_mode": [
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "encoder": "OneHotEncoder(handle_unknown='ignore')",
+        "n_encoded_columns": 68,
+        "column_transformer_remainder": "drop",
+        "fitted_on": "training partition (7,731 rows)"
+      }
+    },
+    {
+      "key": "knn",
+      "name": "k-NN",
+      "question": "Q2",
+      "config_id": "knn|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",
+      "estimator": "KNeighborsClassifier",
+      "selected_params": {
+        "metric": "manhattan",
+        "n_neighbors": 21,
+        "weights": "distance"
+      },
+      "representation": "onehot_dense",
+      "artifact": "results/04_classification/models/knn.joblib",
+      "artifact_sha256": "34c359344d5c4f8688c0aeb65204891f7806ae24fa3a5eb88bc9ab19aef3669c",
+      "artifact_json_sha256": "b4d83fb0d3ea05ca2782d32c86942ddd4ae57075682775c0b9cc0a978a890a88",
+      "preprocessing": {
+        "imputer": "SimpleImputer(strategy='most_frequent')",
+        "imputer_strategy": "most_frequent",
+        "imputer_missing_values": "NaN only (code 0 is a valid category)",
+        "imputer_statistics_train_mode": [
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "encoder": "OneHotEncoder(handle_unknown='ignore', sparse_output=False)",
+        "n_encoded_columns": 68,
+        "column_transformer_remainder": "drop",
+        "fitted_on": "training partition (7,731 rows)"
+      }
+    },
+    {
+      "key": "decision_tree",
+      "name": "Decision Tree",
+      "question": "Q4",
+      "config_id": "decision_tree|DecisionTreeClassifier|onehot_dense|criterion=gini,max_depth=10,min_samples_leaf=1,ccp_alpha=0.001",
+      "estimator": "DecisionTreeClassifier",
+      "selected_params": {
+        "ccp_alpha": 0.001,
+        "criterion": "gini",
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      "representation": "onehot_dense",
+      "artifact": "results/05_trees_and_ensembles/models/decision_tree.joblib",
+      "artifact_sha256": "e21503beb4005b6a30301f22990d747dda08ef1eac9fbcc2919fc23c9989a864",
+      "artifact_json_sha256": "8f228df133a08f519ffceaed9e666a07feb99110a77b43aa7012ba671a47dfdd",
+      "preprocessing": {
+        "imputer": "SimpleImputer(strategy='most_frequent')",
+        "imputer_strategy": "most_frequent",
+        "imputer_missing_values": "NaN only (code 0 is a valid category)",
+        "imputer_statistics_train_mode": [
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "encoder": "OneHotEncoder(handle_unknown='ignore', sparse_output=False)",
+        "n_encoded_columns": 68,
+        "column_transformer_remainder": "drop",
+        "fitted_on": "training partition (7,731 rows)"
+      }
+    },
+    {
+      "key": "random_forest",
+      "name": "Random Forest",
+      "question": "Q4",
+      "config_id": "random_forest|RandomForestClassifier|onehot_dense|n_estimators=100,max_depth=15,max_features=log2",
+      "estimator": "RandomForestClassifier",
+      "selected_params": {
+        "max_depth": 15,
+        "max_features": "log2",
+        "n_estimators": 100
+      },
+      "representation": "onehot_dense",
+      "artifact": "results/05_trees_and_ensembles/models/random_forest.joblib",
+      "artifact_sha256": "a26f9251585ce7efa83446201137894386067d8075e0663fb207b19d38bd3d68",
+      "artifact_json_sha256": "087e5e4639ca768d51f1b3974e0930c40fcae1dac9c71df3cd871dff19a2cf84",
+      "preprocessing": {
+        "imputer": "SimpleImputer(strategy='most_frequent')",
+        "imputer_strategy": "most_frequent",
+        "imputer_missing_values": "NaN only (code 0 is a valid category)",
+        "imputer_statistics_train_mode": [
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "encoder": "OneHotEncoder(handle_unknown='ignore', sparse_output=False)",
+        "n_encoded_columns": 68,
+        "column_transformer_remainder": "drop",
+        "fitted_on": "training partition (7,731 rows)"
+      }
+    },
+    {
+      "key": "gradient_boosting",
+      "name": "Gradient Boosting",
+      "question": "Q4",
+      "config_id": "gradient_boosting|GradientBoostingClassifier|onehot_dense|n_estimators=400,learning_rate=0.1",
+      "estimator": "GradientBoostingClassifier",
+      "selected_params": {
+        "learning_rate": 0.1,
+        "n_estimators": 400
+      },
+      "representation": "onehot_dense",
+      "artifact": "results/05_trees_and_ensembles/models/gradient_boosting.joblib",
+      "artifact_sha256": "a06859f2b8a1834aba6665ebc403cf13c6c9239ade0dd13cbc9ed91b863705db",
+      "artifact_json_sha256": "4e861287113035468475e8058070b42081884686b8da905d830d07fad6baa6c1",
+      "preprocessing": {
+        "imputer": "SimpleImputer(strategy='most_frequent')",
+        "imputer_strategy": "most_frequent",
+        "imputer_missing_values": "NaN only (code 0 is a valid category)",
+        "imputer_statistics_train_mode": [
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "encoder": "OneHotEncoder(handle_unknown='ignore', sparse_output=False)",
+        "n_encoded_columns": 68,
+        "column_transformer_remainder": "drop",
+        "fitted_on": "training partition (7,731 rows)"
+      }
+    }
+  ],
+  "data_and_split_hashes": {
+    "data/processed/phishing_websites.csv": "685e9fbdbe08c8b23fdb82e06cf5e154a8516e93f7b07f8a67328f17f86d0d72",
+    "data/splits/primary_split_manifest.csv": "1bb1c1a7bd6517a9755c1c8039b5deed718c455e0c5ccc86fb2ae278d01a26f5",
+    "data/splits/split_config.json": "a8f6aac65ef81c90186300c7f35e6112bd241604f30afa565e018ee1b00b705a",
+    "data/splits/split_provenance.json": "d7a7b650b99085ba7c1b9943a7b485dfef9677f7847cd26ce555f1c86a5a8fe5"
+  },
+  "positive_label": -1,
+  "metric_definitions": {
+    "accuracy": "share of correctly classified rows",
+    "macro_f1": "unweighted mean of the F1 of class -1 (Phishing) and class 1 (Legitimate); sklearn f1_score(average='macro', labels=[-1, 1])",
+    "phishing_precision_recall_f1": "pos_label = -1 (src/evaluation/metrics.py)",
+    "roc_auc_average_precision": "on P(Phishing) = predict_proba column of class -1 (never by position)",
+    "confusion_matrix": "rows = true, columns = predicted, label order [-1, 1]"
+  },
+  "robustness_protocol": {
+    "scenario": "feature-extraction failure: predictor values replaced by NaN (missing completely at random over cells)",
+    "partition": "validation (1,660 rows, frozen Phase 2 assignment, original row order)",
+    "columns_corrupted": "the 30 original predictors only; target, row_id, group_id and split metadata are never in X",
+    "severities_fraction_of_predictor_cells": [
+      0.0,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "repetitions_per_nonzero_severity": 10,
+    "cells_per_mask": "exactly round(severity * n_rows * 30), chosen uniformly without replacement",
+    "seed_rule": "numpy.random.default_rng(7000 + 100 * severity_percent + repetition); repetition = 0..9",
+    "same_masks_for_all_models": true,
+    "category_0": "valid code; never treated as missing (imputer missing_values = NaN only)",
+    "missing_value_handling": "saved pipelines unchanged: training-fitted SimpleImputer(strategy='most_frequent') replaces NaN with the Train mode of that feature, then the training-fitted one-hot encoder",
+    "refitting": "none (verified: joblib.hash of each pipeline identical before and after; imputer statistics unchanged)",
+    "metrics": [
+      "macro_f1",
+      "accuracy",
+      "phishing_precision",
+      "phishing_recall",
+      "phishing_f1",
+      "legitimate_f1",
+      "roc_auc",
+      "average_precision"
+    ],
+    "summary": "mean and sample SD (ddof=1) over repetitions; change relative to clean validation",
+    "robustness_summary_formula": "RS_macro_f1 = (1/3) * sum over s in {0.05, 0.10, 0.20} of [mean_r MacroF1(s, r) - MacroF1(clean)]",
+    "auxiliary_summaries": [
+      "RS_accuracy (same formula with accuracy)",
+      "mean Macro-F1 over the three nonzero severities",
+      "retention = mean corrupted Macro-F1 / clean Macro-F1"
+    ],
+    "formula_fixed_before_computation": "D-041 (docs/experimental_decisions.md)"
+  },
+  "bootstrap_design": {
+    "comparison": "Gradient Boosting (A) minus Logistic Regression (B), validation partition",
+    "primary": {
+      "sampling_unit": "feature-vector group (group_id, frozen Phase 2 manifest)",
+      "n_resamples": 10000,
+      "seed": 42,
+      "interval": "95% percentile (numpy.percentile, linear interpolation)"
+    },
+    "secondary": {
+      "sampling_unit": "validation row",
+      "n_resamples": 10000,
+      "seed": 43,
+      "interval": "95% percentile (numpy.percentile, linear interpolation)"
+    }
+  },
+  "selection_criteria": [
+    "performance",
+    "robustness",
+    "interpretability",
+    "training_cost",
+    "inference_cost",
+    "implementation_complexity"
+  ],
+  "criteria_definitions": {
+    "performance": {
+      "weight": 0.166666666667,
+      "direction": "higher is better",
+      "sub_weights": {
+        "cv_macro_f1_mean": 0.25,
+        "cv_accuracy_mean": 0.25,
+        "val_macro_f1": 0.25,
+        "val_accuracy": 0.25,
+        "val_phishing_recall": 0.0
+      },
+      "note": "val_phishing_recall is supplementary (sub-weight 0 by default)"
+    },
+    "robustness": {
+      "weight": 0.166666666667,
+      "direction": "higher is better",
+      "metric": "RS_macro_f1",
+      "note": "mean Macro-F1 change over 5/10/20 % missingness (D-041); closer to 0 = smaller drop"
+    },
+    "interpretability": {
+      "weight": 0.166666666667,
+      "direction": "higher is better",
+      "type": "qualitative rubric 1-5"
+    },
+    "training_cost": {
+      "weight": 0.166666666667,
+      "direction": "lower is better",
+      "metric": "fit_time_s_median",
+      "transform": "log10"
+    },
+    "inference_cost": {
+      "weight": 0.166666666667,
+      "direction": "lower is better",
+      "metric": "predict_time_s_median",
+      "transform": "log10"
+    },
+    "implementation_complexity": {
+      "weight": 0.166666666665,
+      "direction": "higher rubric score is better (5 = simplest)",
+      "type": "qualitative rubric 1-5"
+    }
+  },
+  "criteria_weights": {
+    "performance": 0.166666666667,
+    "robustness": 0.166666666667,
+    "interpretability": 0.166666666667,
+    "training_cost": 0.166666666667,
+    "inference_cost": 0.166666666667,
+    "implementation_complexity": 0.166666666665
+  },
+  "normalization": "minmax",
+  "model_selection_formula": {
+    "score": "Score_m = sum over criteria c of w_c * n_{m,c}; w_c >= 0, sum_c w_c = 1",
+    "performance": "n_{m,performance} = sum_k v_k * n_{m,k} over k in performance sub-metrics; v_k >= 0, sum_k v_k = 1",
+    "minmax_benefit": "n = (x - min) / (max - min) over the candidates; if max == min: n = 1 for all",
+    "minmax_cost": "n = (max - x) / (max - min) over the candidates; if max == min: n = 1 for all",
+    "ratio_benefit": "n = x / max (all performance values are > 0)",
+    "ratio_robustness": "RS is a Macro-F1 change (usually <= 0), so ratio uses n = (1 + RS) / (1 + max RS)",
+    "ratio_cost": "n = min / x",
+    "time_transform": "log10 applied to times before minmax when transform = 'log10' (ratio uses raw times)",
+    "qualitative": "n = (score - 1) / 4 for rubric scores 1..5 (fixed scale, not data-dependent)",
+    "tie_break": "|score difference| < 1e-9 -> higher CV Macro-F1 -> lower median inference time -> candidate order"
+  },
+  "qualitative_scores": {
+    "interpretability": {
+      "logistic_regression": {
+        "score": 4,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "68 one-hot coefficients + intercept (all non-zero); rubric level 4 descriptor"
+      },
+      "knn": {
+        "score": 3,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "stores the 7,731 x 68 training matrix; a prediction = distance-weighted vote of 21 neighbours; level 3"
+      },
+      "decision_tree": {
+        "score": 4,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "one tree, depth 9, 24 leaves; level 4 descriptor"
+      },
+      "random_forest": {
+        "score": 2,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "100 trees, 43,393 leaves in total; level 2 descriptor"
+      },
+      "gradient_boosting": {
+        "score": 2,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "400 trees of depth <= 3, 3,198 leaves in total; level 2 descriptor"
+      }
+    },
+    "implementation_complexity": {
+      "logistic_regression": {
+        "score": 5,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "7 kB artifact; dot product at inference; level 5 descriptor"
+      },
+      "knn": {
+        "score": 4,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "4.3 MB artifact containing the training matrix; brute-force distance search at inference; level 4"
+      },
+      "decision_tree": {
+        "score": 5,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "11 kB artifact; one tree traversal at inference; level 5 descriptor"
+      },
+      "random_forest": {
+        "score": 3,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "7.0 MB artifact, 100 trees; level 3 descriptor"
+      },
+      "gradient_boosting": {
+        "score": 3,
+        "status": "PROVISIONAL (assistant, not approved)",
+        "facts_used": "0.5 MB artifact, 400 sequential trees; level 3 descriptor"
+      }
+    }
+  },
+  "tie_breaking_rule": [
+    "|score difference| < 1e-9",
+    "higher CV Macro-F1",
+    "lower median inference time",
+    "candidate order (LR, k-NN, DT, RF, GB)"
+  ],
+  "approval": {
+    "criteria_weights_approved": false,
+    "qualitative_scores_approved": false,
+    "normalization_and_rule_approved": false,
+    "approved_by": null,
+    "approved_date": null,
+    "notes": ""
+  },
+  "configuration_problems": [],
+  "pretest_selected_model": null,
+  "selection_status": "NOT SELECTED - student approval missing",
+  "file_hashes": {
+    "results/07_robustness_model_selection/model_selection/model_selection_config.json": "b7e4af85522b937f050aadfc2e9ab869a49371b338fe9576887edf2b81c8ee0e",
+    "results/07_robustness_model_selection/model_selection/model_selection_evidence.csv": "ec6b8cce01d98c122d7a9c1d6805df12862584a9777cb626f93d42c129144d04",
+    "results/07_robustness_model_selection/robustness/robustness_scores.csv": "ff1724ee72337074e60934b477542302ad4a5f345f060c3676e7e9097a174d05",
+    "results/07_robustness_model_selection/validation_comparison/integrated_model_comparison.csv": "8150a833b6cd5775363d7e456c0869a953f3a395b8539486cd774c870f5a8d64",
+    "results/07_robustness_model_selection/bootstrap/paired_bootstrap_summary.json": "5ae308735a5a12dd21d9e2c70efd3512407686a23e2f9e2d90392e906893b7b4"
+  },
+  "phase7b": {
+    "entry_point": "python -m src.run_phase7b --confirm-one-time-test-evaluation",
+    "output_dir": "results/07_robustness_model_selection/final_test_phase7b",
+    "environment_requirements": [
+      "same package versions as recorded in phase7a_provenance.json",
+      "default threading (no threadpool limits): k-NN predictions on exact distance ties depend on the OpenMP thread count (D-046)"
+    ],
+    "rules": [
+      "evaluate all five frozen candidates once on the untouched test partition",
+      "no refit, no retuning, no threshold change",
+      "the pre-test selected model above is reported as the selected model regardless of test ranking",
+      "refuses to run unless approval is complete and every hash above matches"
+    ]
+  }
+}

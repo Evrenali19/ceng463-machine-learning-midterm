@@ -1,0 +1,22 @@
+{
+  "family": "logistic_regression",
+  "config": {
+    "family": "logistic_regression",
+    "config_id": "logistic_regression|LogisticRegression|onehot_sparse|C=0.1,class_weight=balanced",
+    "grid_order": 3,
+    "estimator": "LogisticRegression",
+    "representation": "onehot_sparse",
+    "params": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    }
+  },
+  "fitted_on": "training partition (7,731 rows)",
+  "sklearn_version": "1.9.1",
+  "classes_": [
+    -1,
+    1
+  ],
+  "positive_label": -1,
+  "load": "joblib.load('logistic_regression.joblib')"
+}

@@ -1,0 +1,316 @@
+{
+  "generated_by": "python -m src.run_phase3",
+  "random_state": 42,
+  "target": {
+    "column": "Result",
+    "labels": {
+      "-1": "Phishing",
+      "1": "Legitimate"
+    },
+    "labels_provenance": "Supplied by the student in the Phase 2 prompt (2026-12-02), 'after a separate documentation review'. NOT independently verified by the assistant: neither 'Phishing Websites Features.docx' nor the UCI dataset page states the meaning of Result = -1 / 1 (Phase 1 finding).",
+    "positive_label_for_metrics": -1
+  },
+  "predictors": {
+    "categorical": [
+      "having_IP_Address",
+      "URL_Length",
+      "Shortining_Service",
+      "having_At_Symbol",
+      "double_slash_redirecting",
+      "Prefix_Suffix",
+      "having_Sub_Domain",
+      "SSLfinal_State",
+      "Domain_registeration_length",
+      "Favicon",
+      "port",
+      "HTTPS_token",
+      "Request_URL",
+      "URL_of_Anchor",
+      "Links_in_tags",
+      "SFH",
+      "Submitting_to_email",
+      "Abnormal_URL",
+      "Redirect",
+      "on_mouseover",
+      "RightClick",
+      "popUpWidnow",
+      "Iframe",
+      "age_of_domain",
+      "DNSRecord",
+      "web_traffic",
+      "Page_Rank",
+      "Google_Index",
+      "Links_pointing_to_page",
+      "Statistical_report"
+    ],
+    "numeric": [],
+    "never_predictors": [
+      "Result",
+      "row_id",
+      "group_id",
+      "group_index",
+      "group_size",
+      "group_is_conflicting",
+      "partition",
+      "cv_fold"
+    ],
+    "column_selection": "by name in ColumnTransformer; remainder='drop'"
+  },
+  "category_levels_source": "ARFF @attribute declarations (dataset schema, not estimated from rows)",
+  "category_levels": {
+    "having_IP_Address": [
+      -1,
+      1
+    ],
+    "URL_Length": [
+      -1,
+      0,
+      1
+    ],
+    "Shortining_Service": [
+      -1,
+      1
+    ],
+    "having_At_Symbol": [
+      -1,
+      1
+    ],
+    "double_slash_redirecting": [
+      -1,
+      1
+    ],
+    "Prefix_Suffix": [
+      -1,
+      1
+    ],
+    "having_Sub_Domain": [
+      -1,
+      0,
+      1
+    ],
+    "SSLfinal_State": [
+      -1,
+      0,
+      1
+    ],
+    "Domain_registeration_length": [
+      -1,
+      1
+    ],
+    "Favicon": [
+      -1,
+      1
+    ],
+    "port": [
+      -1,
+      1
+    ],
+    "HTTPS_token": [
+      -1,
+      1
+    ],
+    "Request_URL": [
+      -1,
+      1
+    ],
+    "URL_of_Anchor": [
+      -1,
+      0,
+      1
+    ],
+    "Links_in_tags": [
+      -1,
+      0,
+      1
+    ],
+    "SFH": [
+      -1,
+      0,
+      1
+    ],
+    "Submitting_to_email": [
+      -1,
+      1
+    ],
+    "Abnormal_URL": [
+      -1,
+      1
+    ],
+    "Redirect": [
+      0,
+      1
+    ],
+    "on_mouseover": [
+      -1,
+      1
+    ],
+    "RightClick": [
+      -1,
+      1
+    ],
+    "popUpWidnow": [
+      -1,
+      1
+    ],
+    "Iframe": [
+      -1,
+      1
+    ],
+    "age_of_domain": [
+      -1,
+      1
+    ],
+    "DNSRecord": [
+      -1,
+      1
+    ],
+    "web_traffic": [
+      -1,
+      0,
+      1
+    ],
+    "Page_Rank": [
+      -1,
+      1
+    ],
+    "Google_Index": [
+      -1,
+      1
+    ],
+    "Links_pointing_to_page": [
+      -1,
+      0,
+      1
+    ],
+    "Statistical_report": [
+      -1,
+      1
+    ]
+  },
+  "representations": {
+    "onehot": {
+      "steps": [
+        "SimpleImputer(missing_values=np.nan, strategy='most_frequent')",
+        "OneHotEncoder(categories='auto', handle_unknown='ignore', sparse_output=True|False, dtype=float64)"
+      ],
+      "n_output_columns": 68,
+      "unknown_category": "all-zero indicator block for that feature",
+      "drop": null,
+      "sparse_threshold": "1.0 if sparse else 0.0 (prevents silent densification)"
+    },
+    "ordinal": {
+      "steps": [
+        "SimpleImputer(missing_values=np.nan, strategy='most_frequent')",
+        "OrdinalEncoder(handle_unknown='use_encoded_value', unknown_value=3, dtype=int64)"
+      ],
+      "n_output_columns": 30,
+      "mapping": "codes sorted ascending -> 0..k-1",
+      "categorical_nb_min_categories": 4
+    },
+    "numeric_branch": {
+      "steps": [
+        "SimpleImputer(strategy='median')",
+        "StandardScaler()"
+      ],
+      "active": false,
+      "reason_inactive": "no verified continuous predictor in the dataset"
+    }
+  },
+  "zero_handling": "0 is a valid category (never a missing-value marker); imputers only treat NaN as missing",
+  "missing_values_in_data": 0,
+  "imputation_note": "imputers are present for robustness only; the data contain no missing values, so they are identity maps here",
+  "scaling_note": "No scaling for the 30 categorical features: their codes are nominal labels, not measurements; after one-hot every column is already 0/1; tree models are scale-invariant.",
+  "fit_boundary": "every learned step is inside an sklearn Pipeline; fitted on CV fit sets or the training partition only",
+  "model_family_preprocessing": {
+    "logistic_regression": {
+      "representation": "onehot",
+      "sparse": true,
+      "scaling_needed": false,
+      "notes": "Linear model on indicators: one weight per category, no ordering imposed on codes. All columns are 0/1, so scaling is unnecessary. L2 regularisation handles the collinearity of a full one-hot block."
+    },
+    "knn": {
+      "representation": "onehot",
+      "sparse": false,
+      "scaling_needed": false,
+      "notes": "Full one-hot (no dropped level): squared Euclidean distance = 2 x number of features that differ, i.e. proportional to Hamming distance on the 30 original codes. Every feature has equal weight. Dropping a level for binary features would halve their weight."
+    },
+    "multinomial_nb": {
+      "representation": "onehot",
+      "sparse": true,
+      "scaling_needed": false,
+      "notes": "Requires non-negative count-like inputs. Indicators are valid. Raw codes (-1) are NOT valid."
+    },
+    "bernoulli_nb": {
+      "representation": "onehot",
+      "sparse": true,
+      "scaling_needed": false,
+      "notes": "Models binary presence/absence. One-hot indicators are already 0/1 (keep binarize=0.0). With full one-hot, indicators of one feature are mutually exclusive, which violates the independence assumption more than usual."
+    },
+    "categorical_nb": {
+      "representation": "ordinal",
+      "sparse": false,
+      "scaling_needed": false,
+      "notes": "Requires non-negative integer category indices per feature. Use the 'ordinal' representation (codes -> 0..k-1). Raw codes (-1) must NOT be passed. Unknown categories -> index 3, so set CategoricalNB(min_categories=4)."
+    },
+    "decision_tree": {
+      "representation": "onehot",
+      "sparse": false,
+      "scaling_needed": false,
+      "notes": "Trees are invariant to monotone transforms, so no scaling. One-hot allows one-vs-rest splits on ternary features. 'ordinal' would allow only splits consistent with the code order (-1<0<1). Both are valid; one-hot is the main choice."
+    },
+    "random_forest": {
+      "representation": "onehot",
+      "sparse": false,
+      "scaling_needed": false,
+      "notes": "As decision tree. Note: max_features counts encoded columns (68), not original features (30)."
+    },
+    "adaboost": {
+      "representation": "onehot",
+      "sparse": false,
+      "scaling_needed": false,
+      "notes": "Tree-based weak learners: as decision tree."
+    },
+    "gradient_boosting": {
+      "representation": "onehot",
+      "sparse": false,
+      "scaling_needed": false,
+      "notes": "Tree-based: as decision tree. Dense input recommended (11,055 x 68 is small)."
+    },
+    "mlp": {
+      "representation": "onehot",
+      "sparse": false,
+      "scaling_needed": false,
+      "notes": "OPTIONAL future model. Inputs are already bounded 0/1. StandardScaler is optional, not required. If used, it must stay inside the pipeline."
+    }
+  },
+  "q1d_experiment": {
+    "partition": "train",
+    "cv": "frozen manifest column cv_fold (5 folds)",
+    "encoding": {
+      "representation": "onehot",
+      "sparse": true,
+      "categories": "auto"
+    },
+    "selector": "SelectKBest(chi2, k=10)",
+    "estimator": "LogisticRegression",
+    "estimator_params": {
+      "C": 1.0,
+      "l1_ratio": 0.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 42
+    },
+    "settings_fixed_before_first_run": true,
+    "decision_log": "docs/experimental_decisions.md D-011"
+  },
+  "input_provenance": {
+    "raw_files_unchanged": true,
+    "processed_csv_sha256": "685e9fbdbe08c8b23fdb82e06cf5e154a8516e93f7b07f8a67328f17f86d0d72",
+    "frozen_split_files_unchanged": true,
+    "split_outputs": {
+      "data/splits/primary_split_manifest.csv": "1bb1c1a7bd6517a9755c1c8039b5deed718c455e0c5ccc86fb2ae278d01a26f5",
+      "data/splits/strategy_comparison_assignments.csv": "3a41757b3119c747d1c4a984da3ff0359c9ad667f289b90c91af0b02c6c62a07",
+      "data/splits/split_config.json": "a8f6aac65ef81c90186300c7f35e6112bd241604f30afa565e018ee1b00b705a"
+    }
+  }
+}

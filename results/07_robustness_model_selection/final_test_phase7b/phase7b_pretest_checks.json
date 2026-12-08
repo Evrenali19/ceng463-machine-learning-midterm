@@ -1,0 +1,157 @@
+{
+  "generated_utc": "2026-12-05T20:10:33+00:00",
+  "manifest_sha256": "ed4de79a008b4e505a40c7018ff4afb33d60d8c3cca96bda052b69b72a95409d",
+  "test_data_read": false,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": 1,
+      "name": "all required student approvals recorded",
+      "passed": true,
+      "detail": {
+        "criteria_weights_approved": true,
+        "qualitative_scores_approved": true,
+        "normalization_and_rule_approved": true,
+        "approved_date": "2026-12-05"
+      }
+    },
+    {
+      "check": 2,
+      "name": "final selected model is Random Forest",
+      "passed": true,
+      "detail": {
+        "pretest_selected_model": "random_forest",
+        "top_of_ranking": "random_forest",
+        "score": 0.7123131498428935
+      }
+    },
+    {
+      "check": 3,
+      "name": "final selection manifest frozen",
+      "passed": true,
+      "detail": {
+        "manifest_sha256": "ed4de79a008b4e505a40c7018ff4afb33d60d8c3cca96bda052b69b72a95409d",
+        "status": "FROZEN AND APPROVED - Phase 7B may run once",
+        "selection_frozen_utc": "2026-12-05T20:06:49+00:00"
+      }
+    },
+    {
+      "check": 4,
+      "name": "five candidate configurations match the selected configurations (Phases 4/5)",
+      "passed": true,
+      "detail": {
+        "logistic_regression": {
+          "config_id": "logistic_regression|LogisticRegression|onehot_sparse|C=0.1,class_weight=balanced",
+          "params_match": true
+        },
+        "knn": {
+          "config_id": "knn|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",
+          "params_match": true
+        },
+        "decision_tree": {
+          "config_id": "decision_tree|DecisionTreeClassifier|onehot_dense|criterion=gini,max_depth=10,min_samples_leaf=1,ccp_alpha=0.001",
+          "params_match": true
+        },
+        "random_forest": {
+          "config_id": "random_forest|RandomForestClassifier|onehot_dense|n_estimators=100,max_depth=15,max_features=log2",
+          "params_match": true
+        },
+        "gradient_boosting": {
+          "config_id": "gradient_boosting|GradientBoostingClassifier|onehot_dense|n_estimators=400,learning_rate=0.1",
+          "params_match": true
+        }
+      }
+    },
+    {
+      "check": 5,
+      "name": "model artifact hashes match",
+      "passed": true,
+      "detail": {
+        "logistic_regression": "a4f0a96ade63bbf28be78021ebd0698f6d9f43e7dffa4018acbef6cd31060a5d",
+        "knn": "34c359344d5c4f8688c0aeb65204891f7806ae24fa3a5eb88bc9ab19aef3669c",
+        "decision_tree": "e21503beb4005b6a30301f22990d747dda08ef1eac9fbcc2919fc23c9989a864",
+        "random_forest": "a26f9251585ce7efa83446201137894386067d8075e0663fb207b19d38bd3d68",
+        "gradient_boosting": "a06859f2b8a1834aba6665ebc403cf13c6c9239ade0dd13cbc9ed91b863705db"
+      }
+    },
+    {
+      "check": 6,
+      "name": "Train / Validation / Test assignments unchanged",
+      "passed": true,
+      "detail": {
+        "partition_sizes": {
+          "train": 7731,
+          "test": 1664,
+          "val": 1660
+        },
+        "data_and_split_hashes_match": true
+      }
+    },
+    {
+      "check": 7,
+      "name": "test set never evaluated before",
+      "passed": true,
+      "detail": {
+        "final_test_dir_exists_with_content": false,
+        "allow_test_true_calls_outside_phase7b": []
+      }
+    },
+    {
+      "check": 8,
+      "name": "no test labels / predictions inspected during model selection",
+      "passed": true,
+      "detail": {
+        "recorded_test_access": {
+          "phase7a": false,
+          "selection_review": false,
+          "phase3_leakage_demo": "not accessed"
+        },
+        "note": "Phase 1 audited the full dataset descriptively before the split existed (no model, no selection)."
+      }
+    },
+    {
+      "check": 9,
+      "name": "positive class Result = -1 (Phishing)",
+      "passed": true,
+      "detail": {
+        "POSITIVE_LABEL": -1,
+        "manifest_positive_label": -1,
+        "classes_ == [-1, 1]": true
+      }
+    },
+    {
+      "check": 10,
+      "name": "evaluation uses the original frozen classification rule",
+      "passed": true,
+      "detail": {
+        "rule": "unchanged scikit-learn predict() of each saved pipeline (default decision rule, equivalent to P(Phishing) >= 0.5 up to tie handling); the same rule produced every saved validation prediction; the D-020 threshold t* = 0.45 is not used",
+        "predict_reproduces_saved_validation_predictions": {
+          "logistic_regression": true,
+          "knn": true,
+          "decision_tree": true,
+          "random_forest": true,
+          "gradient_boosting": true
+        }
+      }
+    },
+    {
+      "check": 11,
+      "name": "previous Phase 1-7A results unchanged",
+      "passed": true,
+      "detail": {
+        "phase1_6_and_data_files": 353,
+        "changed_vs_phase7a_record": [],
+        "phase7a_evidence_files_changed": []
+      }
+    },
+    {
+      "check": 12,
+      "name": "existing test suite passes",
+      "passed": true,
+      "detail": {
+        "returncode": 0,
+        "summary": "414 passed in 27.61s"
+      }
+    }
+  ]
+}

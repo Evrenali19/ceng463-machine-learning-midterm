@@ -1,0 +1,152 @@
+{
+  "decision_log": "docs/experimental_decisions.md D-022 - D-027 (selection rule D-017)",
+  "fixed_before_training": true,
+  "representation": {
+    "name": "onehot_dense",
+    "representation": "onehot",
+    "sparse": false,
+    "note": "68 indicator columns, OneHotEncoder(handle_unknown='ignore') fitted per fit set; max_features of the forest counts these 68 columns"
+  },
+  "n_configurations": {
+    "decision_tree": 400,
+    "random_forest": 100,
+    "adaboost": 20,
+    "gradient_boosting": 20,
+    "knn_reference": 1
+  },
+  "grids": {
+    "decision_tree": {
+      "criterion": [
+        "gini",
+        "entropy"
+      ],
+      "max_depth": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        15,
+        null
+      ],
+      "min_samples_leaf": [
+        1,
+        5,
+        10,
+        20
+      ],
+      "ccp_alpha": [
+        0.0,
+        0.0001,
+        0.0005,
+        0.001,
+        0.005
+      ]
+    },
+    "random_forest": {
+      "n_estimators": [
+        25,
+        50,
+        100,
+        200,
+        400
+      ],
+      "max_depth": [
+        5,
+        10,
+        15,
+        20,
+        null
+      ],
+      "max_features": [
+        "sqrt",
+        "log2",
+        0.5,
+        null
+      ]
+    },
+    "adaboost": {
+      "n_estimators": [
+        25,
+        50,
+        100,
+        200,
+        400
+      ],
+      "learning_rate": [
+        0.01,
+        0.1,
+        0.5,
+        1.0
+      ]
+    },
+    "gradient_boosting": {
+      "n_estimators": [
+        25,
+        50,
+        100,
+        200,
+        400
+      ],
+      "learning_rate": [
+        0.01,
+        0.1,
+        0.5,
+        1.0
+      ]
+    }
+  },
+  "grid_order": "itertools.product over the grid keys in the listed order (tie-break of D-017)",
+  "fixed_estimator_settings": {
+    "DecisionTreeClassifier": {
+      "random_state": 42
+    },
+    "RandomForestClassifier": {
+      "random_state": 42,
+      "bootstrap": true,
+      "n_jobs": 1
+    },
+    "AdaBoostClassifier": {
+      "random_state": 42
+    },
+    "GradientBoostingClassifier": {
+      "random_state": 42,
+      "loss": "log_loss",
+      "max_depth": 3,
+      "subsample": 1.0
+    },
+    "KNeighborsClassifier": {
+      "algorithm": "brute",
+      "n_jobs": 1
+    }
+  },
+  "adaboost_base_estimator": {
+    "class": "DecisionTreeClassifier",
+    "max_depth": 1
+  },
+  "knn_reference": {
+    "family": "knn_reference",
+    "grid_order": 0,
+    "params": {
+      "n_neighbors": 21,
+      "weights": "distance",
+      "metric": "manhattan"
+    },
+    "estimator": "KNeighborsClassifier",
+    "representation": "onehot_dense",
+    "config_id": "knn_reference|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",
+    "phase4_config_id": "knn|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan"
+  },
+  "selection": {
+    "primary_metric": "mean 5-fold CV Macro-F1",
+    "tie_break": [
+      "lower SD of fold Macro-F1 (if |diff| < 1e-9)",
+      "earlier grid order"
+    ],
+    "source": "D-017 (Phase 4), reused unchanged"
+  },
+  "criterion_note": "log_loss is the same Shannon criterion as entropy in sklearn; checked, not a grid value"
+}

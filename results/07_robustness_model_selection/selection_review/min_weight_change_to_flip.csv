@@ -1,0 +1,5 @@
+leader_at_approved_weights,challenger,score_gap_at_approved_weights,feasible,min_L1_weight_change,weight_moved,w_performance,w_robustness,w_interpretability,w_training_cost,w_inference_cost,w_implementation_complexity
+Random Forest,Gradient Boosting,0.0381705728399,True,0.107871278194,0.0539356390971,0.453935639097,0.246064360903,0.15,0,0.1,0.05
+Random Forest,Logistic Regression,0.122271669978,True,0.246777366166,0.123388683083,0.276611316917,0.25,0.273388683083,0.05,0.1,0.05
+Random Forest,Decision Tree,0.236179911322,True,0.392943735427,0.196471867713,0.203528132287,0.25,0.346471867713,0.05,0.1,0.05
+Random Forest,k-NN,0.491747401912,True,0.697920136994,0.348960068497,0.4,0,0.15,0.398960068497,0.00103993150284,0.05

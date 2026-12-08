@@ -1,0 +1,5 @@
+variant,max_abs_pred_diff_vs_saved,mean_abs_pred_diff_vs_saved,mae,rmse,r2,mae_saved,note,label
+Train rows in raw-file (row_id) order,0.0,0.0,16.910993564205498,22.114626027064993,-0.8190455119765634,16.910993564205498,identical to chronological order for Train rows,DIAGNOSTIC ONLY (row-order sensitivity of the frozen configuration)
+Train rows randomly permuted (numpy seed 1),8.185864510859819,0.4434439145770339,16.940858869544428,22.161770242913338,-0.8268095034216691,16.910993564205498,,DIAGNOSTIC ONLY (row-order sensitivity of the frozen configuration)
+Train rows randomly permuted (numpy seed 2),7.383054044275191,0.42238521435093895,16.84718466534519,22.07573355728636,-0.81265291353747,16.910993564205498,,DIAGNOSTIC ONLY (row-order sensitivity of the frozen configuration)
+Train rows randomly permuted (numpy seed 3),4.303355935802443,0.43187899511213196,16.870649412761995,22.091139515580814,-0.8151837829496096,16.910993564205498,,DIAGNOSTIC ONLY (row-order sensitivity of the frozen configuration)

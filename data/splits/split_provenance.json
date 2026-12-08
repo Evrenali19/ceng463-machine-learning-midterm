@@ -1,0 +1,27 @@
+{
+  "generated_utc": "2026-12-02T15:38:20+00:00",
+  "generator": "python -m src.protocol.run_phase2",
+  "source_csv": {
+    "path": "data/processed/phishing_websites.csv",
+    "sha256": "685e9fbdbe08c8b23fdb82e06cf5e154a8516e93f7b07f8a67328f17f86d0d72",
+    "rows": 11055
+  },
+  "outputs": {
+    "data/splits/primary_split_manifest.csv": "1bb1c1a7bd6517a9755c1c8039b5deed718c455e0c5ccc86fb2ae278d01a26f5",
+    "data/splits/strategy_comparison_assignments.csv": "3a41757b3119c747d1c4a984da3ff0359c9ad667f289b90c91af0b02c6c62a07",
+    "data/splits/split_config.json": "a8f6aac65ef81c90186300c7f35e6112bd241604f30afa565e018ee1b00b705a"
+  },
+  "partition_sizes": {
+    "train": 7731,
+    "test": 1664,
+    "val": 1660
+  },
+  "environment": {
+    "python": "3.12.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1"
+    }
+  }
+}

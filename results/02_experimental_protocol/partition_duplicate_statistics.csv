@@ -1,0 +1,17 @@
+strategy,partition,n_rows,n_groups,n_repeated_groups_within,n_rows_in_repeated_groups_within,n_exact_duplicate_rows_within_beyond_first,n_feature_vector_duplicate_rows_within_beyond_first,n_conflicting_groups_within,n_rows_in_conflicting_groups_within,n_minority_label_rows_in_within_conflicting_groups,n_globally_conflicting_groups_present,n_globally_conflicting_groups_split_across_partitions
+A_random,train,7737,4678,1729,4788,3009,3059,50,225,74,63,53
+A_random,val,1659,1428,191,422,226,231,5,14,5,35,35
+A_random,test,1659,1438,186,407,217,221,4,10,4,41,41
+A_random,ALL,11055,5785,2614,7884,5206,5270,64,357,114,64,54
+B_stratified,train,7737,4679,1731,4789,3010,3058,48,212,65,64,55
+B_stratified,val,1659,1451,170,378,201,208,7,17,7,42,42
+B_stratified,test,1659,1450,170,379,197,209,12,25,12,42,42
+B_stratified,ALL,11055,5785,2614,7884,5206,5270,64,357,114,64,55
+C_group_stratified,train,7731,4052,1828,5507,3636,3679,43,242,75,43,0
+C_group_stratified,val,1660,868,394,1186,780,792,12,68,21,12,0
+C_group_stratified,test,1664,865,392,1191,790,799,9,47,18,9,0
+C_group_stratified,ALL,11055,5785,2614,7884,5206,5270,64,357,114,64,0
+D_group_shuffle,train,7654,4049,1792,5397,3565,3605,40,225,77,40,0
+D_group_shuffle,val,1651,868,398,1181,771,783,12,63,17,12,0
+D_group_shuffle,test,1750,868,424,1306,870,882,12,69,20,12,0
+D_group_shuffle,ALL,11055,5785,2614,7884,5206,5270,64,357,114,64,0

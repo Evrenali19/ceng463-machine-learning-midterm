@@ -1,0 +1,207 @@
+{
+  "generated_utc": "2026-12-08T13:00:47+00:00",
+  "generator": "python -m src.run_phase9_audit --post",
+  "comparison_before_tests": {
+    "compared_files": 710,
+    "unexpected_changed": [],
+    "missing": [],
+    "expected_modified": [
+      "README.md",
+      "docs/llm_usage_log.md",
+      "src/run_phase9_audit.py"
+    ],
+    "new_files": [],
+    "unexpected_new": [],
+    "disposable_still_present": [],
+    "disposable_kept_by_dry_run": [
+      "results/06_gym_regression/.DS_Store"
+    ]
+  },
+  "comparison_after_tests": {
+    "compared_files": 710,
+    "unexpected_changed": [],
+    "missing": [],
+    "expected_modified": [
+      "README.md",
+      "docs/llm_usage_log.md",
+      "src/run_phase9_audit.py"
+    ],
+    "new_files": [],
+    "unexpected_new": [],
+    "disposable_still_present": [],
+    "disposable_kept_by_dry_run": [
+      "results/06_gym_regression/.DS_Store"
+    ]
+  },
+  "integrity_checks": [
+    {
+      "check": "UCI raw files (ARFF, DOCX, .old.arff) equal data/processed/provenance.json",
+      "passed": true,
+      "detail": "{\"phishing+websites/Training Dataset.arff\": true, \"phishing+websites/Phishing Websites Features.docx\": true, \"phishing+websites/.old.arff\": true}"
+    },
+    {
+      "check": "processed phishing CSV equals provenance",
+      "passed": true,
+      "detail": "{\"data/processed/phishing_websites.csv\": true}"
+    },
+    {
+      "check": "Gym raw CSV equals GYM_SHA256 in src/regression/data.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "classification partition sizes 7,731 / 1,660 / 1,664",
+      "passed": true,
+      "detail": "{\"train\": 7731, \"test\": 1664, \"val\": 1660}"
+    },
+    {
+      "check": "regression split manifest equals regression_split_provenance.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "regression partition sizes 43,555 / 9,325 / 9,304",
+      "passed": true,
+      "detail": "{\"train\": 43555, \"validation\": 9325, \"test\": 9304}"
+    },
+    {
+      "check": "Phase 7B: execution record COMPLETED, no failure record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: one-time outputs equal execution-record SHA-256 (9 files)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 7B: one-time outputs and records are read-only",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 7B: guard file EXECUTION_STARTED.json present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: manifest copy SHA-256 equals execution record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: selection frozen before test access",
+      "passed": true,
+      "detail": "{\"frozen\": \"2026-12-05T20:06:49+00:00\", \"started\": \"2026-12-05T20:10:41+00:00\"}"
+    },
+    {
+      "check": "Phase 7B: saved integrity report has no failed check",
+      "passed": true,
+      "detail": "17 checks"
+    },
+    {
+      "check": "Phase 8: execution record COMPLETED, no failure record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: one-time outputs equal execution-record SHA-256 (11 files)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 8: one-time outputs and records are read-only",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 8: guard file EXECUTION_STARTED.json present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: manifest copy SHA-256 equals execution record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: selection frozen before test access",
+      "passed": true,
+      "detail": "{\"frozen\": \"2026-12-06T07:16:58+00:00\", \"started\": \"2026-12-06T07:19:17+00:00\"}"
+    },
+    {
+      "check": "Phase 8: saved integrity report has no failed check",
+      "passed": true,
+      "detail": "18 checks"
+    },
+    {
+      "check": "Phase 7B: pretest_freeze manifest hash file equals manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: pretest_freeze manifest hash file equals manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: model artifacts equal frozen-manifest SHA-256 (5)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 8: model artifacts equal frozen-manifest SHA-256 (6)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Phase 7B: saved metrics recompute from saved predictions (Accuracy, Macro-F1, confusion)",
+      "passed": true,
+      "detail": "{\"decision_tree\": {\"acc\": 0.938702, \"macro_f1\": 0.93804, \"cm\": [695, 42, 60, 867]}, \"gradient_boosting\": {\"acc\": 0.962139, \"macro_f1\": 0.961726, \"cm\": [714, 23, 40, 887]}, \"knn\": {\"acc\": 0.946514, \"macro_f1\": 0.945888, \"cm\": [698, 39, 50, 877]}, \"logistic_regression\": {\"acc\": 0.952524, \"macro_f1\": 0.951968, \"cm\": [703, 34, 45, 882]}, \"random_forest\": {\"acc\": 0.962139, \"macro_f1\": 0.961623, \"cm\": [704, 33, 30, 897]}}"
+    },
+    {
+      "check": "Phase 7B: RF Accuracy ~0.9621, Macro-F1 ~0.9616, TP/FN/FP/TN = 704/33/30/897",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: GB Macro-F1 ~0.9617",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 7B: official selection Random Forest in metrics table",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: saved metrics recompute from saved predictions (MAE, RMSE, R2)",
+      "passed": true,
+      "detail": "{\"decision_tree\": {\"mae\": 12.861, \"rmse\": 18.6781, \"r2\": -0.711}, \"dummy\": {\"mae\": 18.6621, \"rmse\": 22.3375, \"r2\": -1.4471}, \"lasso\": {\"mae\": 15.3646, \"rmse\": 18.2329, \"r2\": -0.6304}, \"ols\": {\"mae\": 15.3567, \"rmse\": 18.2791, \"r2\": -0.6387}, \"random_forest\": {\"mae\": 12.3769, \"rmse\": 17.7866, \"r2\": -0.5515}, \"ridge\": {\"mae\": 15.2616, \"rmse\": 18.1894, \"r2\": -0.6226}}"
+    },
+    {
+      "check": "Phase 8: RF MAE ~12.38, RMSE ~17.79, R2 ~-0.552; Dummy MAE ~18.66",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Phase 8: official selection Random Forest in metrics table",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "integrity_failed": [],
+  "imports_failed": [],
+  "n_modules_imported": 90,
+  "allow_test_true_outside_entry_points": [],
+  "risky_module_level_calls": [],
+  "pytest_returncode": 0,
+  "pytest_summary": [
+    "435 passed in 30.48s"
+  ],
+  "cleanup": {
+    "paths": 17,
+    "files": 111,
+    "bytes": 2662643
+  }
+}

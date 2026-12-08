@@ -1,0 +1,43 @@
+check,result,detail
+"each model has 9,325 unique validation row IDs",PASS,
+row-ID sequence identical for all six models,PASS,
+row-ID sequence == manifest validation rows in chronological order,PASS,
+y_true in predictions == raw CSV number_people at the same row ID,PASS,
+'date' in predictions == raw CSV date at the same row ID,PASS,
+'local_date' == first 10 characters of raw date,PASS,
+dummy: saved model on independently built validation X reproduces saved y_pred,PASS,max |diff| = 0
+dummy: predictions are row-wise (shuffled rows give the same prediction per row),PASS,
+dummy: model input features == the 9 predictors (no target / IDs),PASS,timestamp hour day_of_week is_weekend is_holiday temperature is_start_of_semester is_during_semester month
+dummy: no target transformation (final step is not TransformedTargetRegressor),PASS,DummyRegressor
+dummy: a DataFrame with re-ordered columns cannot silently change predictions,PASS,re-ordered DataFrame columns: same predictions (columns matched by name)
+ols: saved model on independently built validation X reproduces saved y_pred,PASS,max |diff| = 0
+ols: predictions are row-wise (shuffled rows give the same prediction per row),PASS,
+ols: model input features == the 9 predictors (no target / IDs),PASS,timestamp hour day_of_week is_weekend is_holiday temperature is_start_of_semester is_during_semester month
+ols: no target transformation (final step is not TransformedTargetRegressor),PASS,LinearRegression
+ols: a DataFrame with re-ordered columns cannot silently change predictions,PASS,re-ordered DataFrame columns: same predictions (columns matched by name)
+ridge: saved model on independently built validation X reproduces saved y_pred,PASS,max |diff| = 0
+ridge: predictions are row-wise (shuffled rows give the same prediction per row),PASS,
+ridge: model input features == the 9 predictors (no target / IDs),PASS,timestamp hour day_of_week is_weekend is_holiday temperature is_start_of_semester is_during_semester month
+ridge: no target transformation (final step is not TransformedTargetRegressor),PASS,Ridge
+ridge: a DataFrame with re-ordered columns cannot silently change predictions,PASS,re-ordered DataFrame columns: same predictions (columns matched by name)
+lasso: saved model on independently built validation X reproduces saved y_pred,PASS,max |diff| = 0
+lasso: predictions are row-wise (shuffled rows give the same prediction per row),PASS,
+lasso: model input features == the 9 predictors (no target / IDs),PASS,timestamp hour day_of_week is_weekend is_holiday temperature is_start_of_semester is_during_semester month
+lasso: no target transformation (final step is not TransformedTargetRegressor),PASS,Lasso
+lasso: a DataFrame with re-ordered columns cannot silently change predictions,PASS,re-ordered DataFrame columns: same predictions (columns matched by name)
+decision_tree: saved model on independently built validation X reproduces saved y_pred,PASS,max |diff| = 0
+decision_tree: predictions are row-wise (shuffled rows give the same prediction per row),PASS,
+decision_tree: model input features == the 9 predictors (no target / IDs),PASS,timestamp hour day_of_week is_weekend is_holiday temperature is_start_of_semester is_during_semester month
+decision_tree: no target transformation (final step is not TransformedTargetRegressor),PASS,DecisionTreeRegressor
+decision_tree: a DataFrame with re-ordered columns cannot silently change predictions,PASS,re-ordered DataFrame columns: same predictions (columns matched by name)
+random_forest: saved model on independently built validation X reproduces saved y_pred,PASS,max |diff| = 0
+random_forest: predictions are row-wise (shuffled rows give the same prediction per row),PASS,
+random_forest: model input features == the 9 predictors (no target / IDs),PASS,timestamp hour day_of_week is_weekend is_holiday temperature is_start_of_semester is_during_semester month
+random_forest: no target transformation (final step is not TransformedTargetRegressor),PASS,RandomForestRegressor
+random_forest: a DataFrame with re-ordered columns cannot silently change predictions,PASS,re-ordered DataFrame columns: same predictions (columns matched by name)
+CV OOF predictions: y_true == raw target at row ID,PASS,
+CV OOF predictions: all row IDs in Train,PASS,
+large-residual table: y_true and 9 predictors == raw CSV at row ID,PASS,
+large-residual table: residual == y_true - y_pred,PASS,
+no test row ID in any saved prediction table,PASS,
+independent reconstruction uses the same validation rows,PASS,

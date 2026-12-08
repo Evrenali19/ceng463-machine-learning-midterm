@@ -1,0 +1,19 @@
+audit_item,value,source_artifact
+Dataset,"UCI Phishing Websites, ARFF relation 'phishing' (Training Dataset.arff)",dataset_audit.md §1-2
+Task / target,binary classification; target column 'Result' with codes -1 / 1,dataset_summary.json:target
+Class meaning,"-1 = Phishing, 1 = Legitimate: USER-SUPPLIED (Phase 2); not stated in the DOCX or on the UCI page",src/protocol/config.py:TARGET_LABELS_PROVENANCE
+Sample size,"11,055 rows x 30 features + target",dataset_summary.json:shape
+Class distribution,"-1: 4,898 (44.31%), 1: 6,157 (55.69%)",class_distribution.csv
+Feature types,"all 30 nominal codes: 8 x {-1, 0, 1}, 21 x {-1, 1}, 1 x {0, 1}",feature_profile.csv
+Missing values,0 missing cells; 0 non-integer raw tokens,missing_values.csv
+Anomalous values,0 values outside the declared ARFF domains,domain_violations.csv
+Exact duplicate rows,"5,206 rows beyond first occurrence (47.09%)",duplicate_summary.csv
+Unique feature vectors,"5,785",duplicate_summary.csv
+Conflicting-label vectors,64 vectors covering 357 rows,conflicting_label_groups.csv
+Near-constant feature,RightClick: most frequent code 1 = 95.69%,feature_profile.csv
+Rare levels (< 5%),"URL_Length, RightClick, Links_pointing_to_page; e.g. URL_Length code 0 = 135 rows (1.22%)",feature_profile.csv
+DOCX/ARFF code mismatches,"Request_URL, Redirect (3 DOCX outcomes, 2 codes)",documentation_consistency.csv
+"Predictors flagged for manual review (Phase 1: V >= 0.5 or a code with >= 100 rows all in one class; all rows, descriptive)",SSLfinal_State: Cramer's V = 0.7777; URL_of_Anchor: Cramer's V = 0.7346; Prefix_Suffix: Cramer's V = 0.3486,feature_target_association.csv
+Possible shared source with labels,Statistical_report (PhishTank statistics per DOCX; UCI: data mainly from PhishTank) - unverified,dataset_audit.md §9
+Highly redundant feature pairs (V >= 0.7),"12 pairs, max 0.9396",feature_pairwise_cramers_v.csv
+"Frozen split (Phase 2, primary C)","train: 7,731 rows; val: 1,660 rows; test: 1,664 rows",split_class_distributions.csv

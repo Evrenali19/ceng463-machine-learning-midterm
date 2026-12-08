@@ -1,0 +1,5 @@
+strategy,role,n_train,pct_train,dev_from_requested_pct_points_train,n_val,pct_val,dev_from_requested_pct_points_val,n_test,pct_test,dev_from_requested_pct_points_test,max_abs_class_dev_pct_points,n_groups_spanning_partitions,n_rows_in_spanning_groups,pct_rows_in_spanning_groups,pct_val_rows_vector_in_train,pct_test_rows_vector_in_train,n_test_rows_exact_row_in_train,n_test_rows_label_conflict_only_in_train
+A_random,comparison (Q1),7737,69.9864,-0.0136,1659,15.0068,0.0068,1659,15.0068,0.0068,1.6294,1510,5217,47.1913,61.0609,61.965,1016,12
+B_stratified,comparison (Q1),7737,69.9864,-0.0136,1659,15.0068,0.0068,1659,15.0068,0.0068,0.0019,1542,5291,47.8607,62.0856,61.1814,1006,9
+C_group_stratified,primary,7731,69.9322,-0.0678,1660,15.0158,0.0158,1664,15.052,0.052,0.0316,0,0,0.0,0.0,0.0,0,0
+D_group_shuffle,reference,7654,69.2356,-0.7644,1651,14.9344,-0.0656,1750,15.8299,0.8299,1.8481,0,0,0.0,0.0,0.0,0,0

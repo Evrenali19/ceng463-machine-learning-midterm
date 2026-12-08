@@ -1,0 +1,17 @@
+check,n_violations_or_rows,n_rows_checked
+timestamp == seconds since local midnight of 'date',0,62184
+hour == hour of local wall-clock time,0,62184
+month == month of local wall-clock time,0,62184
+day_of_week == weekday of local date (Monday = 0),0,62184
+"is_weekend == (day_of_week in {5, 6})",0,62184
+UTC offset is a valid America/Los_Angeles offset for the wall-clock time,0,62184
+wall-clock time falls in a DST-ambiguous hour (fall back),13,62184
+wall-clock time does not exist (spring forward gap),0,62184
+file order: UTC time decreases w.r.t. the previous row,1,62184
+is_start_of_semester = 1 while is_during_semester = 0,0,62184
+'is_holiday' not constant within a local date (number of dates),0,62184
+'is_start_of_semester' not constant within a local date (number of dates),0,62184
+'is_during_semester' not constant within a local date (number of dates),0,62184
+'is_weekend' not constant within a local date (number of dates),0,62184
+'day_of_week' not constant within a local date (number of dates),0,62184
+'month' not constant within a local date (number of dates),0,62184

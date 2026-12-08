@@ -1,0 +1,11 @@
+flag,first_date,last_date,n_dates_with_data,partitions
+is_start_of_semester,2015-08-26,2015-09-08,14,train
+is_start_of_semester,2016-01-17,2016-01-30,14,train
+is_start_of_semester,2016-08-24,2016-09-06,14,train
+is_start_of_semester,2017-01-17,2017-01-19,3,test
+is_during_semester,2015-08-26,2015-12-18,115,train
+is_during_semester,2016-01-17,2016-05-13,117,train
+is_during_semester,2016-08-24,2016-12-16,115,test train validation
+is_during_semester,2017-01-17,2017-03-18,27,test
+is_holiday,2017-01-02,2017-01-02,1,test
+is_holiday,2017-01-16,2017-01-16,1,test

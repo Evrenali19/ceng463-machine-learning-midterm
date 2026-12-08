@@ -1,0 +1,10 @@
+{
+  "family": "dummy",
+  "config_id": "dummy|none|strategy=mean",
+  "params": {
+    "strategy": "mean"
+  },
+  "representation": "none",
+  "fitted_on": "all training-partition rows (Phase 6)",
+  "sklearn_version": "1.9.1"
+}

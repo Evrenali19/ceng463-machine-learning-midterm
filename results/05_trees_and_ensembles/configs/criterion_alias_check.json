@@ -1,0 +1,37 @@
+{
+  "check": "DecisionTree criterion='entropy' vs 'log_loss' with the other selected DT parameters",
+  "selected_dt_params": {
+    "ccp_alpha": 0.001,
+    "criterion": "gini",
+    "max_depth": 10,
+    "min_samples_leaf": 1
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "identical_tree_structure": true,
+      "identical_heldout_predictions": true
+    },
+    {
+      "fold": 1,
+      "identical_tree_structure": true,
+      "identical_heldout_predictions": true
+    },
+    {
+      "fold": 2,
+      "identical_tree_structure": true,
+      "identical_heldout_predictions": true
+    },
+    {
+      "fold": 3,
+      "identical_tree_structure": true,
+      "identical_heldout_predictions": true
+    },
+    {
+      "fold": 4,
+      "identical_tree_structure": true,
+      "identical_heldout_predictions": true
+    }
+  ],
+  "all_identical": true
+}

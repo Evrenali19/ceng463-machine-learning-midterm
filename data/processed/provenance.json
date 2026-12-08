@@ -1,0 +1,72 @@
+{
+  "generated_utc": "2026-12-02T14:38:28+00:00",
+  "generator": "python -m src.data.convert",
+  "source_dataset": {
+    "name": "UCI Phishing Websites",
+    "url": "https://archive.ics.uci.edu/dataset/327/phishing+websites",
+    "doi": "10.24432/C51W2X",
+    "license": "CC BY 4.0 (as stated on the UCI page)"
+  },
+  "raw_files": {
+    "Training Dataset.arff": {
+      "path": "phishing+websites/Training Dataset.arff",
+      "bytes": 800920,
+      "sha256": "3bcf93b1612306537ee2737751f1bac185b2a77886ab376644c3bf0c7f7cb3e6",
+      "sha256_recorded_at_phase1_start": "3bcf93b1612306537ee2737751f1bac185b2a77886ab376644c3bf0c7f7cb3e6",
+      "unchanged": true
+    },
+    "Phishing Websites Features.docx": {
+      "path": "phishing+websites/Phishing Websites Features.docx",
+      "bytes": 38995,
+      "sha256": "f6f9326f45659a7b5ef947fa744cec2c379dbea17de56d34436312407faca43c",
+      "sha256_recorded_at_phase1_start": "f6f9326f45659a7b5ef947fa744cec2c379dbea17de56d34436312407faca43c",
+      "unchanged": true
+    },
+    ".old.arff": {
+      "path": "phishing+websites/.old.arff",
+      "bytes": 170897,
+      "sha256": "18841a0b7f3bd1e63e2897dca7ae7e75c6ed9ebcc1d9925cbbb3964754c19b51",
+      "sha256_recorded_at_phase1_start": "18841a0b7f3bd1e63e2897dca7ae7e75c6ed9ebcc1d9925cbbb3964754c19b51",
+      "unchanged": true
+    }
+  },
+  "processed_files": {
+    "phishing_websites.csv": {
+      "path": "data/processed/phishing_websites.csv",
+      "bytes": 789147,
+      "sha256": "685e9fbdbe08c8b23fdb82e06cf5e154a8516e93f7b07f8a67328f17f86d0d72",
+      "rows": 11055,
+      "columns": 31,
+      "encoding": "utf-8",
+      "index_column_written": false,
+      "line_terminator": "LF"
+    }
+  },
+  "arff_relation": "phishing",
+  "conversion": {
+    "transformations_applied": "none (faithful tabular conversion; row and column order preserved)",
+    "type_changes": "ARFF nominal attributes (scipy returns byte strings such as b'-1') are written as integer literals (-1, 0, 1). Every declared nominal label in the file is an integer literal, and CSV text tokens were verified to be identical to the raw ARFF text tokens, so the change is lossless. Note: these integers are category codes, not continuous measurements."
+  },
+  "verification_checks": {
+    "row_count_matches": true,
+    "column_count_matches": true,
+    "column_names_match_in_order": true,
+    "no_missing_values_in_csv": true,
+    "values_equal_scipy_loader": true,
+    "values_equal_raw_text_tokens": true,
+    "target_values_equal_raw_text_tokens": true
+  },
+  "environment": {
+    "python": "3.12.4",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "python-docx": "1.2.0",
+      "scikit-learn": "1.9.1",
+      "matplotlib": "3.11.2",
+      "pytest": "9.2.0"
+    }
+  }
+}

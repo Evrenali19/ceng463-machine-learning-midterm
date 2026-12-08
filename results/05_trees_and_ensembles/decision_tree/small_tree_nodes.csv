@@ -1,0 +1,14 @@
+node_id,is_leaf,left_child,right_child,split_column,split_feature,split_code,left_means,right_means,n_train_rows,impurity,p_phishing,majority_class
+0,False,1,6,SSLfinal_State_1,SSLfinal_State,1.0,SSLfinal_State != 1,SSLfinal_State == 1,7731,0.49350692417347697,0.4430216013452335,1
+1,False,2,5,URL_of_Anchor_-1,URL_of_Anchor,-1.0,URL_of_Anchor != -1,URL_of_Anchor == -1,3254,0.18372602921882542,0.8976644130301168,-1
+2,False,3,4,Links_in_tags_-1,Links_in_tags,-1.0,Links_in_tags != -1,Links_in_tags == -1,1166,0.4080582190067934,0.7144082332761578,-1
+3,True,-1,-1,,,,,,557,0.4994182092448324,0.5170556552962298,-1
+4,True,-1,-1,,,,,,609,0.18809267662673468,0.8949096880131363,-1
+5,True,-1,-1,,,,,,2088,0.0,1.0,-1
+6,False,7,10,URL_of_Anchor_-1,URL_of_Anchor,-1.0,URL_of_Anchor != -1,URL_of_Anchor == -1,4477,0.1998043358532322,0.11257538530265802,1
+7,False,8,9,web_traffic_0,web_traffic,0.0,web_traffic != 0,web_traffic == 0,4288,0.1479674925860437,0.0804570895522388,1
+8,True,-1,-1,,,,,,3539,0.06129160548335544,0.031647358010737495,1
+9,True,-1,-1,,,,,,749,0.42861955682788444,0.31108144192256343,1
+10,False,11,12,Prefix_Suffix_1,Prefix_Suffix,1.0,Prefix_Suffix != 1,Prefix_Suffix == 1,189,0.2670697908793147,0.8412698412698413,-1
+11,True,-1,-1,,,,,,174,0.1575505350772889,0.9137931034482759,-1
+12,True,-1,-1,,,,,,15,0.0,0.0,1

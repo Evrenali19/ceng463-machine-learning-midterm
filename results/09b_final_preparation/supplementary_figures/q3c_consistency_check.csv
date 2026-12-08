@@ -1,0 +1,4 @@
+config_id,metric,archived_phase6_validation,phase9b_refit_validation,abs_difference,agrees_within_1e-9
+"decision_tree|tree_raw|max_depth=8,min_samples_leaf=10,ccp_alpha=0.0",mae,16.881975094044734,16.881975094044734,0.0,True
+"decision_tree|tree_raw|max_depth=8,min_samples_leaf=10,ccp_alpha=0.0",rmse,21.93384723921559,21.93384723921559,0.0,True
+"decision_tree|tree_raw|max_depth=8,min_samples_leaf=10,ccp_alpha=0.0",r2,-0.7894270368041625,-0.7894270368041625,0.0,True

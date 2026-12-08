@@ -1,0 +1,6 @@
+key,model,labels_order,true_phishing_pred_phishing_TP,true_phishing_pred_legitimate_FN,true_legitimate_pred_phishing_FP,true_legitimate_pred_legitimate_TN
+logistic_regression,Logistic Regression,"[-1, 1]",703,34,45,882
+knn,k-NN,"[-1, 1]",698,39,50,877
+decision_tree,Decision Tree,"[-1, 1]",695,42,60,867
+random_forest,Random Forest,"[-1, 1]",704,33,30,897
+gradient_boosting,Gradient Boosting,"[-1, 1]",714,23,40,887

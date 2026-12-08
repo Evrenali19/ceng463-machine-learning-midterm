@@ -1,0 +1,54 @@
+{
+  "experiment": "Q1(d) demonstration 2: direct target-derived feature leakage",
+  "chronology": "Added after the student reviewed the first Q1(d) demonstration (global chi2 feature selection), whose measured difference was exactly zero. First demonstration unchanged.",
+  "added_after_first_demonstration": true,
+  "decision_log": "docs/experimental_decisions.md D-015 (settings fixed before the first run)",
+  "data": {
+    "partition": "train",
+    "n_rows": 7731,
+    "cv": "frozen manifest column cv_fold (5 folds)",
+    "validation_partition": "not accessed",
+    "test_partition": "not accessed"
+  },
+  "conditions": {
+    "valid": {
+      "label": "VALID BASELINE (features only)",
+      "inputs": "30 original features -> production build_preprocessor(onehot) fitted on fit rows (68 columns)",
+      "label_use": "fit-row labels for fitting the estimator; held-out labels for scoring only"
+    },
+    "invalid": {
+      "label": "DELIBERATELY INVALID \u2014 TARGET LEAKAGE",
+      "inputs": "same 68 columns + 1 appended column 'leaked_target_is_phishing' = (Result == -1).astype(int)",
+      "forbidden_label_use": "held-out labels are used to build the held-out predictor column",
+      "deployable": false
+    }
+  },
+  "encoding": {
+    "representation": "onehot",
+    "sparse": true,
+    "categories": "auto"
+  },
+  "feature_selection": null,
+  "feature_selection_note": "none in either condition, so the appended column is the only difference",
+  "estimator": "LogisticRegression",
+  "estimator_params": {
+    "C": 1.0,
+    "l1_ratio": 0.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "estimator_same_as_first_demonstration": true,
+  "positive_label_for_metrics": -1,
+  "random_state": 42,
+  "confusion_matrix_convention": "rows = true label, columns = predicted label; order [-1, 1]; -1 = Phishing (positive)",
+  "sd": "sample standard deviation over 5 folds (ddof = 1)",
+  "input_provenance": {
+    "processed_csv_sha256": "685e9fbdbe08c8b23fdb82e06cf5e154a8516e93f7b07f8a67328f17f86d0d72",
+    "split_outputs": {
+      "data/splits/primary_split_manifest.csv": "1bb1c1a7bd6517a9755c1c8039b5deed718c455e0c5ccc86fb2ae278d01a26f5",
+      "data/splits/strategy_comparison_assignments.csv": "3a41757b3119c747d1c4a984da3ff0359c9ad667f289b90c91af0b02c6c62a07",
+      "data/splits/split_config.json": "a8f6aac65ef81c90186300c7f35e6112bd241604f30afa565e018ee1b00b705a"
+    }
+  }
+}

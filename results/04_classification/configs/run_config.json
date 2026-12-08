@@ -1,0 +1,47 @@
+{
+  "generated_utc": "2026-12-02T20:54:11+00:00",
+  "generator": "python -m src.run_phase4",
+  "random_state": 42,
+  "positive_label": -1,
+  "partitions_used": {
+    "train": 7731,
+    "validation": 1660,
+    "test": "not accessed"
+  },
+  "cv": "frozen manifest column cv_fold (5 folds, StratifiedGroupKFold, seed 42)",
+  "n_configurations": 37,
+  "n_cv_fits": 185,
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "pytest": "9.2.0"
+  },
+  "environment": {
+    "python": "3.12.4",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "cpu_count": 10
+  },
+  "decision_log": [
+    "D-016",
+    "D-017",
+    "D-018",
+    "D-019",
+    "D-020"
+  ],
+  "input_provenance": {
+    "processed_csv_sha256": "685e9fbdbe08c8b23fdb82e06cf5e154a8516e93f7b07f8a67328f17f86d0d72",
+    "split_outputs": {
+      "data/splits/primary_split_manifest.csv": "1bb1c1a7bd6517a9755c1c8039b5deed718c455e0c5ccc86fb2ae278d01a26f5",
+      "data/splits/strategy_comparison_assignments.csv": "3a41757b3119c747d1c4a984da3ff0359c9ad667f289b90c91af0b02c6c62a07",
+      "data/splits/split_config.json": "a8f6aac65ef81c90186300c7f35e6112bd241604f30afa565e018ee1b00b705a"
+    }
+  },
+  "search_runtime_s": 9.420918832998723,
+  "total_runtime_s": 12.04058491718024
+}

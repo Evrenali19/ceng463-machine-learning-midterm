@@ -1,0 +1,105 @@
+{
+  "checks": [
+    {
+      "check": "execution record status COMPLETED",
+      "passed": true,
+      "detail": "COMPLETED"
+    },
+    {
+      "check": "one-time outputs unchanged since execution (SHA-256 vs execution record)",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "one-time outputs are read-only",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "final approved manifest copy equals the frozen pre-test manifest",
+      "passed": true,
+      "detail": "ed4de79a008b4e505a40c7018ff4afb33d60d8c3cca96bda052b69b72a95409d"
+    },
+    {
+      "check": "model selected before test access",
+      "passed": true,
+      "detail": {
+        "selection_frozen_utc": "2026-12-05T20:06:49+00:00",
+        "test_started_utc": "2026-12-05T20:10:41+00:00"
+      }
+    },
+    {
+      "check": "model artifacts unchanged (no refit / tuning after test access)",
+      "passed": true,
+      "detail": {
+        "logistic_regression": true,
+        "knn": true,
+        "decision_tree": true,
+        "random_forest": true,
+        "gradient_boosting": true
+      }
+    },
+    {
+      "check": "saved metrics equal metrics recomputed from saved predictions",
+      "passed": true,
+      "detail": {
+        "logistic_regression": 0.0,
+        "knn": 0.0,
+        "decision_tree": 0.0,
+        "random_forest": 0.0,
+        "gradient_boosting": 0.0
+      }
+    },
+    {
+      "check": "per-class metrics recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "confusion matrices consistent (TP+FN+FP+TN = 1,664)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "identical evaluation rows and labels for every candidate",
+      "passed": true,
+      "detail": 1664
+    },
+    {
+      "check": "evaluated rows = test partition of the frozen split manifest",
+      "passed": true,
+      "detail": "1664 test rows in manifest"
+    },
+    {
+      "check": "each candidate evaluated exactly once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no allow_test call outside src/run_phase7b.py (test labels never used for fitting)",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Phase 1-6 results and data files unchanged",
+      "passed": true,
+      "detail": 353
+    },
+    {
+      "check": "Phase 7A deterministic outputs unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "selection review outputs unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "one-time guard active (EXECUTION_STARTED.json present; run_phase7b refuses any further run)",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "failed": []
+}

@@ -1,0 +1,6 @@
+key,model,labels_order,true_-1_pred_-1,true_-1_pred_1,true_1_pred_-1,true_1_pred_1
+logistic_regression,Logistic Regression,"[-1, 1]",685,51,65,859
+knn,k-NN,"[-1, 1]",665,71,60,864
+decision_tree,Decision Tree,"[-1, 1]",682,54,71,853
+random_forest,Random Forest,"[-1, 1]",685,51,53,871
+gradient_boosting,Gradient Boosting,"[-1, 1]",695,41,49,875

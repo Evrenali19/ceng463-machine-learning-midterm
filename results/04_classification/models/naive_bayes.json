@@ -1,0 +1,21 @@
+{
+  "family": "naive_bayes",
+  "config": {
+    "family": "naive_bayes",
+    "config_id": "naive_bayes|MultinomialNB|onehot_sparse|alpha=0.01",
+    "grid_order": 4,
+    "estimator": "MultinomialNB",
+    "representation": "onehot_sparse",
+    "params": {
+      "alpha": 0.01
+    }
+  },
+  "fitted_on": "training partition (7,731 rows)",
+  "sklearn_version": "1.9.1",
+  "classes_": [
+    -1,
+    1
+  ],
+  "positive_label": -1,
+  "load": "joblib.load('naive_bayes.joblib')"
+}

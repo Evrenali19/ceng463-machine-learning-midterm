@@ -1,0 +1,24 @@
+{
+  "residual": "actual - predicted",
+  "metrics_module": "src/regression/final_test.py final_metrics (extends src/regression/metrics.py)",
+  "r2": "sklearn r2_score = 1 - SSE/SST (SST around the mean of the test targets)",
+  "rounding": "none",
+  "clipping": "none",
+  "target": "number_people unchanged",
+  "scikit_learn": "1.9.1",
+  "threads": [
+    {
+      "internal_api": "openmp",
+      "num_threads": 10
+    }
+  ],
+  "test_rows": 9304,
+  "test_row_id_min_max": [
+    52880,
+    62183
+  ],
+  "test_date_range": [
+    "2016-11-18",
+    "2017-03-18"
+  ]
+}

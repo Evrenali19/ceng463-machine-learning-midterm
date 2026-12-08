@@ -1,0 +1,333 @@
+{
+  "generated_utc": "2026-12-06T07:19:07+00:00",
+  "manifest_sha256": "a193dc4113780055d3cb4f715cec725eb715b4313d221384f0f0bcc470d1431f",
+  "test_data_read": false,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": 1,
+      "name": "selected regression model frozen (Random Forest)",
+      "passed": true,
+      "detail": {
+        "manifest_sha256": "a193dc4113780055d3cb4f715cec725eb715b4313d221384f0f0bcc470d1431f",
+        "selected": "random_forest",
+        "selection_frozen_utc": "2026-12-06T07:16:58+00:00"
+      }
+    },
+    {
+      "check": 2,
+      "name": "selection rule documented (D-032 primary metric; D-050; manifest)",
+      "passed": true,
+      "detail": {
+        "D-032_has_primary_metric": true,
+        "D-050_recorded": true
+      }
+    },
+    {
+      "check": 3,
+      "name": "all six model configurations unchanged",
+      "passed": true,
+      "detail": {
+        "selected_json_hash_eq_phase6_provenance": true,
+        "dummy": {
+          "config_id": "dummy|none|strategy=mean",
+          "selected_json_eq_model_json": true,
+          "comparison_csv_config_id": true,
+          "artifact_estimator_params_eq_D032_config": true,
+          "manifest_record_eq": true
+        },
+        "ols": {
+          "config_id": "ols|linear_onehot",
+          "selected_json_eq_model_json": true,
+          "comparison_csv_config_id": true,
+          "artifact_estimator_params_eq_D032_config": true,
+          "manifest_record_eq": true
+        },
+        "ridge": {
+          "config_id": "ridge|linear_onehot|alpha=1000",
+          "selected_json_eq_model_json": true,
+          "comparison_csv_config_id": true,
+          "artifact_estimator_params_eq_D032_config": true,
+          "manifest_record_eq": true
+        },
+        "lasso": {
+          "config_id": "lasso|linear_onehot|alpha=0.1",
+          "selected_json_eq_model_json": true,
+          "comparison_csv_config_id": true,
+          "artifact_estimator_params_eq_D032_config": true,
+          "manifest_record_eq": true
+        },
+        "decision_tree": {
+          "config_id": "decision_tree|tree_raw|max_depth=8,min_samples_leaf=10,ccp_alpha=0.0",
+          "selected_json_eq_model_json": true,
+          "comparison_csv_config_id": true,
+          "artifact_estimator_params_eq_D032_config": true,
+          "manifest_record_eq": true
+        },
+        "random_forest": {
+          "config_id": "random_forest|tree_raw|n_estimators=50,max_depth=10,min_samples_leaf=20",
+          "selected_json_eq_model_json": true,
+          "comparison_csv_config_id": true,
+          "artifact_estimator_params_eq_D032_config": true,
+          "manifest_record_eq": true
+        }
+      }
+    },
+    {
+      "check": 4,
+      "name": "preprocessing pipelines unchanged",
+      "passed": true,
+      "detail": {
+        "preprocessing_config_hash_eq_phase6_provenance": true,
+        "dummy": {
+          "steps_eq": true,
+          "params_eq": true
+        },
+        "ols": {
+          "steps_eq": true,
+          "params_eq": true
+        },
+        "ridge": {
+          "steps_eq": true,
+          "params_eq": true
+        },
+        "lasso": {
+          "steps_eq": true,
+          "params_eq": true
+        },
+        "decision_tree": {
+          "steps_eq": true,
+          "params_eq": true
+        },
+        "random_forest": {
+          "steps_eq": true,
+          "params_eq": true
+        }
+      }
+    },
+    {
+      "check": 5,
+      "name": "Train / Validation / Test match the frozen manifest",
+      "passed": true,
+      "detail": {
+        "sizes": {
+          "train": 43555,
+          "validation": 9325,
+          "test": 9304
+        },
+        "date_ranges": {
+          "test": [
+            "2016-11-18",
+            "2017-03-18"
+          ],
+          "train": [
+            "2015-08-14",
+            "2016-09-10"
+          ],
+          "validation": [
+            "2016-09-11",
+            "2016-11-17"
+          ]
+        },
+        "manifest_sha256": "1617b6fa40772277e025e4c0a226dbf74e113813d98109bffe8e913f82e56a19",
+        "manifest_hash_verified_against_split_provenance": true
+      }
+    },
+    {
+      "check": 6,
+      "name": "chronological order preserved",
+      "passed": true,
+      "detail": {
+        "chron_order_ranges": {
+          "test": [
+            "52880",
+            "62183"
+          ],
+          "train": [
+            "0",
+            "43554"
+          ],
+          "validation": [
+            "43555",
+            "52879"
+          ]
+        },
+        "each_date_in_one_partition": true
+      }
+    },
+    {
+      "check": 7,
+      "name": "no future information used in training (Train-only fit; CV folds fit on earlier rows)",
+      "passed": true,
+      "detail": {
+        "cv_fit_rows_precede_heldout_rows": true,
+        "predictors": [
+          "timestamp",
+          "hour",
+          "day_of_week",
+          "is_weekend",
+          "is_holiday",
+          "temperature",
+          "is_start_of_semester",
+          "is_during_semester",
+          "month"
+        ],
+        "target_or_date_in_predictors": false,
+        "dummy": {
+          "n_features_in_": 9,
+          "dummy_constant_eq_train_mean": true,
+          "train_resubstitution_mae_eq_saved": true
+        },
+        "ols": {
+          "n_features_in_": 9,
+          "preprocessing_equals_fresh_train_fit": true,
+          "train_resubstitution_mae_eq_saved": true
+        },
+        "ridge": {
+          "n_features_in_": 9,
+          "preprocessing_equals_fresh_train_fit": true,
+          "train_resubstitution_mae_eq_saved": true
+        },
+        "lasso": {
+          "n_features_in_": 9,
+          "preprocessing_equals_fresh_train_fit": true,
+          "train_resubstitution_mae_eq_saved": true
+        },
+        "decision_tree": {
+          "n_features_in_": 9,
+          "preprocessing_equals_fresh_train_fit": true,
+          "train_resubstitution_mae_eq_saved": true
+        },
+        "random_forest": {
+          "n_features_in_": 9,
+          "preprocessing_equals_fresh_train_fit": true,
+          "train_resubstitution_mae_eq_saved": true
+        }
+      }
+    },
+    {
+      "check": 8,
+      "name": "Phase 6 CV and Validation results reproduced",
+      "passed": true,
+      "detail": {
+        "dummy": {
+          "cv_oof_max_abs_diff": 0.0,
+          "cv_mae_recomputed": 20.09464279186567,
+          "cv_mae_saved": 20.09464279186567,
+          "val_pred_max_abs_diff": 0.0,
+          "val_rows_aligned": true,
+          "val_mae_recomputed": 14.915762931401947,
+          "val_mae_saved": 14.915762931401947
+        },
+        "ols": {
+          "cv_oof_max_abs_diff": 0.0,
+          "cv_mae_recomputed": 12.049246702046734,
+          "cv_mae_saved": 12.049246702046734,
+          "val_pred_max_abs_diff": 0.0,
+          "val_rows_aligned": true,
+          "val_mae_recomputed": 20.05881488246892,
+          "val_mae_saved": 20.05881488246892
+        },
+        "ridge": {
+          "cv_oof_max_abs_diff": 0.0,
+          "cv_mae_recomputed": 11.601892049187285,
+          "cv_mae_saved": 11.601892049187285,
+          "val_pred_max_abs_diff": 0.0,
+          "val_rows_aligned": true,
+          "val_mae_recomputed": 19.95922879719725,
+          "val_mae_saved": 19.95922879719725
+        },
+        "lasso": {
+          "cv_oof_max_abs_diff": 0.0,
+          "cv_mae_recomputed": 11.280650871918922,
+          "cv_mae_saved": 11.280650871918922,
+          "val_pred_max_abs_diff": 0.0,
+          "val_rows_aligned": true,
+          "val_mae_recomputed": 19.76420010458362,
+          "val_mae_saved": 19.76420010458362
+        },
+        "decision_tree": {
+          "cv_oof_max_abs_diff": 0.0,
+          "cv_mae_recomputed": 11.225162062520528,
+          "cv_mae_saved": 11.225162062520528,
+          "val_pred_max_abs_diff": 0.0,
+          "val_rows_aligned": true,
+          "val_mae_recomputed": 16.881975094044734,
+          "val_mae_saved": 16.881975094044734
+        },
+        "random_forest": {
+          "cv_oof_max_abs_diff": 2.842170943040401e-14,
+          "cv_mae_recomputed": 10.975322962630461,
+          "cv_mae_saved": 10.975322962630461,
+          "val_pred_max_abs_diff": 0.0,
+          "val_rows_aligned": true,
+          "val_mae_recomputed": 16.910993564205498,
+          "val_mae_saved": 16.910993564205498
+        }
+      }
+    },
+    {
+      "check": 9,
+      "name": "model artifact and dataset hashes verified",
+      "passed": true,
+      "detail": {
+        "artifact_sha256_eq_phase7a_record_and_manifest": {
+          "dummy": true,
+          "ols": true,
+          "ridge": true,
+          "lasso": true,
+          "decision_tree": true,
+          "random_forest": true
+        },
+        "gym_csv_sha256_eq_recorded": true,
+        "phase6_provenance_outputs_mismatching": [],
+        "manifest_file_hashes_mismatching": [],
+        "note": "Phase 6 provenance excluded the joblib files; their hashes were first recorded by Phase 7A (2026-12-03) and are reproduced functionally by check 8."
+      }
+    },
+    {
+      "check": 10,
+      "name": "independent audit findings preserved",
+      "passed": true,
+      "detail": {
+        "audit_outputs": 29,
+        "changed": [],
+        "audit_check_failure_counts": {
+          "row_alignment_checks.csv": 0,
+          "preprocessing_integrity_checks.csv": 0
+        }
+      }
+    },
+    {
+      "check": 11,
+      "name": "regression test partition never evaluated",
+      "passed": true,
+      "detail": {
+        "evaluation_started": false,
+        "allow_test_calls_outside_one_time_entry_points": [],
+        "audit_test_targets_read": false,
+        "audit_test_predictions_made": false,
+        "note": "The Phase 6A dataset audit (D-029) described ALL rows, including the later test period, before the split existed (descriptive tables only; no model, no selection), as in Phase 1. No test prediction or test metric exists."
+      }
+    },
+    {
+      "check": 12,
+      "name": "full automated test suite passes",
+      "passed": true,
+      "detail": {
+        "returncode": 0,
+        "summary": "429 passed, 6 skipped in 27.53s"
+      }
+    },
+    {
+      "check": 13,
+      "name": "classification Phase 7B outputs and Phase 1-7A evidence unchanged",
+      "passed": true,
+      "detail": {
+        "phase7b_outputs_changed": [],
+        "phase1_6_files_eq_phase7a_record": true,
+        "n_files": 353
+      }
+    }
+  ]
+}

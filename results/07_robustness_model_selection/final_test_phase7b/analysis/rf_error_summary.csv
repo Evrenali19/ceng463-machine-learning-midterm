@@ -1,0 +1,3 @@
+partition,n_rows,TP,FN,FP,TN,phishing_detected,phishing_missed_FN,legitimate_flagged_FP,phishing_precision,phishing_recall,legitimate_precision,legitimate_recall,error_rate
+validation,1660,685,51,53,871,685,51,53,0.9281842818,0.9307065217,0.9446854664,0.9426406926,0.06265060241
+test,1664,704,33,30,897,704,33,30,0.9591280654,0.9552238806,0.964516129,0.9676375405,0.03786057692

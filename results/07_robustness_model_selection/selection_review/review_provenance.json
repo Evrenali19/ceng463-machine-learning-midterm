@@ -1,0 +1,49 @@
+{
+  "generator": "python -m src.run_phase7a_review",
+  "prompt": "docs/prompts/phase7a_pretest_selection_review_prompt.md",
+  "decision_record": "D-047",
+  "test_partition_accessed": false,
+  "guard": "shared all-row loaders patched to raise during the run; no data rows are read at all",
+  "inputs_sha256": {
+    "results/07_robustness_model_selection/model_selection/model_selection_config.json": "38ae37e056c39818074571103ea3759b955354ab9b3c5335ae160237f9446cf2",
+    "results/07_robustness_model_selection/model_selection/model_selection_evidence.csv": "a0149821f12c7daf2861eb26f60efd23e2a635cc3ba825c71a29a77842385712",
+    "results/07_robustness_model_selection/model_selection/model_selection_scores.csv": "f6a75dcf1815f9cc5f50103ec10361911be1367bde56ed7dc03b96e4adcf9bc6",
+    "results/07_robustness_model_selection/pretest_freeze/pretest_freeze_manifest.json": "f1be3b8f152b3e877f9d80311ddcd583cd0db2e8e25f61c6ae40e0911ce4303c",
+    "results/07_robustness_model_selection/selection_review/archive_equal_weight_provisional_run/ARCHIVE_MANIFEST.json": "ac8456048b108bd281c162974325f3ca4df9b6f20933ce2582baa9d3ce932f01"
+  },
+  "checks": {
+    "approved_weights_sum": 1.0,
+    "qualitative_scores_marked_pending": true,
+    "scores_changed_by_review": [],
+    "candidate_list_unchanged": true,
+    "evidence_numeric_max_abs_diff_vs_equal_weight_run": 0.0,
+    "equal_weight_scores_recomputed_vs_archived_max_abs_diff": 0.0,
+    "approved_scores_recomputed_vs_stage_selection_max_abs_diff": 0.0,
+    "phase7a_evidence_files_checked": 26,
+    "phase7a_evidence_files_changed": [],
+    "archive_files_checked": 25,
+    "archive_files_changed": []
+  },
+  "protected_files_changed": [],
+  "deterministic_outputs": {
+    "results/07_robustness_model_selection/selection_review/approved_weights.json": "fcef15cf13ad14954adfd5dfc3ca58c621d462eb2ea4e9b21de2d635e3eeb108",
+    "results/07_robustness_model_selection/selection_review/criterion_contributions.csv": "49cf560286c91890905c1efee4766b84928a39d6b70f2ca7c0a6f5e576e1e79d",
+    "results/07_robustness_model_selection/selection_review/figures/figure_captions.json": "570e74821c9365117674eacbf79e905dfb811ba978f4e98762350d01704251a5",
+    "results/07_robustness_model_selection/selection_review/final_pretest_selection_review.md": "3c0b01acbb43456b3e670941ac8c0f72688d913e47e1004be2ab3d2165fdf109",
+    "results/07_robustness_model_selection/selection_review/local_dirichlet_summary.csv": "1a4751d3ffff7e85027b384b3407338c0ea8e2a048b98c4a2d483e5736ea0146",
+    "results/07_robustness_model_selection/selection_review/min_weight_change_to_flip.csv": "af76ce8832be24f08baa70ccec240f6a31afc7f57540ea6c911efee95f0e755c",
+    "results/07_robustness_model_selection/selection_review/pairwise_score_differences.csv": "77e13d526074205066cc0b3904131efea4f4955da998909097b44f84bb30746f",
+    "results/07_robustness_model_selection/selection_review/qualitative_min_changes_to_flip.csv": "31cc71d643b4446d546256f031049a1c29f8382b89745e818e170fc498a1106f",
+    "results/07_robustness_model_selection/selection_review/qualitative_pm1_by_number_changed.csv": "53e3bdee650fec42bb0f7e51dbe0436bd3e042fb68b7375bf41e3347ce976c48",
+    "results/07_robustness_model_selection/selection_review/qualitative_pm1_summary.csv": "ca81691869f1e214687e17c50da230e8829587c380d4b4717c26e238799aa21b",
+    "results/07_robustness_model_selection/selection_review/qualitative_score_review.csv": "7003d56bc42657935f054d55b80822ca644731c8a8c4372c73004bc89a2ba923",
+    "results/07_robustness_model_selection/selection_review/qualitative_score_sensitivity.csv": "18aa3f0d499d9b0a51a7592046050a4a95edea1c1ee2e7243c34cecbb47f512e",
+    "results/07_robustness_model_selection/selection_review/qualitative_scoring_justifications.md": "4b43abacb9829d5c95eec5c5bc9156da682d6439c4552cf9f07e80d80c485ad8",
+    "results/07_robustness_model_selection/selection_review/revised_model_ranking.csv": "52baed07736556713975317194a3229f45a7686a3b350d8ac04da28644995384",
+    "results/07_robustness_model_selection/selection_review/sensitivity_analysis_summary.csv": "e39046cdcf16f075caaac37c63809a5208c0905582d7e41a05ca785df94bf01a",
+    "results/07_robustness_model_selection/selection_review/sensitivity_weight_scenarios.csv": "99e961aa5245950208ff9368f412e79a0cf26de145531e16bb42bad546130bbe",
+    "results/07_robustness_model_selection/selection_review/worked_example_calculations.md": "ff7c8584ebf79597375400a034a0c30ca0a7a0931cede7de836bacb2bd8de971"
+  },
+  "note": "figures (.png/.pdf) excluded from the hashes; updated_pretest_manifest.json is run-dependent (it stores the SHA-256 of the frozen manifest, which carries a generation timestamp) and is excluded; the archive folder is checked against ARCHIVE_MANIFEST.json",
+  "problems": []
+}

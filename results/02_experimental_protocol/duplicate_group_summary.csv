@@ -1,0 +1,20 @@
+metric,value,pct,description
+n_rows,11055,,All original rows (all kept).
+n_feature_vector_groups,5785,,Distinct 30-feature vectors (target ignored).
+n_singleton_groups,3171,,Groups with exactly one row.
+n_repeated_groups,2614,,Groups with two or more rows.
+n_rows_in_repeated_groups,7884,71.3161,Rows affected by feature-vector duplication.
+max_group_size,25,,Largest group.
+mean_group_size,1.911,,Rows per group.
+median_group_size,1.0,,Rows per group.
+n_exact_duplicate_rows_beyond_first,5206,47.0918,Rows identical to an earlier row in all 31 columns (features AND target).
+n_feature_vector_duplicate_rows_beyond_first,5270,47.6707,Rows whose 30-feature vector equals an earlier row's (any target).
+difference_fv_minus_exact,64,,Rows repeating a feature vector but with the other label as its first occurrence.
+n_conflicting_groups,64,1.1063,Groups containing both Result = -1 and Result = 1 (pct = of groups).
+n_rows_in_conflicting_groups,357,3.2293,Rows affected by label conflicts.
+n_result_-1_rows_in_conflicting_groups,145,,Class composition.
+n_result_1_rows_in_conflicting_groups,212,,Class composition.
+n_conflicting_groups_majority_-1,17,,
+n_conflicting_groups_majority_1,34,,
+n_conflicting_groups_tied,13,,
+n_minority_label_rows_in_conflicting_groups,114,1.0312,Lower bound on rows that ANY deterministic function of the 30 features labels differently from Result.

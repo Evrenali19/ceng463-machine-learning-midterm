@@ -1,0 +1,10 @@
+{
+  "family": "lasso",
+  "config_id": "lasso|linear_onehot|alpha=0.1",
+  "params": {
+    "alpha": 0.1
+  },
+  "representation": "linear_onehot",
+  "fitted_on": "all training-partition rows (Phase 6)",
+  "sklearn_version": "1.9.1"
+}

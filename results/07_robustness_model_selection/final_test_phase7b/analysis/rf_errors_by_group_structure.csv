@@ -1,0 +1,7 @@
+partition,structure,n_rows,n_groups,n_errors,error_rate,FN,FP,min_unavoidable_errors_any_deterministic_classifier
+validation,"duplicate group, consistent labels",1118,382,44,0.03935599284,10,34,
+validation,singleton,474,474,27,0.05696202532,16,11,
+validation,conflicting-label group,68,12,33,0.4852941176,25,8,21
+test,"duplicate group, consistent labels",1144,383,21,0.01835664336,2,19,
+test,conflicting-label group,47,9,22,0.4680851064,16,6,18
+test,singleton,473,473,20,0.0422832981,15,5,

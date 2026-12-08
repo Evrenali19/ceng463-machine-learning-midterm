@@ -1,0 +1,21 @@
+{
+  "function": "sklearn.inspection.permutation_importance",
+  "estimator": "full fitted Pipeline (one-hot preprocessor + classifier), refitted on the training partition",
+  "data": "validation partition (1,660 rows), original 30 feature columns",
+  "permuted_unit": "one original feature column at a time (its one-hot block is permuted jointly)",
+  "scoring": {
+    "macro_f1": "f1_score(average='macro', labels=[-1, 1])",
+    "accuracy": "accuracy_score"
+  },
+  "importance": "baseline score - score after permutation (positive = score drops)",
+  "n_repeats": 30,
+  "random_state": 42,
+  "n_jobs": 1,
+  "used_for_tuning": false,
+  "grouped_pairs": {
+    "selection": "top 5 feature pairs by Cram\u00e9r's V on the training partition",
+    "routine": "own: identical row permutations (np.random.RandomState(42), 30 repeats) for the individual and the joint permutation"
+  },
+  "builtin": "feature_importances_ (impurity-based; training data); original-feature value = sum over its one-hot columns",
+  "sd": "standard deviation over repeats with ddof=0 (sklearn convention)"
+}

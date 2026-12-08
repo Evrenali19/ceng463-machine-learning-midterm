@@ -1,0 +1,17 @@
+family,model,true_label,true_name,predicted_label,predicted_name,count
+dummy,Dummy (most frequent),-1,Phishing (-1),-1,Phishing (-1),0
+dummy,Dummy (most frequent),-1,Phishing (-1),1,Legitimate (1),736
+dummy,Dummy (most frequent),1,Legitimate (1),-1,Phishing (-1),0
+dummy,Dummy (most frequent),1,Legitimate (1),1,Legitimate (1),924
+logistic_regression,Logistic Regression,-1,Phishing (-1),-1,Phishing (-1),685
+logistic_regression,Logistic Regression,-1,Phishing (-1),1,Legitimate (1),51
+logistic_regression,Logistic Regression,1,Legitimate (1),-1,Phishing (-1),65
+logistic_regression,Logistic Regression,1,Legitimate (1),1,Legitimate (1),859
+naive_bayes,Naive Bayes,-1,Phishing (-1),-1,Phishing (-1),660
+naive_bayes,Naive Bayes,-1,Phishing (-1),1,Legitimate (1),76
+naive_bayes,Naive Bayes,1,Legitimate (1),-1,Phishing (-1),59
+naive_bayes,Naive Bayes,1,Legitimate (1),1,Legitimate (1),865
+knn,k-Nearest Neighbours,-1,Phishing (-1),-1,Phishing (-1),665
+knn,k-Nearest Neighbours,-1,Phishing (-1),1,Legitimate (1),71
+knn,k-Nearest Neighbours,1,Legitimate (1),-1,Phishing (-1),60
+knn,k-Nearest Neighbours,1,Legitimate (1),1,Legitimate (1),864

@@ -1,0 +1,5 @@
+family,model,permutation_metric,spearman_rho_builtin_vs_permutation,spearman_p_value,n_features,top10_overlap,n_features_builtin_zero,n_features_permutation_within_2sd_of_zero
+decision_tree,Decision Tree,macro_f1,0.8896439249796141,4.8977383314585056e-11,30,9,17,20
+random_forest,Random Forest,macro_f1,0.7081201334816463,1.1996937907768616e-05,30,9,0,20
+adaboost,AdaBoost,macro_f1,0.8481070052142373,3.2828649876257965e-09,30,10,8,23
+gradient_boosting,Gradient Boosting,macro_f1,0.725027808676307,5.848754661830064e-06,30,8,0,10

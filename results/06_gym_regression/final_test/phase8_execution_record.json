@@ -1,0 +1,34 @@
+{
+  "status": "COMPLETED",
+  "started_utc": "2026-12-06T07:19:17+00:00",
+  "finished_utc": "2026-12-06T07:19:17+00:00",
+  "duration_s": 0.28772695804946125,
+  "generator": "python -m src.run_phase8 --confirm-one-time-test-evaluation",
+  "n_test_rows": 9304,
+  "models_evaluated_once": [
+    "dummy",
+    "ols",
+    "ridge",
+    "lasso",
+    "decision_tree",
+    "random_forest"
+  ],
+  "official_pretest_selected_model": "random_forest",
+  "selection_frozen_utc": "2026-12-06T07:16:58+00:00",
+  "manifest_sha256": "a193dc4113780055d3cb4f715cec725eb715b4313d221384f0f0bcc470d1431f",
+  "rule": "selection fixed before test access; not changed by test results; no refit / retuning",
+  "re_execution": "refused permanently (EXECUTION_STARTED.json exists; outputs read-only)",
+  "output_sha256": {
+    "results/06_gym_regression/final_test/EXECUTION_STARTED.json": "00841bd604d9b9a085dfc134119a5b199bbf3077a4275a9cf1fada8332bb82ed",
+    "results/06_gym_regression/final_test/evaluation/metric_configuration.json": "19ef24d2ff5e0e98dc501f39f12be044b7b371a6d66f8e911cbb74cacb9b6928",
+    "results/06_gym_regression/final_test/evaluation/test_inference_times.csv": "85bc2d859dcd8597894f0e28550ba99ebc35e9debb81db1823b5f3901400eba8",
+    "results/06_gym_regression/final_test/evaluation/test_metrics.csv": "868cd4be387d10e1afcef3c144b66dd16236732c712711d1f90873ae7b7c6714",
+    "results/06_gym_regression/final_test/evaluation/test_predictions.csv": "efbc4a680293b74f68bbaa36d0ee4ef933411e68984473082613c9fdebf8f01a",
+    "results/06_gym_regression/final_test/evaluation/test_rows.csv": "ab169f9c89544963f159962fc4ba32e8a34c6e876ab37d3b4977d7b105c239fa",
+    "results/06_gym_regression/final_test/final_regression_selection_manifest.json": "a193dc4113780055d3cb4f715cec725eb715b4313d221384f0f0bcc470d1431f",
+    "results/06_gym_regression/final_test/phase8_pretest_checks.json": "50984f02455470b00f43be53d5bd794babc34025884b29c0c483aa2fab705b31",
+    "results/06_gym_regression/final_test/pretest_freeze/final_regression_selection_manifest.json": "a193dc4113780055d3cb4f715cec725eb715b4313d221384f0f0bcc470d1431f",
+    "results/06_gym_regression/final_test/pretest_freeze/manifest_sha256.txt": "73cc609e6d431af299dd68ae4a493214bc9780ebf3d71ef1fcbead668e6cb852",
+    "results/06_gym_regression/final_test/pretest_freeze/phase8_pretest_checks.json": "50984f02455470b00f43be53d5bd794babc34025884b29c0c483aa2fab705b31"
+  }
+}

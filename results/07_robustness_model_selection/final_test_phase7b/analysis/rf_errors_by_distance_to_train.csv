@@ -1,0 +1,9 @@
+partition,min_hamming_to_train,n_rows,n_errors,error_rate,FN,FP
+validation,1,1153,77,0.06678230703,41,36
+validation,2,352,22,0.0625,7,15
+validation,3,106,2,0.01886792453,0,2
+validation,4+,49,3,0.0612244898,3,0
+test,1,1154,49,0.0424610052,26,23
+test,2,306,11,0.03594771242,4,7
+test,3,154,1,0.006493506494,1,0
+test,4+,50,2,0.04,2,0

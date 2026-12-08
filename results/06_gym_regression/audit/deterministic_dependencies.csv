@@ -1,0 +1,4 @@
+feature,determined_by,relation,n_rows_violating
+hour,timestamp,hour == floor(timestamp / 3600),0
+is_weekend,day_of_week,"is_weekend == 1 exactly when day_of_week in {5, 6}",0
+is_start_of_semester,is_during_semester,is_start_of_semester = 1 implies is_during_semester = 1,0

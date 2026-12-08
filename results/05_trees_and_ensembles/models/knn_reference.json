@@ -1,0 +1,23 @@
+{
+  "family": "knn_reference",
+  "config": {
+    "family": "knn_reference",
+    "config_id": "knn_reference|KNeighborsClassifier|onehot_dense|n_neighbors=21,weights=distance,metric=manhattan",
+    "grid_order": 0,
+    "estimator": "KNeighborsClassifier",
+    "representation": "onehot_dense",
+    "params": {
+      "metric": "manhattan",
+      "n_neighbors": 21,
+      "weights": "distance"
+    }
+  },
+  "fitted_on": "training partition (7,731 rows)",
+  "sklearn_version": "1.9.1",
+  "classes_": [
+    -1,
+    1
+  ],
+  "positive_label": -1,
+  "load": "joblib.load('knn_reference.joblib')"
+}

@@ -1,0 +1,4 @@
+# Store every file byte-for-byte (no end-of-line normalization).
+# The raw UCI ARFF files use CRLF line endings, and many files are SHA-256-recorded; any conversion would
+# change their bytes and break the integrity checks.
+* -text

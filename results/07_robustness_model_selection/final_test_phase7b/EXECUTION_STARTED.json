@@ -1,0 +1,7 @@
+{
+  "started_utc": "2026-12-05T20:10:41+00:00",
+  "command": "/Users/alievrenduman/Desktop/ML Take Home Midterm/src/run_phase7b.py --confirm-one-time-test-evaluation",
+  "manifest_sha256": "ed4de79a008b4e505a40c7018ff4afb33d60d8c3cca96bda052b69b72a95409d",
+  "pretest_selected_model": "random_forest",
+  "pid": 94287
+}

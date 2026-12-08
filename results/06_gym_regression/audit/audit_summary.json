@@ -1,0 +1,152 @@
+{
+  "source": {
+    "project_path": "data/raw/gym_crowdedness/data.csv",
+    "copied_on": "2026-12-03",
+    "copied_from": "~/Desktop/MachineLearningNotebooks-main/15-gym_crowdedness.csv",
+    "identical_local_copy": "~/Desktop/ml projects/gym_crowdedness/data/15-gym_crowdedness.csv",
+    "note": "The prompt expected the file at data/raw/gym_crowdedness/data.csv; it was not there. Two byte-identical local copies with the expected columns were found and one was copied (cp -p, made read-only). The upstream publisher, licence and collection method are NOT documented in the project and were not verified (student to confirm and cite).",
+    "sha256": "490412204d0d90c58036788adaaba1a16968dfab525fad3fefe78a18bc998ff4"
+  },
+  "shape": {
+    "rows": 62184,
+    "columns": 11,
+    "predictors_defined": [
+      "timestamp",
+      "hour",
+      "day_of_week",
+      "is_weekend",
+      "is_holiday",
+      "temperature",
+      "is_start_of_semester",
+      "is_during_semester",
+      "month"
+    ]
+  },
+  "target": {
+    "column": "number_people",
+    "n": 62184,
+    "dtype": "int64",
+    "all_integer_valued": true,
+    "n_distinct_values": 128,
+    "min": 0.0,
+    "max": 145.0,
+    "mean": 29.072542776276855,
+    "median": 28.0,
+    "sd": 22.68902564217393,
+    "skewness": 0.5651431416048127,
+    "quantiles": {
+      "q1": 0.0,
+      "q5": 0.0,
+      "q25": 9.0,
+      "q50": 28.0,
+      "q75": 43.0,
+      "q95": 71.0,
+      "q99": 89.0,
+      "q99.9": 109.0
+    },
+    "n_zero": 8775,
+    "pct_zero": 14.111346970281744,
+    "n_negative": 0
+  },
+  "missing_cells_total": 0,
+  "duplicates": {
+    "exact duplicate rows (all 11 columns, beyond first)": 0,
+    "duplicate 'date' strings (beyond first)": 0,
+    "duplicate observation instants in UTC (beyond first)": 0,
+    "duplicate local wall-clock times (beyond first)": 0,
+    "rows whose 9-predictor vector occurs more than once": 62,
+    "repeated 9-predictor vectors with more than one target value": 31
+  },
+  "time_range": {
+    "first_local": "2015-08-14 17:00:11-0700",
+    "last_local": "2017-03-18 19:22:51-0700",
+    "first_utc": "2015-08-15 00:00:11Z",
+    "last_utc": "2017-03-19 02:22:51Z",
+    "n_local_dates_with_data": 538,
+    "utc_offsets": {
+      "-07:00": 38874,
+      "-08:00": 23310
+    },
+    "timezone_inferred": "America/Los_Angeles",
+    "file_sorted_by_time": false,
+    "first_local_date_with_rows_in_hours_2_to_4": "2016-05-05"
+  },
+  "sampling_intervals_minutes": {
+    "q1": 9.113666666666667,
+    "q5": 10.0,
+    "q25": 10.016666666666667,
+    "q50": 10.033333333333333,
+    "q75": 10.083333333333334,
+    "q95": 19.95,
+    "q99": 20.666666666666668,
+    "n_intervals": 62183,
+    "mean_min": 13.479932886265807,
+    "min_min": 0.03333333333333333,
+    "max_min": 36031.183333333334,
+    "n_gaps_over_1h": 376,
+    "n_gaps_over_3h": 308,
+    "n_gaps_over_1day": 6
+  },
+  "temperature_updates": {
+    "n_value_changes_in_time_order": 10332,
+    "n_rows": 62184,
+    "median_rows_per_constant_run": 6.0,
+    "median_distinct_values_per_local_date": 19.0,
+    "n_distinct_values": 2599,
+    "min": 38.14,
+    "max": 87.17
+  },
+  "time_consistency_checks": {
+    "timestamp == seconds since local midnight of 'date'": 0,
+    "hour == hour of local wall-clock time": 0,
+    "month == month of local wall-clock time": 0,
+    "day_of_week == weekday of local date (Monday = 0)": 0,
+    "is_weekend == (day_of_week in {5, 6})": 0,
+    "UTC offset is a valid America/Los_Angeles offset for the wall-clock time": 0,
+    "wall-clock time falls in a DST-ambiguous hour (fall back)": 13,
+    "wall-clock time does not exist (spring forward gap)": 0,
+    "file order: UTC time decreases w.r.t. the previous row": 1,
+    "is_start_of_semester = 1 while is_during_semester = 0": 0,
+    "'is_holiday' not constant within a local date (number of dates)": 0,
+    "'is_start_of_semester' not constant within a local date (number of dates)": 0,
+    "'is_during_semester' not constant within a local date (number of dates)": 0,
+    "'is_weekend' not constant within a local date (number of dates)": 0,
+    "'day_of_week' not constant within a local date (number of dates)": 0,
+    "'month' not constant within a local date (number of dates)": 0
+  },
+  "high_correlation_predictor_pairs": [
+    {
+      "feature_a": "timestamp",
+      "feature_b": "hour",
+      "pearson_r": 0.9990774390158391
+    },
+    {
+      "feature_a": "day_of_week",
+      "feature_b": "is_weekend",
+      "pearson_r": 0.7913381969385702
+    }
+  ],
+  "is_holiday_flagged_dates": [
+    "2017-01-02",
+    "2017-01-16"
+  ],
+  "federal_holidays_with_data_not_flagged": 15,
+  "outliers": {
+    "> Q3 + 1.5 IQR (= 94) over all rows": 355,
+    "> Q3 + 3 IQR (= 145) over all rows": 0,
+    "|robust z| > 3.5 within the same hour (median / MAD per hour; hours with MAD 0 skipped)": 117,
+    "== 0 between 08:00 and 21:59 local time": 701,
+    "== 0 (all hours)": 8775,
+    "outside [Q1 - 1.5 IQR, Q3 + 1.5 IQR] = [44.08, 73.20]": 1727,
+    "dates with fewer than 20 rows": 4
+  },
+  "autocorrelation": {
+    "1 day(s)": 0.9234,
+    "2 day(s)": 0.8937,
+    "3 day(s)": 0.8594,
+    "7 day(s)": 0.742,
+    "14 day(s)": 0.5752,
+    "28 day(s)": 0.4125,
+    "1 observation": 0.9595
+  }
+}

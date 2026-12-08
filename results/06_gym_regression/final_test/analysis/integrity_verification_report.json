@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "check": "execution record status COMPLETED, no failure record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "one-time outputs unchanged since execution (SHA-256 vs execution record)",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "one-time outputs are read-only",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "manifest copy = frozen pre-test manifest = execution record",
+      "passed": true,
+      "detail": "a193dc4113780055d3cb4f715cec725eb715b4313d221384f0f0bcc470d1431f"
+    },
+    {
+      "check": "selection frozen before test access; official model Random Forest",
+      "passed": true,
+      "detail": {
+        "frozen": "2026-12-06T07:16:58+00:00",
+        "test_started": "2026-12-06T07:19:17+00:00"
+      }
+    },
+    {
+      "check": "model artifacts unchanged (no refit / retuning after test access)",
+      "passed": true,
+      "detail": {
+        "dummy": true,
+        "ols": true,
+        "ridge": true,
+        "lasso": true,
+        "decision_tree": true,
+        "random_forest": true
+      }
+    },
+    {
+      "check": "saved metrics equal metrics recomputed from saved predictions",
+      "passed": true,
+      "detail": {
+        "dummy": 4.058264835293812e-11,
+        "ols": 4.1444181420047244e-11,
+        "ridge": 5.000089231543825e-11,
+        "lasso": 5.000089231543825e-11,
+        "decision_tree": 4.5488945943361614e-11,
+        "random_forest": 5.021405513616628e-11
+      }
+    },
+    {
+      "check": "independent sklearn recomputation of MAE and R\u00b2",
+      "passed": true,
+      "detail": {
+        "dummy": 4.6530557185064936e-11,
+        "ols": 1.7467027824125125e-11,
+        "ridge": 9.373501974607734e-12,
+        "lasso": 3.402533810259456e-11,
+        "decision_tree": 8.726241951251268e-12,
+        "random_forest": 5.04648545174291e-11
+      }
+    },
+    {
+      "check": "evaluated rows = test partition of the frozen split manifest, chronological",
+      "passed": true,
+      "detail": 9304
+    },
+    {
+      "check": "every test row evaluated exactly once per model; identical rows for all six models",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "predictions aligned with the correct target values; residual = actual - predicted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "each model evaluated exactly once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no allow_test call outside the one-time entry points",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Phase 6 outputs unchanged (phase6_provenance)",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "independent audit outputs unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "classification Phase 7B one-time outputs unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Phase 1-6 files equal the Phase 7A record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "one-time guard active (EXECUTION_STARTED.json present)",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "failed": []
+}

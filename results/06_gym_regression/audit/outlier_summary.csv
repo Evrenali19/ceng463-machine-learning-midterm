@@ -1,0 +1,8 @@
+column,rule,n_rows
+number_people,> Q3 + 1.5 IQR (= 94) over all rows,355
+number_people,> Q3 + 3 IQR (= 145) over all rows,0
+number_people,|robust z| > 3.5 within the same hour (median / MAD per hour; hours with MAD 0 skipped),117
+number_people,== 0 between 08:00 and 21:59 local time,701
+number_people,== 0 (all hours),8775
+temperature,"outside [Q1 - 1.5 IQR, Q3 + 1.5 IQR] = [44.08, 73.20]",1727
+local dates,dates with fewer than 20 rows,4

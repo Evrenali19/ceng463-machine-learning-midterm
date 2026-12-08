@@ -1,0 +1,47 @@
+family,check,result,detail
+dummy,DummyRegressor constant == mean of Train targets,PASS,constant 33.119894; Train mean 33.119894; Train+Validation mean 31.382716
+ols,one-hot categories == Train levels (sorted),PASS,
+ols,"encoded column order == hour, day_of_week, month one-hot, timestamp, temperature, 4 flags",PASS,
+ols,scaler means == Train-only means of the encoded design (independent),PASS,max |diff| Train-only 0; vs Train+Validation means 666 (would be 0 if validation rows had been used)
+ols,scaler SDs == Train-only population SDs (constant column -> 1),PASS,
+ols,validation transform == independent transform with Train statistics,PASS,
+ols,validation rows: exactly one active level per one-hot block (no unseen levels),PASS,
+ridge,one-hot categories == Train levels (sorted),PASS,
+ridge,"encoded column order == hour, day_of_week, month one-hot, timestamp, temperature, 4 flags",PASS,
+ridge,scaler means == Train-only means of the encoded design (independent),PASS,max |diff| Train-only 0; vs Train+Validation means 666 (would be 0 if validation rows had been used)
+ridge,scaler SDs == Train-only population SDs (constant column -> 1),PASS,
+ridge,validation transform == independent transform with Train statistics,PASS,
+ridge,validation rows: exactly one active level per one-hot block (no unseen levels),PASS,
+lasso,one-hot categories == Train levels (sorted),PASS,
+lasso,"encoded column order == hour, day_of_week, month one-hot, timestamp, temperature, 4 flags",PASS,
+lasso,scaler means == Train-only means of the encoded design (independent),PASS,max |diff| Train-only 0; vs Train+Validation means 666 (would be 0 if validation rows had been used)
+lasso,scaler SDs == Train-only population SDs (constant column -> 1),PASS,
+lasso,validation transform == independent transform with Train statistics,PASS,
+lasso,validation rows: exactly one active level per one-hot block (no unseen levels),PASS,
+decision_tree,imputer medians == Train medians (independent),PASS,
+decision_tree,pre-processing output on validation == raw predictor values,PASS,
+random_forest,imputer medians == Train medians (independent),PASS,
+random_forest,pre-processing output on validation == raw predictor values,PASS,
+ridge,CV fold 0: independent refit with fold-only statistics reproduces saved OOF predictions,PASS,max |diff| = 3.55e-14
+dummy,CV fold 0: prediction == mean of the fold's fit rows,PASS,
+random_forest,CV fold 0: independent refit on fold fit rows reproduces saved OOF predictions,PASS,max |diff| = 2.13e-14
+all,CV fold 0: all fit rows precede all held-out rows (chron_order and local date),PASS,
+ridge,CV fold 1: independent refit with fold-only statistics reproduces saved OOF predictions,PASS,max |diff| = 2.84e-14
+dummy,CV fold 1: prediction == mean of the fold's fit rows,PASS,
+random_forest,CV fold 1: independent refit on fold fit rows reproduces saved OOF predictions,PASS,max |diff| = 2.84e-14
+all,CV fold 1: all fit rows precede all held-out rows (chron_order and local date),PASS,
+ridge,CV fold 2: independent refit with fold-only statistics reproduces saved OOF predictions,PASS,max |diff| = 2.84e-14
+dummy,CV fold 2: prediction == mean of the fold's fit rows,PASS,
+random_forest,CV fold 2: independent refit on fold fit rows reproduces saved OOF predictions,PASS,max |diff| = 1.42e-14
+all,CV fold 2: all fit rows precede all held-out rows (chron_order and local date),PASS,
+ridge,CV fold 3: independent refit with fold-only statistics reproduces saved OOF predictions,PASS,max |diff| = 2.84e-14
+dummy,CV fold 3: prediction == mean of the fold's fit rows,PASS,
+random_forest,CV fold 3: independent refit on fold fit rows reproduces saved OOF predictions,PASS,max |diff| = 2.13e-14
+all,CV fold 3: all fit rows precede all held-out rows (chron_order and local date),PASS,
+ridge,CV fold 4: independent refit with fold-only statistics reproduces saved OOF predictions,PASS,max |diff| = 2.84e-14
+dummy,CV fold 4: prediction == mean of the fold's fit rows,PASS,
+random_forest,CV fold 4: independent refit on fold fit rows reproduces saved OOF predictions,PASS,max |diff| = 2.84e-14
+all,CV fold 4: all fit rows precede all held-out rows (chron_order and local date),PASS,
+all,last Train observation precedes first Validation observation,PASS,
+all,"no predictor is derived from number_people (predictors are 9 raw CSV columns, unchanged)",PASS,
+all,no lagged / future-looking feature exists in any representation,PASS,"representations use only same-row values (calendar fields, time of day, temperature)"

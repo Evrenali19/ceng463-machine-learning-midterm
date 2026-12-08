@@ -1,0 +1,121 @@
+family,model,level,feature,importance,n_onehot_columns,max_single_column_share,rank_within_model
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),having_IP_Address,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),URL_Length,0.004215560305686745,3,1.0,10
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Shortining_Service,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),having_At_Symbol,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),double_slash_redirecting,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Prefix_Suffix,0.027677260608869166,2,0.8310896596501536,5
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),having_Sub_Domain,0.015466523086644412,3,1.0,6
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),SSLfinal_State,0.7421969313108714,3,1.0,1
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Domain_registeration_length,0.005089464081799414,2,1.0,8
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Favicon,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),port,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),HTTPS_token,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Request_URL,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),URL_of_Anchor,0.1200120663254643,3,0.8828511226739193,2
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Links_in_tags,0.02915803065295101,3,1.0,4
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),SFH,0.004036658408503143,3,1.0,11
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Submitting_to_email,0.002958411744887693,2,1.0,12
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Abnormal_URL,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Redirect,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),on_mouseover,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),RightClick,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),popUpWidnow,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Iframe,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),age_of_domain,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),DNSRecord,0.002569663852623302,2,1.0,13
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),web_traffic,0.030844570607763428,3,1.0,3
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Page_Rank,0.0,2,,14
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Google_Index,0.004501113585981814,2,1.0,9
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Links_pointing_to_page,0.011273745427954144,3,0.742708548739611,7
+decision_tree,Decision Tree,original feature (sum of its one-hot columns),Statistical_report,0.0,2,,14
+random_forest,Random Forest,original feature (sum of its one-hot columns),having_IP_Address,0.011328705659307589,2,0.5022099014885525,13
+random_forest,Random Forest,original feature (sum of its one-hot columns),URL_Length,0.007729922476889979,3,0.4822676503465378,16
+random_forest,Random Forest,original feature (sum of its one-hot columns),Shortining_Service,0.004911430343197409,2,0.5257183982138086,21
+random_forest,Random Forest,original feature (sum of its one-hot columns),having_At_Symbol,0.004929386915861755,2,0.5291364563000792,20
+random_forest,Random Forest,original feature (sum of its one-hot columns),double_slash_redirecting,0.003895500699961773,2,0.5308865144571718,27
+random_forest,Random Forest,original feature (sum of its one-hot columns),Prefix_Suffix,0.04655306012932677,2,0.5069875955955991,4
+random_forest,Random Forest,original feature (sum of its one-hot columns),having_Sub_Domain,0.04577624119773239,3,0.5223529738216732,5
+random_forest,Random Forest,original feature (sum of its one-hot columns),SSLfinal_State,0.35671703095501667,3,0.5714860937888069,1
+random_forest,Random Forest,original feature (sum of its one-hot columns),Domain_registeration_length,0.01648678067906448,2,0.5823265296463981,9
+random_forest,Random Forest,original feature (sum of its one-hot columns),Favicon,0.004937616229514882,2,0.5357826113032202,19
+random_forest,Random Forest,original feature (sum of its one-hot columns),port,0.003068488953572346,2,0.5034317564283639,28
+random_forest,Random Forest,original feature (sum of its one-hot columns),HTTPS_token,0.0056430133800421944,2,0.5268827454866366,17
+random_forest,Random Forest,original feature (sum of its one-hot columns),Request_URL,0.018985108532688675,2,0.5398999940341849,8
+random_forest,Random Forest,original feature (sum of its one-hot columns),URL_of_Anchor,0.25495501126439263,3,0.7346885799555617,2
+random_forest,Random Forest,original feature (sum of its one-hot columns),Links_in_tags,0.03694522398536911,3,0.5942595143575299,6
+random_forest,Random Forest,original feature (sum of its one-hot columns),SFH,0.021165377605835207,3,0.5793231923105493,7
+random_forest,Random Forest,original feature (sum of its one-hot columns),Submitting_to_email,0.004982228388467793,2,0.539700438297809,18
+random_forest,Random Forest,original feature (sum of its one-hot columns),Abnormal_URL,0.003934594119964878,2,0.5067815306083512,26
+random_forest,Random Forest,original feature (sum of its one-hot columns),Redirect,0.004600404540847542,2,0.5044910079811189,24
+random_forest,Random Forest,original feature (sum of its one-hot columns),on_mouseover,0.004275413109152625,2,0.5065298804279394,25
+random_forest,Random Forest,original feature (sum of its one-hot columns),RightClick,0.001391727137394912,2,0.5123866264065143,30
+random_forest,Random Forest,original feature (sum of its one-hot columns),popUpWidnow,0.004845184006702131,2,0.5168251357608656,22
+random_forest,Random Forest,original feature (sum of its one-hot columns),Iframe,0.002922748957157042,2,0.5574080299888776,29
+random_forest,Random Forest,original feature (sum of its one-hot columns),age_of_domain,0.013242086915340566,2,0.5150469301391799,11
+random_forest,Random Forest,original feature (sum of its one-hot columns),DNSRecord,0.010683329747233513,2,0.5074449386216552,14
+random_forest,Random Forest,original feature (sum of its one-hot columns),web_traffic,0.06186106263866484,3,0.48777791463970227,3
+random_forest,Random Forest,original feature (sum of its one-hot columns),Page_Rank,0.010250668942403951,2,0.5434550130275679,15
+random_forest,Random Forest,original feature (sum of its one-hot columns),Google_Index,0.011767295350879406,2,0.507795393674894,12
+random_forest,Random Forest,original feature (sum of its one-hot columns),Links_pointing_to_page,0.016382700022237233,3,0.429058892047392,10
+random_forest,Random Forest,original feature (sum of its one-hot columns),Statistical_report,0.004832657115779821,2,0.5129937832877559,23
+adaboost,AdaBoost,original feature (sum of its one-hot columns),having_IP_Address,0.028386281761513324,2,0.7911763955579035,9
+adaboost,AdaBoost,original feature (sum of its one-hot columns),URL_Length,0.0,3,,23
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Shortining_Service,0.018940792314001295,2,0.5594849851456589,12
+adaboost,AdaBoost,original feature (sum of its one-hot columns),having_At_Symbol,0.010507436591036177,2,0.5949388066313606,16
+adaboost,AdaBoost,original feature (sum of its one-hot columns),double_slash_redirecting,0.0,2,,23
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Prefix_Suffix,0.32857913526703697,2,0.6439894379191544,1
+adaboost,AdaBoost,original feature (sum of its one-hot columns),having_Sub_Domain,0.028167831536345483,3,1.0,10
+adaboost,AdaBoost,original feature (sum of its one-hot columns),SSLfinal_State,0.12005788002576734,3,0.722619313668332,3
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Domain_registeration_length,0.004915864952275471,2,1.0,18
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Favicon,0.008480659921084772,2,0.5810189978087952,17
+adaboost,AdaBoost,original feature (sum of its one-hot columns),port,0.0,2,,23
+adaboost,AdaBoost,original feature (sum of its one-hot columns),HTTPS_token,0.014166243825026858,2,1.0,14
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Request_URL,0.014229540402135483,2,1.0,13
+adaboost,AdaBoost,original feature (sum of its one-hot columns),URL_of_Anchor,0.17190466645009808,3,0.6645347799930463,2
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Links_in_tags,0.03630550465978634,3,0.8072271187933221,6
+adaboost,AdaBoost,original feature (sum of its one-hot columns),SFH,0.039142334214230454,3,0.7393554202118592,5
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Submitting_to_email,0.0,2,,23
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Abnormal_URL,0.0027100562764188403,2,1.0,20
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Redirect,0.010776689339566208,2,0.6644921782169265,15
+adaboost,AdaBoost,original feature (sum of its one-hot columns),on_mouseover,0.0,2,,23
+adaboost,AdaBoost,original feature (sum of its one-hot columns),RightClick,0.0,2,,23
+adaboost,AdaBoost,original feature (sum of its one-hot columns),popUpWidnow,0.0,2,,23
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Iframe,0.0,2,,23
+adaboost,AdaBoost,original feature (sum of its one-hot columns),age_of_domain,0.002873304595406836,2,1.0,19
+adaboost,AdaBoost,original feature (sum of its one-hot columns),DNSRecord,0.029845028460499304,2,0.7933097865042675,8
+adaboost,AdaBoost,original feature (sum of its one-hot columns),web_traffic,0.07026927972713325,3,0.422279768972946,4
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Page_Rank,0.002381485953023072,2,1.0,21
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Google_Index,0.024533251513710753,2,0.899545090007393,11
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Links_pointing_to_page,0.03052408976557594,3,0.5989803298749803,7
+adaboost,AdaBoost,original feature (sum of its one-hot columns),Statistical_report,0.0023026424483277965,2,1.0,22
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),having_IP_Address,0.001428315224865985,2,0.5179688695943704,15
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),URL_Length,0.0014762237554071008,3,0.8089268205356193,14
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Shortining_Service,0.0005468081140426316,2,0.557795739818527,22
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),having_At_Symbol,9.050849911365996e-05,2,0.7271933351425758,29
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),double_slash_redirecting,0.0007849124304973965,2,0.5755517667153368,18
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Prefix_Suffix,0.04109160698484167,2,0.5805562279324777,4
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),having_Sub_Domain,0.014375879798629754,3,0.8718790752749395,6
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),SSLfinal_State,0.7098030057555315,3,0.996098179185487,1
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Domain_registeration_length,0.0006847870346209325,2,0.7185653315606062,19
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Favicon,0.0006601080081806352,2,0.5293093551899374,20
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),port,0.0002439102941099669,2,0.5772220431621001,26
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),HTTPS_token,0.0016123044477476642,2,0.6088497729008666,13
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Request_URL,0.004095481964330552,2,0.6135668385825163,9
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),URL_of_Anchor,0.12682666025871617,3,0.8632889761228026,2
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Links_in_tags,0.028336780046186595,3,0.9500115559971131,5
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),SFH,0.005138391913634611,3,0.9675834999163258,8
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Submitting_to_email,0.0005411851276041343,2,0.5994038432866734,23
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Abnormal_URL,0.0002638766914538701,2,0.7004117901082612,25
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Redirect,0.000604449785944,2,0.6903886537916933,21
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),on_mouseover,0.00012079537871498743,2,0.8073091682808721,28
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),RightClick,0.0004890789883986182,2,0.8307914338380403,24
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),popUpWidnow,0.0002295854775312035,2,0.5256997422773475,27
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Iframe,0.0008633351433911784,2,0.5875426520929845,17
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),age_of_domain,0.0013348840491483778,2,0.6109676796584235,16
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),DNSRecord,0.003516633525000231,2,0.6148548110249208,11
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),web_traffic,0.0425989490441033,3,0.9214557766555286,3
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Page_Rank,0.002209438961512824,2,0.5595043556264263,12
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Google_Index,0.003695061779926957,2,0.6022362940587253,10
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Links_pointing_to_page,0.006263990225212108,3,0.3923770588132395,7
+gradient_boosting,Gradient Boosting,original feature (sum of its one-hot columns),Statistical_report,7.305129160129425e-05,2,0.5765054255408467,30

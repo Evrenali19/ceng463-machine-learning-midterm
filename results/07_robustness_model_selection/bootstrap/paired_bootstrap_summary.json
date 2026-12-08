@@ -1,0 +1,86 @@
+{
+  "comparison": "Gradient Boosting (A) minus Logistic Regression (B), validation partition",
+  "predictions_used": "saved Phase 5 (GB) and Phase 4 (LR) validation predictions; identical rows and order",
+  "observed": {
+    "macro_f1_diff": 0.015793892126860776,
+    "accuracy_diff": 0.015662650602409678,
+    "macro_f1_gradient_boosting": 0.9451380728554641,
+    "macro_f1_logistic_regression": 0.9293441807286034,
+    "accuracy_gradient_boosting": 0.9457831325301205,
+    "accuracy_logistic_regression": 0.9301204819277108
+  },
+  "group_bootstrap": {
+    "role": "PRIMARY",
+    "sampling_unit": "feature-vector group (group_id, frozen Phase 2 manifest)",
+    "n_resamples": 10000,
+    "seed": 42,
+    "rng": "numpy.random.default_rng",
+    "n_groups": 868,
+    "n_rows": 1660,
+    "n_singleton_groups": 474,
+    "largest_group_rows": 16,
+    "n_conflicting_label_groups": 12,
+    "interval": "95% percentile (numpy.percentile, linear interpolation)",
+    "macro_f1_diff": {
+      "observed": 0.015793892126860776,
+      "bootstrap_mean": 0.01591001019923832,
+      "bootstrap_sd": 0.007075595897977051,
+      "percentile_2.5": 0.0025547715125968213,
+      "percentile_97.5": 0.03049922284989522
+    },
+    "accuracy_diff": {
+      "observed": 0.015662650602409678,
+      "bootstrap_mean": 0.0157529705759436,
+      "bootstrap_sd": 0.007010369825928571,
+      "percentile_2.5": 0.0024998830318152957,
+      "percentile_97.5": 0.030124405104591516
+    },
+    "n_rows_in_resample": {
+      "min": 1515,
+      "median": 1659.0,
+      "max": 1843
+    }
+  },
+  "row_bootstrap": {
+    "role": "SECONDARY (separate independence assumption: rows treated as exchangeable units)",
+    "sampling_unit": "validation row",
+    "n_resamples": 10000,
+    "seed": 43,
+    "rng": "numpy.random.default_rng",
+    "n_rows": 1660,
+    "interval": "95% percentile (numpy.percentile, linear interpolation)",
+    "macro_f1_diff": {
+      "observed": 0.015793892126860776,
+      "bootstrap_mean": 0.015835111041436215,
+      "bootstrap_sd": 0.0048772366560605705,
+      "percentile_2.5": 0.006601288196916655,
+      "percentile_97.5": 0.025549808655833787
+    },
+    "accuracy_diff": {
+      "observed": 0.015662650602409678,
+      "bootstrap_mean": 0.015695060240963857,
+      "bootstrap_sd": 0.004825061322951991,
+      "percentile_2.5": 0.0066265060240963125,
+      "percentile_97.5": 0.025301204819277112
+    },
+    "n_rows_in_resample": {
+      "min": 1660,
+      "median": 1660.0,
+      "max": 1660
+    }
+  },
+  "paired_prediction_agreement": {
+    "rows_same_prediction": 1596,
+    "rows_different_prediction": 64,
+    "gb_correct_lr_wrong": 45,
+    "lr_correct_gb_wrong": 19
+  },
+  "limitations_of_the_resampling_design": [
+    "Groups are EXACT duplicate feature vectors only; rows that differ in one or a few codes remain separate units and may still be dependent.",
+    "Within a group both deterministic models give the same prediction for every row, so the group resample keeps that dependence; resample size varies (number of rows per resample is reported).",
+    "Validation is one fixed set of 1,660 rows (868 groups) drawn by the frozen split; the interval describes resampling variability of this set, not other data sources or time periods.",
+    "Both models are fixed (trained once on Train); variability due to training data or random seeds is not included.",
+    "The percentile interval is an approximation; with discrete metric values and 868 units it is not exact.",
+    "Only one pre-specified comparison is reported; no multiplicity adjustment is involved."
+  ]
+}

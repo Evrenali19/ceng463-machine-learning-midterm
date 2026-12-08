@@ -1,0 +1,99 @@
+{
+  "label": "POST-HOC DESCRIPTIVE DIAGNOSTIC (Phase 9B)",
+  "generator": "python -m src.run_phase9b_q3c_diagnostic",
+  "authorization": "docs/prompts/phase9b_final_technical_preparation_prompt.md, section 3 Step B",
+  "started_utc": "2026-12-08T15:01:11+00:00",
+  "finished_utc": "2026-12-08T15:01:15+00:00",
+  "post_hoc": true,
+  "created_after_final_test_evaluations": {
+    "phase7b_classification_test_started_utc": "2026-12-05T20:10:41Z",
+    "phase8_regression_test_started_utc": "2026-12-06T07:19:17Z"
+  },
+  "used_for_model_selection": false,
+  "official_selections_unchanged": {
+    "classification": "Random Forest",
+    "regression": "Random Forest Regressor"
+  },
+  "partitions_requested": [
+    "train",
+    "validation"
+  ],
+  "test_partition_read": false,
+  "n_rows": {
+    "train": 43555,
+    "validation": 9325
+  },
+  "inputs": {
+    "gym_csv": {
+      "path": "data/raw/gym_crowdedness/data.csv",
+      "sha256": "490412204d0d90c58036788adaaba1a16968dfab525fad3fefe78a18bc998ff4"
+    },
+    "split_manifest": {
+      "path": "results/06_gym_regression/splits/regression_split_manifest.csv",
+      "sha256": "1617b6fa40772277e025e4c0a226dbf74e113813d98109bffe8e913f82e56a19"
+    },
+    "archived_validation_metrics": {
+      "path": "results/06_gym_regression/validation/regression_validation_metrics.csv",
+      "sha256": "bc5e7ad0e03fd4e080eae20c1ba9984e8527577ac61e57c44727229a212deb95"
+    }
+  },
+  "configurations": {
+    "source": "src/regression/complexity.py (Phase 6, D-033)",
+    "decision_tree_max_depth": [
+      "dt_depth_curve|tree_raw|max_depth=1",
+      "dt_depth_curve|tree_raw|max_depth=2",
+      "dt_depth_curve|tree_raw|max_depth=3",
+      "dt_depth_curve|tree_raw|max_depth=4",
+      "dt_depth_curve|tree_raw|max_depth=5",
+      "dt_depth_curve|tree_raw|max_depth=6",
+      "dt_depth_curve|tree_raw|max_depth=7",
+      "dt_depth_curve|tree_raw|max_depth=8",
+      "dt_depth_curve|tree_raw|max_depth=9",
+      "dt_depth_curve|tree_raw|max_depth=10",
+      "dt_depth_curve|tree_raw|max_depth=11",
+      "dt_depth_curve|tree_raw|max_depth=12",
+      "dt_depth_curve|tree_raw|max_depth=13",
+      "dt_depth_curve|tree_raw|max_depth=14",
+      "dt_depth_curve|tree_raw|max_depth=15",
+      "dt_depth_curve|tree_raw|max_depth=16",
+      "dt_depth_curve|tree_raw|max_depth=17",
+      "dt_depth_curve|tree_raw|max_depth=18",
+      "dt_depth_curve|tree_raw|max_depth=19",
+      "dt_depth_curve|tree_raw|max_depth=20",
+      "dt_depth_curve|tree_raw|max_depth=21",
+      "dt_depth_curve|tree_raw|max_depth=22",
+      "dt_depth_curve|tree_raw|max_depth=23",
+      "dt_depth_curve|tree_raw|max_depth=24",
+      "dt_depth_curve|tree_raw|max_depth=25",
+      "dt_depth_curve|tree_raw|max_depth=None"
+    ],
+    "ols_polynomial_degree": [
+      "poly_ols_curve|raw|degree=1",
+      "poly_ols_curve|raw|degree=2",
+      "poly_ols_curve|raw|degree=3",
+      "poly_ols_curve|raw|degree=4"
+    ]
+  },
+  "fit_protocol": "each configuration fitted once on the full Train partition; metrics on Train (resubstitution) and Validation; random_state 42 (decision tree); no model saved",
+  "consistency_check": {
+    "file": "results/09b_final_preparation/supplementary_figures/q3c_consistency_check.csv",
+    "all_agree": true
+  },
+  "environment": {
+    "python": "3.12.4",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  },
+  "outputs_sha256": {
+    "results/09b_final_preparation/supplementary_figures/q3c_train_vs_validation_curve_data.csv": "7e03483d110db4e18497d0dfc44626d820ac9660c62bbda4b7907e12b51db79a",
+    "results/09b_final_preparation/supplementary_figures/q3c_consistency_check.csv": "98705b526218cc4300ad9dccc4b819b2c68f0e6401430185466c64fb1ac34c8b",
+    "results/09b_final_preparation/supplementary_figures/figure_captions.json": "45b0a2e05050e9ae4a786d847fb00da25565fbd9f6ca2e0218a97652f09901b4",
+    "results/09b_final_preparation/supplementary_figures/fig_9b_q3c_dt_depth_train_vs_validation.png": "3eb83daab6c07a9c3c5a7d2e7a24f90cc856bde9983fc19eb2b0f05be381cdec",
+    "results/09b_final_preparation/supplementary_figures/fig_9b_q3c_dt_depth_train_vs_validation.pdf": "c4ef180cfcacaff77eb027584fc333e84c1368c522dfe51dbb5a08f46f23618b",
+    "results/09b_final_preparation/supplementary_figures/fig_9b_q3c_polynomial_train_vs_validation.png": "71e233333027953c87508d05a3c4946d4617abe9dc1107be5611dbd141a762da",
+    "results/09b_final_preparation/supplementary_figures/fig_9b_q3c_polynomial_train_vs_validation.pdf": "035bd6386a72e4986129911a3b072afb80cfc4df0fea05e1b86d741be348ae3b"
+  }
+}
