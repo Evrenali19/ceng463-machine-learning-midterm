@@ -11,7 +11,9 @@ The project covers the full workflow the assignment asks for:
 > **Status (2026-12-08).** All experiments are finished. The one-time Test evaluations were executed on 2026-12-05
 > (classification, Phase 7B) and 2026-12-06 (regression, Phase 8); both entry points now refuse to run.
 > **The LaTeX report is not part of this repository yet.** It is written by the student and will be added under
-> `report/`. Repository link: see [`docs/repository_info.md`](docs/repository_info.md).
+> `report/`.
+>
+> **Repository:** https://github.com/Evrenali19/ceng463-machine-learning-midterm (details: [`docs/repository_info.md`](docs/repository_info.md))
 
 ## Contents
 
@@ -253,5 +255,5 @@ the official source ([`source_verification.md`](docs/references/source_verificat
 | Experiments, figures, tables, evidence | complete (archived) |
 | Q3(a) count-target qualification, Q3(c) supplementary curves | documented in Phase 9B; wording for the report is the student's |
 | LaTeX report source and compiled PDF (`report/`) | **pending: written by the student** |
-| Repository link in the report | see `docs/repository_info.md` |
+| Repository link in the report | https://github.com/Evrenali19/ceng463-machine-learning-midterm (to be cited in the report by the student) |
 | Submission archive `CENG463_Midterm_<StudentID>.zip` | built by `scripts/build_submission.py` once the report exists |

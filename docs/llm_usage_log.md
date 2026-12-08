@@ -435,6 +435,71 @@ for the scientific interpretation in the report. Add one entry per session.
 
 ---
 
+## Session 14 — Phase 9B: final technical readiness, GitHub publication, submission tooling (2026-12-08)
+
+- **Tool / model:** Claude Code (Anthropic), model Claude Opus 5.5.
+- **Prompt:** stored verbatim in [`docs/prompts/phase9b_final_technical_preparation_prompt.md`](prompts/phase9b_final_technical_preparation_prompt.md).
+  The public copy has the student ID replaced by `<STUDENT_ID>`; the unredacted original is kept locally
+  ([`docs/prompts/REDACTION_LOG.md`](prompts/REDACTION_LOG.md)).
+- **Student decisions recorded (asked in the conversation before any commit):**
+  - GitHub account Evrenali19;
+  - public visibility;
+  - redact the student ID in the public copy;
+  - include the raw Gym CSV;
+  - commit author e-mail = GitHub noreply address.
+
+  The Q3(c) diagnostic and the dependency update were authorized in the prompt.
+- **What the assistant did (coding / environment / technical documentation):**
+  - Recorded SHA-256 hashes of all 734 project files before any change.
+  - **Q3(c):**
+    - Wrote and ran `src/run_phase9b_q3c_diagnostic.py`, a POST-HOC DESCRIPTIVE diagnostic: documented D-033
+      configurations, fitted on Train, evaluated on Train and Validation. The Test partition was blocked and every
+      partition request logged; no model was saved; nothing was used for selection.
+    - The archived decision tree's Validation metrics were reproduced exactly.
+    - The polynomial R² panel was first drawn on a hard-to-read symlog axis. The run's own outputs were deleted and
+      regenerated with a linear axis; the data CSVs were byte-identical.
+  - **Q3(a):** wrote `docs/q3_target_metadata.md` (target facts; compliance not claimed).
+  - **Dependencies:**
+    - pinned `threadpoolctl`, `lxml`, `pillow` (the installed versions); wrote `requirements-lock.txt`,
+      `environment_snapshot.json` and `ENVIRONMENT.md`;
+    - checked a fresh virtual environment (identical freeze).
+  - **Provenance and licences:** checked public pages and APIs (UCI, DataCite, Crossref, Kaggle, OpenML, the
+    author's Medium feed, library citation pages). No personal or project data was sent.
+    - Downloaded the UCI archive: hashes identical to the local files.
+    - Downloaded the OpenML Gym copy: it reproduces the local CSV byte for byte.
+    - Wrote `docs/references/` (datasets, verified BibTeX, source verification, licences), `data/DATA_LICENSES.md`
+      and `scripts/fetch_gym_dataset.py`.
+  - **Scripts:**
+    - `scripts/run_safe_tests.py`: static exclusion of tests that load held-out Test rows or train models;
+    - `restore_read_only_permissions.py`, `build_figure_table_index.py` (78 figures, 50 tables; integrity and DPI
+      checks; visual contact-sheet review);
+    - `check_submission_readiness.py`, `build_submission.py` (refuses without the report; deterministic ZIP).
+  - **Documentation:**
+    - rewrote `README.md` (the old text was moved unchanged to `docs/PHASE_DOCUMENTATION.md`);
+    - wrote `REPRODUCIBILITY.md` and the Phase 9B reports in `results/09b_final_preparation/`;
+    - added D-052 and errata E-1 / E-2 to the decision log (original entries unchanged).
+  - **Git and GitHub:**
+    - `git init`; `.gitignore`; `.gitattributes` (`* -text`, after git warned it would convert the CRLF raw ARFF
+      files); reviewed the staged files for secrets, personal data, sizes and licences;
+    - local commit; clean-clone test (391 passed, 44 deselected);
+    - created and pushed the public repository https://github.com/Evrenali19/ceng463-machine-learning-midterm and
+      verified it (HTTP 200 without authentication, remote `main` = local `HEAD`).
+- **Verified:**
+  - All `results/` files (589) are unchanged against the pre-9B snapshot, including the saved models, splits and both
+    one-time Test outputs (also checked against the execution records).
+  - Only the six intended files changed (`final_integrity_report.md`).
+  - Safe tests: 391 passed, 44 deselected.
+- **What the assistant did NOT do:**
+  - no Test access; no re-run of any Phase 1–9 runner or audit; no retuning or refitting of the original models;
+  - no change to splits, models, results, selections or guards;
+  - no deletion of evidence;
+  - no scientific interpretation; no LaTeX report; no final ZIP (the report does not exist yet);
+  - no licence for the project code (left to the student);
+  - no "Student review / changes" text written for the student.
+- **Student review / changes:** [student to complete]
+
+---
+
 <!-- Template for later sessions:
 ## Session N — Phase X (YYYY-MM-DD)
 - Tool / model:
